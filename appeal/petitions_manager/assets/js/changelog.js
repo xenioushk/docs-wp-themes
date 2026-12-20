@@ -66,6 +66,7 @@ $(function () {
   // Just add a new row.
   var changeLogData = [
     // Add a new row below this comment.
+    ["2026, December 20 - v 1.2.0", ["Fixed: Gutenberg petition blocks are now selectable in the editor.", "Updated: Gutenberg block previews use the standard block wrapper for reliable selection.", "Fixed: SQL injection risks in petition signature queries and report sorting.", "Fixed: Stored XSS in signature reports and public signature output.", "Updated: Access checks for petition reports and CSV formula protection.", "Fixed: CSV download no longer emits deprecated fputcsv escape warnings.", "Fixed: Petition messages now appear in CSV exports.", "Added: Live Gutenberg block previews in the editor.", "Added: Wide and full alignment with margin and padding controls for Gutenberg blocks.", "Fixed: Petition block selector now loads all petitions and offers retry after API errors.", "Added: A dedicated Petitions Manager category in the Gutenberg inserter.", "Added: Gutenberg block sources into separate per-block folders."]],
     ["2026, March 01 - v 1.1.9", ["Updated: Plugin minor issues.", "Updated: Plugin translation file."]],
     ["2025, March 20 - v 1.1.8", ["Updated: Plugin constants.", "Updated: Plugin translation file."]],
     ["2025, March 18 - v 1.1.7", ["Updated: bwl-plugin-api(1.0.2) composer package.", "Updated: Custom post type APIs and taxonomies.", "Updated: Custom post type taxonomy filter.", "Updated: Plugin Constants & shortcode methods."]],
