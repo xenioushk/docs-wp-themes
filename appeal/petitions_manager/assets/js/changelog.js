@@ -60,7 +60,7 @@ $(function () {
   }
 
   // Change only the version and date
-  var metaData = ["1.1.9", "01/03/2026"]
+  var metaData = ["1.2.0", "20/12/2026"]
   updateMetaInfo(metaData)
 
   // Just add a new row.
