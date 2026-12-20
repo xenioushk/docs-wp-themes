@@ -60,12 +60,13 @@ $(function () {
   }
 
   // Change only the version and date
-  var metaData = ["1.2.9", "01/03/2026"]
+  var metaData = ["1.3.0", "20/12/2026"]
   updateMetaInfo(metaData)
 
   // Just add a new row.
   var changeLogData = [
     // Add a new row below this comment.
+    ["2026, December 20 - v 1.3.0", ["Updated: WPBakery Page Builder to 9.2", "Updated: Compatibility with WPBakery 9.2", "Added: One-page menu navigation", "Fixed: Hash link scrolling"]],
     ["2026, March 01 - v 1.2.9", ["Updated: WPBakery Page Builder to 8.7.2", "Updated: Petitions Manager Plugin to 1.1.9"]],
     ["2025, August 09 - v 1.2.8", ["Updated: WPBakery Page Builder to 8.6.1"]],
     ["2025, June 28 - v 1.2.7", ["Updated: WPBakery Page Builder to 8.5"]],

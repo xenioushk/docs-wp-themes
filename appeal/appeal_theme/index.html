@@ -7,7 +7,7 @@
     <meta charset="utf-8"/>
     <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <meta name="description" content="Appeal - Fully Functional Petition Theme Documentation"/>
+    <meta name="description" content="Set up the Appeal petition WordPress theme, import demo content, configure petition pages, and build layouts with WPBakery."/>
     <meta name="author" content="Md Mahbub Alam Khan"/>
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
     <link rel="stylesheet" href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css"/>
@@ -89,7 +89,6 @@
                   <a class="nav-link scrollto sub-menu-sign" href="#widget_settings_section">Widget Settings</a>
                   <nav class="doc-sub-menu nav flex-column">
                     <a class="nav-link scrollto" href="#blog_widget_area">Blog Widget Area</a>
-                    <a class="nav-link scrollto d-none" href="#footer_widget_area">Footer Widget Area</a>
                   </nav>
                   <!-- nav-->
 
@@ -161,12 +160,9 @@
                 <section id="installation-section" class="doc-section">
                   <div id="requirements" class="section-block">
                     <h3 class="block-title">Installation Requirements</h3>
-                    <p>You need at least WordPress version 4.9+ installed for this theme to work properly. It is strongly recommended that you always use the latest stable version of WordPress to ensure all known bugs and security issues
-                                                                                                                                                                                                                                                                                                                                                            are fixed. Other requirements:</p>
-                    <ul>
-                      <li>PHP version 5.3 or greater.</li>
-                      <li>MySQL version 5.0.15 or greater.</li>
-                    </ul>
+                    <p>Use a current, supported version of WordPress and a hosting environment that meets the
+                      <a href="https://wordpress.org/about/requirements/" target="_blank" rel="noopener noreferrer">current WordPress requirements</a>.
+                      Keeping WordPress, PHP, and the database software up to date helps maintain compatibility and security.</p>
                   </div>
                   <!-- section-block-->
 
@@ -191,7 +187,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/1.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/1.jpg" alt="WordPress Themes screen with the Add New Theme button."/>
                           </a>
                         </div>
 
@@ -203,7 +199,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/2.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/2.jpg" alt="Upload Theme screen in the WordPress admin."/>
                           </a>
                         </div>
 
@@ -220,7 +216,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/3.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/3.jpg" alt="Appeal theme ZIP selected for installation in WordPress."/>
                           </a>
                         </div>
 
@@ -232,7 +228,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/4.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/4.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/4.jpg" alt="WordPress confirmation screen for activating the Appeal theme."/>
                           </a>
                         </div>
 
@@ -244,7 +240,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/5.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/5.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/5.jpg" alt="Theme setup screen with the Begin Installing Plugins link."/>
                           </a>
                         </div>
                         <ul class="square-list">
@@ -275,7 +271,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/6.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/6.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/6.jpg" alt="Required plugins selected for installation in the Appeal theme setup."/>
                           </a>
                         </div>
 
@@ -287,7 +283,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/7.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/7.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/7.jpg" alt="Plugin installer screen with the Return to Required Plugins Installer link."/>
                           </a>
                         </div>
 
@@ -299,7 +295,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/8.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/8.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/8.jpg" alt="Required plugins selected for activation."/>
                           </a>
                         </div>
 
@@ -311,7 +307,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/installation/9.jpg" class="venobox">
-                            <img class="img-fluid" src="img/installation/9.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/installation/9.jpg" alt="Plugin installer screen with the Return to the Dashboard link."/>
                           </a>
                         </div>
 
@@ -321,7 +317,7 @@
 
                         <div class="callout-block callout-warning">
                           <div class="icon-holder">
-                            <i class="fas fa-exclamation-triangle"></i>
+                            <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
                           </div>
                           <!-- icon-holder-->
                           <div class="content">
@@ -369,7 +365,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/import_data/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/import_data/1.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/import_data/1.jpg" alt="One Click Demo Import plugin active in the WordPress admin."/>
                           </a>
                         </div>
 
@@ -381,7 +377,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/import_data/2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/import_data/2.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/import_data/2.jpg" alt="Appearance menu showing the Import Demo Data page."/>
                           </a>
                         </div>
 
@@ -393,7 +389,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/import_data/3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/import_data/3.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/import_data/3.jpg" alt="Appeal demo import screen with the import button."/>
                           </a>
                         </div>
 
@@ -403,7 +399,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/import_data/4.jpg" class="venobox">
-                            <img class="img-fluid" src="img/import_data/4.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/import_data/4.jpg" alt="Successful completion message after importing Appeal demo content."/>
                           </a>
                         </div>
 
@@ -413,13 +409,13 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/import_data/5.jpg" class="venobox">
-                            <img class="img-fluid" src="img/import_data/5.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/import_data/5.jpg" alt="Imported Appeal demo pages displayed on the site."/>
                           </a>
                         </div>
 
                         <div class="callout-block callout-info">
                           <div class="icon-holder">
-                            <i class="fas fa-info-circle"></i>
+                            <i class="fas fa-info-circle" aria-hidden="true"></i>
                           </div>
                           <!-- icon-holder-->
                           <div class="content">
@@ -473,14 +469,14 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_1.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/05_1.jpg" alt="Appeal theme favicon settings in the General options panel."/>
                           </a>
                         </div>
 
                         <p>
                           <strong>OUTPUT:
                           </strong>
-                          <br/><br/><img src="img/05_2.jpg" alt="doc_img"/></p>
+                          <br/><br/><img src="img/05_2.jpg" alt="Example site favicon displayed in the browser tab."/></p>
                       </div>
                     </div>
                   </div>
@@ -517,7 +513,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/customize_prelaod_screen.jpg" class="venobox">
-                            <img class="img-fluid" src="img/customize_prelaod_screen.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/customize_prelaod_screen.jpg" alt="Appeal theme settings for the preloader icon and background."/>
                           </a>
                         </div>
 
@@ -527,7 +523,7 @@
                         </p>
                         <div class="doc-img-box text-left">
                           <a href="img/output_preload_screen.jpg" class="venobox">
-                            <img class="img-fluid" src="img/output_preload_screen.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/output_preload_screen.jpg" alt="Frontend example of the Appeal theme preloader."/>
                           </a>
                         </div>
                       </div>
@@ -563,14 +559,14 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/customize_back_to_top_button.jpg" class="venobox">
-                            <img class="img-fluid" src="img/customize_back_to_top_button.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/customize_back_to_top_button.jpg" alt="Appeal theme settings for the back-to-top button."/>
                           </a>
                         </div>
 
                         <p>
                           <strong>OUTPUT:
                           </strong>
-                          <br/><br/><img src="img/output_back_to_top_screen.jpg" alt="doc_img"/></p>
+                          <br/><br/><img src="img/output_back_to_top_screen.jpg" alt="Frontend example of the back-to-top button."/></p>
                       </div>
                     </div>
                   </div>
@@ -598,7 +594,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_7.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_7.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_7.jpg" alt="Appeal theme logo settings for uploading a site logo and adjusting spacing."/>
                           </a>
                         </div>
                         <p>
@@ -608,7 +604,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_8.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_8.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_8.jpg" alt="Frontend example of the site logo in the Appeal theme header."/>
                           </a>
                         </div>
                       </div>
@@ -626,7 +622,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_4.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_4.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/05_4.jpg" alt="Example toolbar layout in the Appeal theme."/>
                           </a>
                         </div>
 
@@ -648,7 +644,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_3.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/05_3.jpg" alt="Appeal theme toolbar settings panel."/>
                           </a>
                         </div>
 
@@ -699,7 +695,7 @@
 
                         <div class="doc-img-box text-left">
                           <a href="img/05_5.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_5.jpg" alt="screenshot"/>
+                            <img class="img-fluid" src="img/05_5.jpg" alt="Appeal theme navigation color and spacing settings."/>
                           </a>
                         </div>
                       </div>
@@ -730,13 +726,13 @@
 
                         <div class="doc-img-box">
                           <a href="img/05_9.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_9.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_9.jpg" alt="Appeal theme footer and copyright settings."/>
                           </a>
                         </div>
                         <p>
                           <strong>OUTPUT:
                           </strong>
-                          <br/><br/><img src="img/05_10.jpg" alt="doc_img" class="img-fluid"/></p>
+                          <br/><br/><img src="img/05_10.jpg" alt="Frontend example of the Appeal theme footer copyright text." class="img-fluid"/></p>
                       </div>
                     </div>
                   </div>
@@ -767,7 +763,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/05_11.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_11.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_11.jpg" alt="Appeal theme body typography, background, heading, and sidebar settings."/>
                           </a>
                         </div>
                       </div>
@@ -799,7 +795,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/05_12.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_12.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_12.jpg" alt="Appeal theme default header styling settings."/>
                           </a>
                         </div>
                         <p>
@@ -809,7 +805,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/05_13.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_13.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_13.jpg" alt="Frontend example of the styled Appeal theme header."/>
                           </a>
                         </div>
                       </div>
@@ -841,18 +837,13 @@
 
                         <div class="doc-img-box">
                           <a href="img/05_16.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_16.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/05_16.jpg" alt="Appeal theme footer widget area styling settings."/>
                           </a>
                         </div>
                         <p>
                           <strong>OUTPUT:
                           </strong>
                         </p>
-                        <div class="doc-img-box">
-                          <a href="img/05_17.jpg" class="venobox">
-                            <img class="img-fluid" src="img/05_17.jpg" alt="doc_img"/>
-                          </a>
-                        </div>
                       </div>
                     </div>
                   </div>
@@ -871,13 +862,13 @@
                     tab in the WPBakery Page Builder.</p>
                   <div class="doc-img-box">
                     <a href="img/06_3.jpg" class="venobox">
-                      <img class="img-fluid" src="img/06_3.jpg" alt="doc_img"/>
+                      <img class="img-fluid" src="img/06_3.jpg" alt="WPBakery Page Builder Appeal Addon elements for petition pages."/>
                     </a>
                   </div>
 
                   <div class="callout-block callout-warning">
                     <div class="icon-holder">
-                      <i class="fas fa-exclamation-triangle"></i>
+                      <i class="fas fa-exclamation-triangle" aria-hidden="true"></i>
                     </div>
                     <!-- icon-holder-->
                     <div class="content">
@@ -899,19 +890,7 @@
                     and you can easily set them from the Page builder options.</p>
 
                   <div class="section-block">
-                    <h3 class="block-title">News Manager Layouts:</h3>
-                    <div class="doc-img-box">
-                      <a href="img/bwl_news_layouts.jpg" class="venobox">
-                        <img class="img-fluid" src="img/bwl_news_layouts.jpg" alt="doc_img"/>
-                      </a>
-                    </div>
 
-                    <h3 class="block-title">WP Bakery Page Builder Block:</h3>
-                    <div class="doc-img-box">
-                      <a href="img/bwl_news_wp_bakery_page_builder_block.jpg" class="venobox">
-                        <img class="img-fluid" src="img/bwl_news_wp_bakery_page_builder_block.jpg" alt="doc_img"/>
-                      </a>
-                    </div>
                   </div>
                 </section>
                 <!-- doc-section-->
@@ -937,7 +916,7 @@
                           First you have to create a petition using
                           <em>Petitions Manager WordPress plugin</em>
                           Check the
-                          <a href="../petitions_manager_plugin_doc/index.html#add_new_petition" target="_blank">Plugin documentation</a>
+                          <a href="../petitions_manager/index.html#add_new_petition" target="_blank">Plugin documentation</a>
                           for details.</p>
 
                         <p>
@@ -966,7 +945,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/06_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/06_1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/06_1.jpg" alt="WordPress page editor with WPBakery Page Builder backend editing enabled."/>
                           </a>
                         </div>
 
@@ -977,12 +956,6 @@
                           to achieve a
                           <em>Row</em>
                           of WPBakery Page Builder.</p>
-
-                        <div class="doc-img-box">
-                          <a href="img/06_2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/06_2.jpg" alt="doc_img"/>
-                          </a>
-                        </div>
                       </div>
                     </div>
                   </div>
@@ -1048,7 +1021,7 @@
                           page.</p>
                         <div class="doc-img-box">
                           <a href="img/07_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/07_1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/07_1.jpg" alt="WPBakery elements arranged for the Appeal About Us page."/>
                           </a>
                         </div>
                       </div>
@@ -1085,7 +1058,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/10_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/10_1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/10_1.jpg" alt="Contact Form 7 form editor with the contact form fields."/>
                           </a>
                         </div>
 
@@ -1095,7 +1068,7 @@
                           page. You will get the lists like the following screenshot.</p>
                         <div class="doc-img-box">
                           <a href="img/contact_form_shortcode.jpg" class="venobox">
-                            <img class="img-fluid" src="img/contact_form_shortcode.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/contact_form_shortcode.jpg" alt="Contact Form 7 list showing the shortcode for the contact form."/>
                           </a>
                         </div>
 
@@ -1123,7 +1096,7 @@
                         <h4 class="block-title">Contact Form (Default Layout) Output:</h4>
                         <div class="doc-img-box">
                           <a href="img/contact_form_default_output.jpg" class="venobox">
-                            <img class="img-fluid" src="img/contact_form_default_output.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/contact_form_default_output.jpg" alt="Frontend example of the Appeal contact form."/>
                           </a>
                         </div>
 
@@ -1135,7 +1108,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/10_2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/10_2.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/10_2.jpg" alt="Contact Form 7 mail settings for the contact form."/>
                           </a>
                         </div>
 
@@ -1153,7 +1126,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/10_3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/10_3.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/10_3.jpg" alt="Contact Form 7 messages settings for the contact form."/>
                           </a>
                         </div>
 
@@ -1240,7 +1213,7 @@
                           page.</p>
                         <div class="doc-img-box">
                           <a href="img/10_4.jpg" class="venobox">
-                            <img class="img-fluid" src="img/10_4.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/10_4.jpg" alt="WPBakery Page Builder elements used on the Appeal contact page."/>
                           </a>
                         </div>
                       </div>
@@ -1260,7 +1233,7 @@
                           <em>create post Categories</em>.</p>
                         <div class="doc-img-box">
                           <a href="img/11_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/11_1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/11_1.jpg" alt="WordPress post category screen for setting up the Appeal blog."/>
                           </a>
                         </div>
 
@@ -1277,7 +1250,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/11_2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/11_2.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/11_2.jpg" alt="WordPress post editor with Appeal post layout options."/>
                           </a>
                         </div>
 
@@ -1299,7 +1272,7 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                         whatever layout you want from the dropdown.</p>
                         <div class="doc-img-box">
                           <a href="img/11_3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/11_3.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/11_3.jpg" alt="Appeal blog page template options in the WordPress page editor."/>
                           </a>
                         </div>
                       </div>
@@ -1325,7 +1298,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/woo_13_1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/woo_13_1.jpg" alt="demo"/>
+                            <img class="img-fluid" src="img/woo_13_1.jpg" alt="WooCommerce store page added to the Appeal primary menu."/>
                           </a>
                         </div>
 
@@ -1338,7 +1311,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/woo_13_2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/woo_13_2.jpg" alt="demo"/>
+                            <img class="img-fluid" src="img/woo_13_2.jpg" alt="WooCommerce product category settings in the WordPress admin."/>
                           </a>
                         </div>
 
@@ -1351,7 +1324,7 @@
                           under any Categories.</p>
                         <div class="doc-img-box">
                           <a href="img/woo_13_3.jpg" class="venobox">
-                            <img class="img-fluid" src="img/woo_13_3.jpg" alt="demo"/>
+                            <img class="img-fluid" src="img/woo_13_3.jpg" alt="WooCommerce product editor in the WordPress admin."/>
                           </a>
                         </div>
 
@@ -1402,7 +1375,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/menu/primary/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/primary/1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/primary/1.jpg" alt="WordPress menu editor for adding items to the primary menu."/>
                           </a>
                         </div>
 
@@ -1420,7 +1393,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/menu/primary/2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/primary/2.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/primary/2.jpg" alt="WordPress menu location settings for the primary menu."/>
                           </a>
                         </div>
 
@@ -1430,7 +1403,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/menu/primary/1_output.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/primary/1_output.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/primary/1_output.jpg" alt="Frontend example of the Appeal primary navigation menu."/>
                           </a>
                         </div>
                       </div>
@@ -1459,7 +1432,7 @@
                           button.</p>
                         <div class="doc-img-box">
                           <a href="img/menu/footer/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/footer/1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/footer/1.jpg" alt="WordPress menu editor for adding items to the footer menu."/>
                           </a>
                         </div>
 
@@ -1477,16 +1450,13 @@
 
                         <div class="doc-img-box">
                           <a href="img/menu/footer/2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/footer/2.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/footer/2.jpg" alt="WordPress menu location settings for the footer menu."/>
                           </a>
                         </div>
 
-                        <p><br/><strong>OUTPUT:
-                          </strong><br/><br/></p>
-
                         <div class="doc-img-box">
                           <a href="img/menu/footer/1_output.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/footer/1_output.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/footer/1_output.jpg" alt="Frontend example of the Appeal footer menu."/>
                           </a>
                         </div>
                       </div>
@@ -1516,7 +1486,7 @@
                           button.</p>
                         <div class="doc-img-box">
                           <a href="img/menu/one_page/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/one_page/1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/one_page/1.jpg" alt="WordPress menu editor for adding items to the one-page menu."/>
                           </a>
                         </div>
 
@@ -1534,7 +1504,7 @@
 
                         <div class="doc-img-box">
                           <a href="img/menu/one_page/2.jpg" class="venobox">
-                            <img class="img-fluid" src="img/menu/one_page/2.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/menu/one_page/2.jpg" alt="WordPress menu location settings for the one-page menu."/>
                           </a>
                         </div>
                       </div>
@@ -1562,16 +1532,13 @@
 
                         <div class="doc-img-box">
                           <a href="img/widgets/1.jpg" class="venobox">
-                            <img class="img-fluid" src="img/widgets/1.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/widgets/1.jpg" alt="WordPress Widgets screen showing the Appeal blog widget area."/>
                           </a>
                         </div>
 
-                        <p><br/><strong>OUTPUT:
-                          </strong><br/><br/></p>
-
                         <div class="doc-img-box">
                           <a href="img/widgets/1_output.jpg" class="venobox">
-                            <img class="img-fluid" src="img/widgets/1_output.jpg" alt="doc_img"/>
+                            <img class="img-fluid" src="img/widgets/1_output.jpg" alt="Frontend example of a widget displayed in the Appeal blog sidebar."/>
                           </a>
                         </div>
                       </div>
@@ -1630,16 +1597,16 @@
 
                         <div class="callout-block callout-info">
                           <div class="icon-holder">
-                            <i class="fas fa-info-circle"></i>
+                            <i class="fas fa-info-circle" aria-hidden="true"></i>
                           </div>
                           <!-- icon-holder-->
                           <div class="content">
                             <h4 class="callout-title">Note:</h4>
                             <p>Not sure about country and language code? Get your
-                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code
+                              <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=281" target="_blank">Country Code
                               </a>
                               and
-                              <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.</p>
+                              <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=273" target="_blank">Language code</a>.</p>
                           </div>
                           <!-- content-->
                         </div>
@@ -1647,7 +1614,7 @@
 
                         <p class="d-none">
                           <a class="btn btn-cta btn-primary venobox" href="https://www.youtube.com/watch?v=EkDV0OhykYY" data-vbtype="video" data-autoplay="true">
-                            <i class="fas fa-play"></i>
+                            <i class="fas fa-play" aria-hidden="true"></i>
                             Check Video Tutorial
                           </a>
                         </p>
@@ -1674,7 +1641,7 @@
                       <div class="card">
                         <div class="card-header" id="headingOne">
                           <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_1">
-                            <i class="fas fa-question-circle"></i>
+                            <i class="fas fa-question-circle" aria-hidden="true"></i>
                             "The package could not be installed. The theme is missing the style.css stylesheet.". How to fix?
                           </a>
                         </div>
@@ -1695,7 +1662,7 @@
                       <div class="card">
                         <div class="card-header" id="headingTwo">
                           <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_2">
-                            <i class="fas fa-question-circle"></i>
+                            <i class="fas fa-question-circle" aria-hidden="true"></i>
                             When I attempt to install it, I received the "Are you sure you want to do this?" error message. How to fix?
                           </a>
                         </div>
@@ -1723,7 +1690,7 @@
                       <div class="card">
                         <div class="card-header" id="headingThree">
                           <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_3">
-                            <i class="fas fa-question-circle"></i>
+                            <i class="fas fa-question-circle" aria-hidden="true"></i>
                             How to get WPBakery Page Builder updated version?
                           </a>
                         </div>
@@ -1742,14 +1709,14 @@
                       <!--  FAQ#4 -->
 
                       <div class="card">
-                        <div class="card-header" id="headingThree">
+                        <div class="card-header" id="headingFour">
                           <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_4">
-                            <i class="fas fa-question-circle"></i>
+                            <i class="fas fa-question-circle" aria-hidden="true"></i>
                             Can not able to install demo data? What should I do now?
                           </a>
                         </div>
 
-                        <div id="faq_4" class="collapse" aria-labelledby="headingThree" data-parent="#faq_accordion">
+                        <div id="faq_4" class="collapse" aria-labelledby="headingFour" data-parent="#faq_accordion">
                           <div class="card-body">
                             <p>It may be server related issue. You can contact with your hosting provider or contact with us via support page. We'll be happy to assist you.</p>
                           </div>
@@ -1759,14 +1726,14 @@
                       <!--  FAQ#5 -->
 
                       <div class="card">
-                        <div class="card-header" id="headingThree">
-                          <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_6">
-                            <i class="fas fa-question-circle"></i>
+                        <div class="card-header" id="headingFive">
+                          <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#faq_5">
+                            <i class="fas fa-question-circle" aria-hidden="true"></i>
                             Getting 404 after import data? What should I do?
                           </a>
                         </div>
 
-                        <div id="faq_6" class="collapse" aria-labelledby="headingThree" data-parent="#faq_accordion">
+                        <div id="faq_5" class="collapse" aria-labelledby="headingFive" data-parent="#faq_accordion">
                           <div class="card-body">
                             <p>You need to flush your permalink settings. To do this Go to
                               <em>WP Admin Panel >> Settings >> Permalinks</em>
@@ -1812,7 +1779,7 @@
                       <div class="col-md-12 col-12">
                         <p>
                           <b>Upgrading to version
-                            <span class="ver">1.3.3</span>
+                            <span class="ver">1.3.0</span>
                           </b>
                         </p>
                         <ul>
@@ -1868,8 +1835,9 @@
 
                         <ul class="simple-list">
 
+                        <li>
                           <b>- Updated:</b>
-                          Theme for WP version 6.1.1</li>
+                          Theme for WordPress version 6.1.1</li>
                         <li>
                           <b>- Updated:</b>
                           WPBakery Page Builder to 6.10.0</li>
@@ -2143,7 +2111,7 @@
   class="container">
   <!--  This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
   <small class="copyright">Designed with
-    <i class="fas fa-heart"></i>
+    <i class="fas fa-heart" aria-hidden="true"></i>
     by
     <a href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a>
     for developers</small>
