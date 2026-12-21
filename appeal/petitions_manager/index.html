@@ -342,6 +342,11 @@
                       <h3 class="block-title">Add New Petition</h3>
 
                       <p>
+                        In the Petitions list, newly created petitions appear first by default. Click a sortable column
+                        heading to choose another order.
+                      </p>
+
+                      <p>
                         <strong class="steps">Step 01</strong>
                         Login to WP Admin Panel.
                       </p>
@@ -434,13 +439,14 @@
                       <h3 class="block-title">External Petition Form</h3>
 
                       <p>
-                        To collect user petitions, you can easily display an external petition form. Please follow the
-                        steps listed below to display the petition.
+                        Add the External Form block or the <code>[bptm_external_form]</code> shortcode to a public page
+                        to let visitors submit petitions without using the WordPress admin area.
                       </p>
 
                       <p>
                         <strong class="steps">Step 01</strong>
-                        Login to the WordPress admin panel.
+                        In the block editor, add the <strong>Petition External Form</strong> block, or add the
+                        <code>[bptm_external_form]</code> shortcode to the page. Publish the page when it is ready.
                       </p>
 
                       <div class="doc-img-box">
@@ -452,8 +458,8 @@
 
                       <p>
                         <strong class="steps">Step 02</strong>
-                        Navigate to
-                        <strong>Products > All Products</strong>.
+                        In the first form step, visitors enter a petition title and details, then optionally choose a
+                        petition category. Click <strong>Continue</strong> to move to the submitter details.
                       </p>
 
                       <div class="doc-img-box">
@@ -465,23 +471,29 @@
 
                       <p>
                         <strong class="steps">Step 03</strong>
-                        Once the user fills up all the information, the plugin creates a new account for the user and
-                        sends login information to the user's email address. Later, User edit petition information by
-                        login their account. .
+                        In the second step, visitors provide their name and email, solve the math check, and agree to
+                        the submission policy before clicking <strong>Submit Petition</strong>. Logged-in visitors can
+                        review or change their prefilled name and email. The Back button returns to the petition details.
                       </p>
 
                       <p>
                         <strong class="steps">Step 04</strong>
-                        Users can edit their petition information by logging into their account. Later, User edit
-                        petition information by login their account. .
+                        The petition is saved as pending review. The submitter sees an on-page confirmation and receives
+                        an email receipt. The site reviewer receives an email with a link to review the submission in
+                        WordPress admin. The server validates required values and checks the math answer against a
+                        one-time server-stored challenge. It ignores submissions that fill the hidden anti-spam field
+                        and limits each IP address to five submission attempts per hour. After a successful submission,
+                        the form clears, returns to step one, and displays a thank-you message.
                       </p>
 
-                      <div class="doc-img-box">
-                        <a href="img/04_03_user_panel.png" class="venobox">
-                          <img class="img-fluid" src="img/04_03_user_panel.png"
-                            alt="User dashboard showing petitions submitted through the frontend form." />
-                        </a>
-                      </div>
+                      <p>
+                        <strong class="steps">Step 05</strong>
+                        After the site reviewer publishes the petition, the submitter receives an email with a public
+                        link to the petition. Submitting the form does not create a WordPress account or send the
+                        submitter to the admin area. When the site has a Privacy Policy page, the form links to it beside
+                        the required consent checkbox. The form uses its own responsive field and button styles without
+                        depending on Bootstrap form or button classes.
+                      </p>
 
                     </div>
                   </div>
@@ -521,7 +533,8 @@
                         </li>
                         <li>
                           <strong>Petition External Form:</strong> Display the frontend form for creating petitions,
-                          with a preview in the editor.
+                          using a compact editor placeholder. Set the form title and subtitle in the Block settings;
+                          the complete two-step form appears on the published page.
                         </li>
                       </ul>
 
