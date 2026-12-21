@@ -507,7 +507,8 @@
                           <strong>Petition Section:</strong> Select the block, then use the Block settings panel on the
                           right to choose a petition and a section: Introduction, About, Detail, Letter, Sign Form,
                           Result, or Share. The selected petition section is previewed in the editor. If no petition is
-                          selected, choose one in the block settings before expecting the content preview.
+                          selected, choose one in the block settings before expecting the content preview. Colors and
+                          typography for petition sections are managed from the plugin options panel.
                         </li>
                         <li>
                           <strong>Petitions List:</strong> Add this block to display a petition listing. In the Block
@@ -535,6 +536,13 @@
                       <p>
                         Petition listings and shortcode-based petition sections use responsive grid styles included with
                         the plugin, so their layouts do not rely on Bootstrap classes supplied by a theme.
+                      </p>
+
+                      <p>
+                        Petitions Manager frontend styles and scripts load on petition pages and on pages that contain
+                        a Petitions Manager shortcode or block. The form validation script loads only when the
+                        external petition form is present. In the WordPress admin, plugin assets load on the
+                        dashboard, petition editor, and Petitions Manager settings and report screens.
                       </p>
 
                       <p>
@@ -566,7 +574,9 @@
                         Section. Next, select the Petition from
                         <em>Petitions</em>
                         drop down list.
-                        You will get all files downloaded information in report table.
+                        The report loads signature records in pages. Use the page-size selector and Previous or Next
+                        controls to browse the results. Click the Name/Email, Address/Country/IP, or Date &amp; Time
+                        heading to sort the report.
                       </p>
                       <div class="doc-img-box">
                         <a href="img/download_report_01.jpg" class="venobox">
@@ -580,14 +590,19 @@
                         You can also filter
                         <strong>petition sign data</strong>
                         based on custom date range. Check
-                        <em>Custom date range</em>
-                        check box and set
+                        <em>Filter by dates</em>
+                        checkbox and set
                         <em>Start</em>
                         &
                         <em>End</em>
                         date. Finally, click
                         <em>Generate Report</em>
                         button.
+                      </p>
+                      <p>
+                        Select visible signatures with the checkboxes and click <em>Delete selected</em> to remove
+                        them. Use <em>Reset Data</em> to remove all signatures for the selected petition. The date
+                        fields use your browser's native date controls.
                       </p>
                       <div class="doc-img-box">
                         <a href="img/download_report_02.jpg" class="venobox">
@@ -603,6 +618,11 @@
                         button to get the full report in
                         <strong>CSV</strong>
                         format.
+                      </p>
+                      <p>
+                        The WordPress Dashboard also includes a <strong>Petitions Overview</strong> widget. It shows
+                        the number of petitions created, successful published petitions marked as completed, published
+                        petitions still ongoing, and verified signatures received today.
                       </p>
                     </div>
                   </div>
@@ -704,6 +724,13 @@
                           <img class="img-fluid" src="img/shortcodes/result/result.jpg" alt="Petition Result" />
                         </a>
                       </div>
+                      <p>
+                        The Petition Result section displays multiple recent signatures in a vertically scrolling
+                        ticker. The list advances automatically while keeping several signatures visible. The ticker
+                        uses the browser's native animation support and stays static when reduced motion is enabled.
+                        Signature totals use a lightweight native count-up animation when they enter the viewport;
+                        the final value appears immediately for visitors who prefer reduced motion.
+                      </p>
                     </li>
                   </ul>
                 </div>
