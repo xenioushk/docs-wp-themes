@@ -1,23 +1,18 @@
 <!DOCTYPE html>
 
 <html lang="en">
-
 <head>
-  <title>Wish | Charity WordPress Theme Documentation</title>
-  <meta charset="utf-8" />
-  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
-  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-  <meta
-    content="Learn how to install the Wish charity WordPress theme, import demo content, configure theme options, and set up pages for a charity website."
-    name="description" />
-  <meta content="Md Mahbub Alam Khan" name="author" />
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
-    rel="stylesheet" type="text/css" />
-  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet" />
-  <link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet" />
-  <style>
+<title>Wish | Charity WordPress Theme Documentation</title>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<meta content="Learn how to install the Wish charity WordPress theme, import demo content, configure theme options, and set up pages for a charity website." name="description"/>
+<meta content="Md Mahbub Alam Khan" name="author"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
+<style>
     /* Documentation changelog toggle */
     #change_log .changelog-old,
     #changelog .changelog-old {
@@ -42,221 +37,213 @@
     }
   </style>
 </head>
-
 <body class="body-green">
-  <div class="page-wrapper">
-    <!-- ******Header****** -->
-    <header class="header" id="header">
-      <div class="container">
-        <div class="branding">
-          <h1 class="logo text-center">
-            <a href="index.html">
-              <span class="text-bold">
+<div class="page-wrapper">
+<!-- ******Header****** -->
+<header class="header" id="header">
+<div class="container">
+<div class="branding">
+<h1 class="logo text-center">
+<a href="index.html">
+<span class="text-bold">
                 Wish
-                <br />
+                <br/>
                 Charity WordPress Theme Documentation
               </span>
-            </a>
-          </h1>
-        </div>
-        <!-- branding-->
-      </div>
-    </header>
-    <div class="doc-wrapper">
-      <div class="container">
-        <div class="doc-body row">
-          <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-            <div class="doc-nav" id="doc-nav">
-              <nav class="nav doc-menu flex-column sticky" id="doc-menu">
-                <a class="nav-link scrollto sub-menu-sign" href="#theme-overview-section"
-                  title="Wish Theme Overview &amp; Installation">Theme Overview &amp; Installation</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#requirements" title="Theme Requirements">Requirements</a>
-                  <a class="nav-link scrollto" href="#theme_installation" title="Theme Installation">Theme
+</a>
+</h1>
+</div>
+<!-- branding-->
+</div>
+</header>
+<div class="doc-wrapper">
+<div class="container">
+<div class="doc-body row">
+<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+<div class="doc-nav" id="doc-nav">
+<nav class="nav doc-menu flex-column sticky" id="doc-menu">
+<a class="nav-link scrollto sub-menu-sign" href="#theme-overview-section" title="Wish Theme Overview &amp; Installation">Theme Overview &amp; Installation</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#requirements" title="Theme Requirements">Requirements</a>
+<a class="nav-link scrollto" href="#theme_installation" title="Theme Installation">Theme
                     Installation</a>
-                  <a class="nav-link scrollto" href="#child_theme_installation" title="Child Theme Installation">Child
+<a class="nav-link scrollto" href="#child_theme_installation" title="Child Theme Installation">Child
                     Theme Installation</a>
-                  <a class="nav-link scrollto" href="#import_demo_data" title="Import Demo Data">Import Demo Data</a>
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#wish-options" title="Wish Options">Theme Options
+<a class="nav-link scrollto" href="#import_demo_data" title="Import Demo Data">Import Demo Data</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#wish-options" title="Wish Options">Theme Options
                   Panel</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#setup_favicon">General</a>
-                  <a class="nav-link child-nav-link scrollto" href="#setup_favicon">Setup Favicon</a>
-                  <a class="nav-link child-nav-link scrollto" href="#customize_pre_load_screen">Setup Pre Load
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#setup_favicon">General</a>
+<a class="nav-link child-nav-link scrollto" href="#setup_favicon">Setup Favicon</a>
+<a class="nav-link child-nav-link scrollto" href="#customize_pre_load_screen">Setup Pre Load
                     Screen</a>
-                  <a class="nav-link child-nav-link scrollto" href="#customize_back_to_top_button">Setup Back To Top
+<a class="nav-link child-nav-link scrollto" href="#customize_back_to_top_button">Setup Back To Top
                     Button</a>
-                  <a class="nav-link scrollto" href="#setup_site_logo">Setup Site Logo</a>
-                  <a class="nav-link child-nav-link scrollto" href="#setup_site_logo">Image Logo</a>
-                  <a class="nav-link child-nav-link scrollto" href="#setup_site_text_logo">Text Logo</a>
-                  <a class="nav-link scrollto" href="#header_content">Header Content</a>
-                  <a class="nav-link child-nav-link scrollto" href="#tool_bar_customization">Toolbar</a>
-                  <a class="nav-link child-nav-link scrollto" href="#customize_menu_color">Navbar/Menu</a>
-                  <a class="nav-link child-nav-link scrollto" href="#header_middle_right_content">Header Middle &amp;
+<a class="nav-link scrollto" href="#setup_site_logo">Setup Site Logo</a>
+<a class="nav-link child-nav-link scrollto" href="#setup_site_logo">Image Logo</a>
+<a class="nav-link child-nav-link scrollto" href="#setup_site_text_logo">Text Logo</a>
+<a class="nav-link scrollto" href="#header_content">Header Content</a>
+<a class="nav-link child-nav-link scrollto" href="#tool_bar_customization">Toolbar</a>
+<a class="nav-link child-nav-link scrollto" href="#customize_menu_color">Navbar/Menu</a>
+<a class="nav-link child-nav-link scrollto" href="#header_middle_right_content">Header Middle &amp;
                     Right Content</a>
-                  <a class="nav-link child-nav-link scrollto" href="#social_icons">Social Icons</a>
-                  <a class="nav-link scrollto" href="#add_copyright_text">Footer Content</a>
-                  <a class="nav-link child-nav-link scrollto" href="#add_copyright_text">Copyright Text</a>
-                  <a class="nav-link scrollto" href="#typography_background_heading_widget_styles">Styling Options</a>
-                  <a class="nav-link child-nav-link scrollto" href="#typography_background_heading_widget_styles">Body
+<a class="nav-link child-nav-link scrollto" href="#social_icons">Social Icons</a>
+<a class="nav-link scrollto" href="#add_copyright_text">Footer Content</a>
+<a class="nav-link child-nav-link scrollto" href="#add_copyright_text">Copyright Text</a>
+<a class="nav-link scrollto" href="#typography_background_heading_widget_styles">Styling Options</a>
+<a class="nav-link child-nav-link scrollto" href="#typography_background_heading_widget_styles">Body
                     Styling</a>
-                  <a class="nav-link child-nav-link scrollto" href="#default_header_styling">Header Styling</a>
-                  <a class="nav-link child-nav-link scrollto" href="#bottom_widget_area_styling">Bottom Styling</a>
-                  <a class="nav-link child-nav-link scrollto" href="#footer_area_styling">Footer Styling</a>
-                  <a class="nav-link child-nav-link scrollto d-none" href="#header_style_1">Header Style 1</a>
-                  <a class="nav-link child-nav-link scrollto d-none" href="#header_style_2">Header Style 2</a>
-                  <a class="nav-link scrollto" href="#blog_settings">Blog Settings</a>
-                  <a class="nav-link scrollto" href="#global_color">WPBakery Elements</a>
-                  <a class="nav-link child-nav-link scrollto" href="#global_color">Global Color</a>
-                  <a class="nav-link child-nav-link scrollto" href="#section_headline">Section Headline</a>
-                  <!--<a class="nav-link scrollto" href="#default_header_styling">Default Header Styling</a>-->
-                  <!--<a class="nav-link scrollto" href="#bottom_widget_area_styling">Bottom Widget Area Styling</a>-->
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#adding-content" title="Setup Page Content">Setup Page
+<a class="nav-link child-nav-link scrollto" href="#default_header_styling">Header Styling</a>
+<a class="nav-link child-nav-link scrollto" href="#bottom_widget_area_styling">Bottom Styling</a>
+<a class="nav-link child-nav-link scrollto" href="#footer_area_styling">Footer Styling</a>
+<a class="nav-link child-nav-link scrollto d-none" href="#header_style_1">Header Style 1</a>
+<a class="nav-link child-nav-link scrollto d-none" href="#header_style_2">Header Style 2</a>
+<a class="nav-link scrollto" href="#blog_settings">Blog Settings</a>
+<a class="nav-link scrollto" href="#global_color">WPBakery Elements</a>
+<a class="nav-link child-nav-link scrollto" href="#global_color">Global Color</a>
+<a class="nav-link child-nav-link scrollto" href="#section_headline">Section Headline</a>
+<!--<a class="nav-link scrollto" href="#default_header_styling">Default Header Styling</a>-->
+<!--<a class="nav-link scrollto" href="#bottom_widget_area_styling">Bottom Widget Area Styling</a>-->
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#adding-content" title="Setup Page Content">Setup Page
                   Content</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#home-page" title="Home">Home Page</a>
-                  <a class="nav-link scrollto" href="#aboutus" title="About Us">About Us</a>
-                  <a class="nav-link scrollto" href="#services" title="About Us">Services</a>
-                  <a class="nav-link scrollto" href="#gallery" title="About Us">Gallery</a>
-                  <a class="nav-link scrollto" href="#contact" title="Become Volunteer">Contact</a>
-                  <a class="nav-link scrollto" href="#blog" title="Blog">Blog</a>
-                  <a class="nav-link scrollto" href="#donation" title="Donation">Donation</a>
-                  <a class="nav-link scrollto" href="#store" title="Store">Store</a>
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#menu_setup_section">Menu Setup</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#primary_menu">Primary/Main Menu</a>
-                  <a class="nav-link scrollto" href="#footer_menu">Footer Menu</a>
-                  <!--<a class="nav-link scrollto" href="#one_page_menu">One Page Menu</a>-->
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#widget_settings_section">Widgets Settings</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#blog_widget_area">Blog (Sidebar Right) Widget</a>
-                  <a class="nav-link scrollto" href="#blog_left_widget_area">Blog (Sidebar Left) Widget</a>
-                  <a class="nav-link scrollto" href="#footer_widget_area">Footer Widget</a>
-                  <a class="nav-link scrollto" href="#woocommerce_widget_area">WooCommerce Widget</a>
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp;
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#home-page" title="Home">Home Page</a>
+<a class="nav-link scrollto" href="#aboutus" title="About Us">About Us</a>
+<a class="nav-link scrollto" href="#services" title="About Us">Services</a>
+<a class="nav-link scrollto" href="#gallery" title="About Us">Gallery</a>
+<a class="nav-link scrollto" href="#contact" title="Become Volunteer">Contact</a>
+<a class="nav-link scrollto" href="#blog" title="Blog">Blog</a>
+<a class="nav-link scrollto" href="#donation" title="Donation">Donation</a>
+<a class="nav-link scrollto" href="#store" title="Store">Store</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#menu_setup_section">Menu Setup</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#primary_menu">Primary/Main Menu</a>
+<a class="nav-link scrollto" href="#footer_menu">Footer Menu</a>
+<!--<a class="nav-link scrollto" href="#one_page_menu">One Page Menu</a>-->
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#widget_settings_section">Widgets Settings</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#blog_widget_area">Blog (Sidebar Right) Widget</a>
+<a class="nav-link scrollto" href="#blog_left_widget_area">Blog (Sidebar Left) Widget</a>
+<a class="nav-link scrollto" href="#footer_widget_area">Footer Widget</a>
+<a class="nav-link scrollto" href="#woocommerce_widget_area">WooCommerce Widget</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp;
                   Miscellaneous</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#translate_theme" title="Theme Translation">Theme Translation</a>
-                  <a class="nav-link scrollto" href="#trouble_shoot" title="FAQ/Troubleshooting">Troubleshooting</a>
-                  <a class="nav-link scrollto" href="#upgrade_notes" title="Upgrade Notes">Upgrade Notes</a>
-                  <a class="nav-link scrollto" href="#changelog" title="Change Log">Change Log</a>
-                  <a class="nav-link scrollto" href="#credits" title="Sources and Credits">Sources &amp; Credits</a>
-                </nav>
-                <a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
-                <small>
-                  <i>Doc Last Update:</i>
-                  12/29/2026<span J/29/2026</span>
-                </small>
-              </nav>
-              <!-- doc-menu-->
-            </div>
-          </div>
-          <!-- doc-sidebar-->
-          <div class="doc-content col-md-9 col-12 order-1">
-            <div class="content-inner">
-              <section class="doc-section" id="theme-overview-section">
-                <h2 class="section-title">Theme's General Information</h2>
-                <div class="section-block">
-                  <ul class="square-list">
-                    <li>
-                      <strong>Version:</strong>
-                      <span class="ver">1.3.0</span>
-                    </li>
-                    <li>
-                      <strong>Recent Update:</strong>
-                      <span J/29/2026</span>
-                    </li>
-                    <li>
-                      <strong>Release Date:</strong>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#translate_theme" title="Theme Translation">Theme Translation</a>
+<a class="nav-link scrollto" href="#trouble_shoot" title="FAQ/Troubleshooting">Troubleshooting</a>
+<a class="nav-link scrollto" href="#upgrade_notes" title="Upgrade Notes">Upgrade Notes</a>
+<a class="nav-link scrollto" href="#changelog" title="Change Log">Change Log</a>
+<a class="nav-link scrollto" href="#credits" title="Sources and Credits">Sources &amp; Credits</a>
+</nav>
+<a class="nav-link" href="https://bluewindlab.net/all-products/" target="_blank">Our Products ↗️</a>
+<small><i>Doc Last Update:</i><span class="update">02/27/2026</span></small>
+</nav>
+<!-- doc-menu-->
+</div>
+</div>
+<!-- doc-sidebar-->
+<div class="doc-content col-md-9 col-12 order-1">
+<div class="content-inner">
+<section class="doc-section" id="theme-overview-section">
+<h2 class="section-title">Theme's General Information</h2>
+<div class="section-block">
+<ul class="square-list">
+<li>
+<strong>Version:</strong>
+<span class="ver">1.3.0</span>
+</li>
+<li>
+<strong>Recent Update:</strong>
+ <span class="update">02/27/2026</span></li>
+<li>
+<strong>Release Date:</strong>
                       09/01/2017
                     </li>
-                    <li>
-                      <strong>Get Premium Support:</strong>
-                      <a href="https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact">Send
+<li>
+<strong>Get Premium Support:</strong>
+<a href="https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact">Send
                         Message</a>
-                    </li>
-                    <li>
-                      <strong>Theme Created By</strong>
-                      <a href="https://themeforest.net/user/xenioushk" target="_blank">MD MAHBUB ALAM KHAN</a>
-                    </li>
-                    <li>
-                      <strong>Web Site:
+</li>
+<li>
+<strong>Theme Created By</strong>
+<a href="https://themeforest.net/user/xenioushk" target="_blank">MD MAHBUB ALAM KHAN</a>
+</li>
+<li>
+<strong>Web Site:
                       </strong>
-                      <a href="https://bluewindlab.net/">https://bluewindlab.net</a>
-                    </li>
-                    <li>
-                      <strong>Skype:
+<a href="https://bluewindlab.net/">https://bluewindlab.net</a>
+</li>
+<li>
+<strong>Skype:
                       </strong>
                       bluewindlab
                     </li>
-                  </ul>
-                  <p>
+</ul>
+<p>
                     First of all, thanks a lot for purchasing our theme. We hope you will like the WordPress theme, and
                     it would be great if you can spare a minute to rate it. Finally, If you need any support regarding
                     our theme, please feel free to contact us via our profile
                     page
                     <a href="https://bluewindlab.net/contact/" target="_blank">https://bluewindlab.net/contact/</a>
-                  </p>
-                </div>
-              </section>
-              <section class="doc-section" id="installation-section">
-                <div class="section-block" id="requirements">
-                  <h3 class="block-title">Requirements</h3>
-                  <p>You need at least WordPress version 4.7+ installed for this theme to work properly. It is strongly
+</p>
+</div>
+</section>
+<section class="doc-section" id="installation-section">
+<div class="section-block" id="requirements">
+<h3 class="block-title">Requirements</h3>
+<p>You need at least WordPress version 4.7+ installed for this theme to work properly. It is strongly
                     recommended that you always use the latest stable version of WordPress to ensure all known bugs and
                     security issues
                     are fixed. Other requirements:</p>
-                  <ul>
-                    <li>PHP version 5.3 or greater.</li>
-                    <li>MySQL version 5.0.15 or greater.</li>
-                  </ul>
-                </div>
-                <div class="section-block" id="theme_installation">
-                  <h3 class="block-title">Theme Installation</h3>
-                  <p>To install a theme, you must first upload the theme files and then activate the theme. The theme
+<ul>
+<li>PHP version 5.3 or greater.</li>
+<li>MySQL version 5.0.15 or greater.</li>
+</ul>
+</div>
+<div class="section-block" id="theme_installation">
+<h3 class="block-title">Theme Installation</h3>
+<p>To install a theme, you must first upload the theme files and then activate the theme. The theme
                     files can be uploaded in two ways:</p>
-                  <ul>
-                    <li>
-                      <strong>FTP Upload:</strong>
+<ul>
+<li>
+<strong>FTP Upload:</strong>
                       Using your FTP client, upload the non-zipped theme folder into the /wp-content/themes/ folder on
                       your server.
                     </li>
-                    <li>
-                      <strong>WordPress Upload:</strong>
+<li>
+<strong>WordPress Upload:</strong>
                       Navigate to Appearance &gt;&gt; Themes &gt;&gt; Add New &gt;&gt; Upload. Go to browse, and select
                       the zipped theme folder. Hit "Install Now" and the theme will be uploaded and installed.
                     </li>
-                  </ul>
-                  <p>
-                    <strong class="steps">Step 01:</strong>
+</ul>
+<p>
+<strong class="steps">Step 01:</strong>
                     Go to WP admin dashboard and click on
                     <em>Appearence &gt;&gt; Themes &gt;&gt; Add New</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/1.jpg">
-                      <img alt="Theme Installation (step 1) screenshot" class="img-fluid"
-                        src="img/installation/1.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/1.jpg">
+<img alt="Theme Installation (step 1) screenshot" class="img-fluid" src="img/installation/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                     Click on
                     <em>
                       Upload Theme</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/2.jpg">
-                      <img alt="Theme Installation (step 2) screenshot" class="img-fluid"
-                        src="img/installation/2.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 03:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/2.jpg">
+<img alt="Theme Installation (step 2) screenshot" class="img-fluid" src="img/installation/2.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03:</strong>
                     Browse the file
                     <em>
                       wish.zip
@@ -266,242 +253,233 @@
                       Install Now
                     </em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/3.jpg">
-                      <img alt="Theme Installation (step 3) screenshot" class="img-fluid"
-                        src="img/installation/3.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 04:</strong>
-                    <em>Activate
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/3.jpg">
+<img alt="Theme Installation (step 3) screenshot" class="img-fluid" src="img/installation/3.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 04:</strong>
+<em>Activate
                     </em>
                     the theme.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/4.jpg">
-                      <img alt="Theme Installation (step 4) screenshot" class="img-fluid"
-                        src="img/installation/4.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 05:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/4.jpg">
+<img alt="Theme Installation (step 4) screenshot" class="img-fluid" src="img/installation/4.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 05:</strong>
                     Click on
                     <em>Begin Installing Plugins</em>
                     link.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/5.jpg">
-                      <img alt="Theme Installation (step 5) screenshot" class="img-fluid"
-                        src="img/installation/5.jpg" />
-                    </a>
-                  </div>
-                  <h4>Please install and activate the following pre-packaged plugins:</h4>
-                  <ul class="square-list">
-                    <li>One Click Demo Import. (Required, but you can deactivate it after import demo data).</li>
-                    <li>WPBakery Page Builder(Visual Composer). (Required)</li>
-                    <li>Redux Framework. (Required)</li>
-                    <li>Wish VC Addons. (Required).</li>
-                    <li>Cause Manager. (Required).</li>
-                    <li>Custom Events Calendar Shortcode. (Required).</li>
-                    <li>Seamless Donations. (Required).</li>
-                    <li>BWL News Manager. (Required).</li>
-                    <li>Contact Form 7.(Required)</li>
-                    <li>Mailchimp For Wp. (Required)</li>
-                    <li>Woocommerce. (Optional, If you want to run a shop install and activate it).</li>
-                    <li>Widget Importer &amp; Exporter. (Required, but you can deactivate it after import demo data).
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/5.jpg">
+<img alt="Theme Installation (step 5) screenshot" class="img-fluid" src="img/installation/5.jpg"/>
+</a>
+</div>
+<h4>Please install and activate the following pre-packaged plugins:</h4>
+<ul class="square-list">
+<li>One Click Demo Import. (Required, but you can deactivate it after import demo data).</li>
+<li>WPBakery Page Builder(Visual Composer). (Required)</li>
+<li>Redux Framework. (Required)</li>
+<li>Wish VC Addons. (Required).</li>
+<li>Cause Manager. (Required).</li>
+<li>Custom Events Calendar Shortcode. (Required).</li>
+<li>Seamless Donations. (Required).</li>
+<li>BWL News Manager. (Required).</li>
+<li>Contact Form 7.(Required)</li>
+<li>Mailchimp For Wp. (Required)</li>
+<li>Woocommerce. (Optional, If you want to run a shop install and activate it).</li>
+<li>Widget Importer &amp; Exporter. (Required, but you can deactivate it after import demo data).
                     </li>
-                    <li>WordPress Importer. (Required, but you can deactivate it after import demo data).</li>
-                  </ul>
-                  <p>
-                    <strong>N.B:
+<li>WordPress Importer. (Required, but you can deactivate it after import demo data).</li>
+</ul>
+<p>
+<strong>N.B:
                     </strong>All plugins must be installed and activated if you want your site to look exactly like
                     demo.
                   </p>
-                  <p>
-                    <strong class="steps">Step 06:</strong>
+<p>
+<strong class="steps">Step 06:</strong>
                     Select the plugins to
                     <em>
                       Install and click Apply</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/6.jpg">
-                      <img alt="Please install and activate the following pre-packaged plugins (step 6) screenshot"
-                        class="img-fluid" src="img/installation/6.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 07:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/6.jpg">
+<img alt="Please install and activate the following pre-packaged plugins (step 6) screenshot" class="img-fluid" src="img/installation/6.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 07:</strong>
                     After install the plugin click on
                     <em>
                       Return to Required Plugins Installer</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/7.jpg">
-                      <img alt="Please install and activate the following pre-packaged plugins (step 7) screenshot"
-                        class="img-fluid" src="img/installation/7.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 08:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/7.jpg">
+<img alt="Please install and activate the following pre-packaged plugins (step 7) screenshot" class="img-fluid" src="img/installation/7.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 08:</strong>
                     Select the plugin to
                     <em>
                       Activate and click Apply</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/8.jpg">
-                      <img alt="Please install and activate the following pre-packaged plugins (step 8) screenshot"
-                        class="img-fluid" src="img/installation/8.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 09:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/8.jpg">
+<img alt="Please install and activate the following pre-packaged plugins (step 8) screenshot" class="img-fluid" src="img/installation/8.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 09:</strong>
                     After active the plugin click on
                     <em>
                       Return to the Dashboard</em>.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/installation/9.jpg">
-                      <img alt="Please install and activate the following pre-packaged plugins (step 9) screenshot"
-                        class="img-fluid" src="img/installation/9.jpg" />
-                    </a>
-                  </div>
-                </div>
-                <div class="section-block" id="child_theme_installation">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Child Theme Installation</h3>
-                      <p>The Installation process of a child theme is similar to the parent WordPress theme. Please note
+<div class="doc-img-box">
+<a class="venobox" href="img/installation/9.jpg">
+<img alt="Please install and activate the following pre-packaged plugins (step 9) screenshot" class="img-fluid" src="img/installation/9.jpg"/>
+</a>
+</div>
+</div>
+<div class="section-block" id="child_theme_installation">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Child Theme Installation</h3>
+<p>The Installation process of a child theme is similar to the parent WordPress theme. Please note
                         that the A Child theme is often used by the developers who want to override/extend a theme's
                         features or functionalities
                         without changing the parent theme's codes. You will get the child theme zip file inside the
                         theme package.</p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/installation/child_theme/1.jpg">
-                          <img alt="Child Theme Installation (step 1) screenshot" class="img-fluid"
-                            src="img/installation/child_theme/1.jpg" />
-                        </a>
-                      </div>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/installation/child_theme/1_output.jpg">
-                          <img alt="Output (step 1) screenshot" class="img-fluid"
-                            src="img/installation/child_theme/1_output.jpg" />
-                        </a>
-                      </div>
-                      <div class="callout-block callout-danger">
-                        <div class="icon-holder">
-                          <i class="fas fa-exclamation-triangle text-white"></i>
-                        </div>
-                        <div class="content">
-                          <p>If you are not an expert on customizing the WordPress child theme, you can skip this child
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/child_theme/1.jpg">
+<img alt="Child Theme Installation (step 1) screenshot" class="img-fluid" src="img/installation/child_theme/1.jpg"/>
+</a>
+</div>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/child_theme/1_output.jpg">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/installation/child_theme/1_output.jpg"/>
+</a>
+</div>
+<div class="callout-block callout-danger">
+<div class="icon-holder">
+<i class="fas fa-exclamation-triangle text-white"></i>
+</div>
+<div class="content">
+<p>If you are not an expert on customizing the WordPress child theme, you can skip this child
                             theme part.</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="import_demo_data">
-                  <h3 class="block-title">Import Demo Data</h3>
-                  <p>Usually, creating a website from the beginning is a time-consuming and challenging process. The
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="import_demo_data">
+<h3 class="block-title">Import Demo Data</h3>
+<p>Usually, creating a website from the beginning is a time-consuming and challenging process. The
                     theme comes with the most popular
                     <strong>'One Click Demo Installation'</strong>
                     feature, which allows you to get the site
                     ready precisely like the theme demo within a few minutes.
                   </p>
-                  <p>
-                    <strong class="steps">Few Important Notes:</strong>
-                    <br />
-                  </p>
-                  <ul>
-                    <li>Make sure that Wish Parent Theme has been installed and activated in your site.</li>
-                    <li>You're previous data and settings may be removed/modified after importing demo data. So, we
+<p>
+<strong class="steps">Few Important Notes:</strong>
+<br/>
+</p>
+<ul>
+<li>Make sure that Wish Parent Theme has been installed and activated in your site.</li>
+<li>You're previous data and settings may be removed/modified after importing demo data. So, we
                       highly recommend to import demo data in a fresh WordPress site.</li>
-                    <li>It may be take bit long time to import all the images and data from our server. So, please keep
+<li>It may be take bit long time to import all the images and data from our server. So, please keep
                       patience while importing process is running in your site. In general case, It will not take more
                       than 3-5 Min.</li>
-                    <li>You can deactivate
+<li>You can deactivate
                       <strong>One Click Demo Import</strong>
                       plugin after completing import task.
                     </li>
-                  </ul>
-                  <p>Please follow the steps -</p>
-                  <p>
-                    <strong class="steps">Step 01:</strong>
+</ul>
+<p>Please follow the steps -</p>
+<p>
+<strong class="steps">Step 01:</strong>
                     Make sure you have installed and activated
                     <em>One Click Demo Import</em>
                     plugin.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/import_data/1.jpg">
-                      <img alt="Import Demo Data (step 1) screenshot" class="img-fluid" src="img/import_data/1.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/import_data/1.jpg">
+<img alt="Import Demo Data (step 1) screenshot" class="img-fluid" src="img/import_data/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                     Go to
                     <em>Appearance &gt;&gt; Import Demo Data</em>
                     page.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/import_data/2.jpg">
-                      <img alt="Import Demo Data (step 2) screenshot" class="img-fluid" src="img/import_data/2.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 03:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/import_data/2.jpg">
+<img alt="Import Demo Data (step 2) screenshot" class="img-fluid" src="img/import_data/2.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03:</strong>
                     Click
                     <em>Import Demo Data</em>
                     button. It will take few min to complete import process. So, keep patience until import process
                     completed successfully.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/import_data/3.jpg">
-                      <img alt="Import Demo Data (step 3) screenshot" class="img-fluid" src="img/import_data/3.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 04:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/import_data/3.jpg">
+<img alt="Import Demo Data (step 3) screenshot" class="img-fluid" src="img/import_data/3.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 04:</strong>
                     Once completed import process successfully, you will get following success message.
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/import_data/4.jpg">
-                      <img alt="Import Demo Data (step 4) screenshot" class="img-fluid" src="img/import_data/4.jpg" />
-                    </a>
-                  </div>
-                  <p>
-                    <strong class="steps">Step 05:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/import_data/4.jpg">
+<img alt="Import Demo Data (step 4) screenshot" class="img-fluid" src="img/import_data/4.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 05:</strong>
                     Check Result -
                   </p>
-                  <div class="doc-img-box">
-                    <a class="venobox" href="img/import_data/5.jpg">
-                      <img alt="Import Demo Data (step 5) screenshot" class="img-fluid" src="img/import_data/5.jpg" />
-                    </a>
-                  </div>
-                </div>
-              </section>
-              <!--  Theme Options Panel Section -->
-              <section class="doc-section" id="wish-options">
-                <h2 class="section-title">Theme Options Panel</h2>
-                <p>
-                  <strong>Wish</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/import_data/5.jpg">
+<img alt="Import Demo Data (step 5) screenshot" class="img-fluid" src="img/import_data/5.jpg"/>
+</a>
+</div>
+</div>
+</section>
+<!--  Theme Options Panel Section -->
+<section class="doc-section" id="wish-options">
+<h2 class="section-title">Theme Options Panel</h2>
+<p>
+<strong>Wish</strong>
                   comes with a significant amount of options to customize the theme layouts. Go to the
                   <em>Wish Options</em>
                   from the left panel. You will get all the premium options to customize the theme according
                   to your specifications.
                 </p>
-                <div class="section-block" id="setup_favicon">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Setup Favicon</h3>
-                      <p>
-                        <strong class="steps">Step 01:</strong>
+<div class="section-block" id="setup_favicon">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Setup Favicon</h3>
+<p>
+<strong class="steps">Step 01:</strong>
                         From WP admin menu, navigate to
                         <em>Restore Options &gt;&gt; General</em>
                         tab.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<p>
+<strong class="steps">Step 02:</strong>
                         The
                         <strong>Favicon</strong>
                         option allows uploading a custom favicon for the site. Recommended icon size is
@@ -510,47 +488,45 @@
                         <strong>PNG</strong>
                         format.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/general/favicon/1.jpg">
-                          <img alt="Setup Favicon (step 1) screenshot" class="img-fluid"
-                            src="img/options/general/favicon/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/general/favicon/1.jpg">
+<img alt="Setup Favicon (step 1) screenshot" class="img-fluid" src="img/options/general/favicon/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/general/favicon/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Custmoize Pre Load Screen -->
-                <div class="section-block" id="customize_pre_load_screen">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Customize Pre Load Screen</h3>
-                      <p>
-                        <strong class="steps">Step 01:</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/general/favicon/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Custmoize Pre Load Screen -->
+<div class="section-block" id="customize_pre_load_screen">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Customize Pre Load Screen</h3>
+<p>
+<strong class="steps">Step 01:</strong>
                         From WP admin menu, navigate to
                         <em>Restore Options &gt;&gt; General</em>
                         tab.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<p>
+<strong class="steps">Step 02:</strong>
                         Next, If you want to disable the Pre-loading screen, turn
                         <em>ON</em>
                         the
                         <em>Disable Preloader?</em>
                         option.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         The
                         <strong>Pre Loading Icon</strong>
                         option allows uploading a custom icon for the Pre loading screen. Recommended icon size is
@@ -559,47 +535,45 @@
                         <strong>GIF</strong>
                         format.
                       </p>
-                      <p>
-                        <strong class="steps">Step 04:</strong>
+<p>
+<strong class="steps">Step 04:</strong>
                         From the
                         <strong>Preloader Background</strong>
                         option, set the custom background color of the preloading screen.
-                        <br /><strong>Default:</strong>
+                        <br/><strong>Default:</strong>
                         #FFFFFF
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/general/preload/1.jpg">
-                          <img alt="Customize Pre Load Screen (step 1) screenshot" class="img-fluid"
-                            src="img/options/general/preload/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 05:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/general/preload/1.jpg">
+<img alt="Customize Pre Load Screen (step 1) screenshot" class="img-fluid" src="img/options/general/preload/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 05:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/general/preload/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Customize Back To Top Button -->
-                <div class="section-block" id="customize_back_to_top_button">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Customize Back To Top Button</h3>
-                      <p>
-                        <strong class="steps">Step 01:</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/general/preload/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Customize Back To Top Button -->
+<div class="section-block" id="customize_back_to_top_button">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Customize Back To Top Button</h3>
+<p>
+<strong class="steps">Step 01:</strong>
                         From WP admin menu, navigate to
                         <em>Restore Options &gt;&gt; General</em>
                         tab.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<p>
+<strong class="steps">Step 02:</strong>
                         Next, If you want to remove/disable the
                         <strong>Back To Top</strong>
                         button, turn
@@ -608,54 +582,52 @@
                         <em>Disable Back To Top?</em>
                         option.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         From the
                         <strong>Back To Top Button Background</strong>
                         option, set the custom background color of the button.
-                        <br /><strong>Default:</strong>
+                        <br/><strong>Default:</strong>
                         #F69323
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/general/backtotop/1.jpg">
-                          <img alt="Customize Back To Top Button (step 1) screenshot" class="img-fluid"
-                            src="img/options/general/backtotop/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 04:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/general/backtotop/1.jpg">
+<img alt="Customize Back To Top Button (step 1) screenshot" class="img-fluid" src="img/options/general/backtotop/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 04:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/general/backtotop/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Customize Image Logo -->
-                <div class="section-block" id="setup_site_logo">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Setup Site Logo (Image Logo)</h3>
-                      <p>
-                        <strong class="steps">Step 01:</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/general/backtotop/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Customize Image Logo -->
+<div class="section-block" id="setup_site_logo">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Setup Site Logo (Image Logo)</h3>
+<p>
+<strong class="steps">Step 01:</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Logo</em>
                         tab.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<p>
+<strong class="steps">Step 02:</strong>
                         Next, from the
                         <strong>Logo Type Option</strong>, click on the
                         <strong>Image</strong>
                         button.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         The
                         <strong>Upload Logo</strong>
                         option allows uploading a custom logo. Recommended icon size is
@@ -664,53 +636,52 @@
                         <strong>JPEG/PNG</strong>
                         format.
                       </p>
-                      <p>
-                        <strong class="steps">Step 04:</strong>
+<p>
+<strong class="steps">Step 04:</strong>
                         To align the logo perfectly in the header area, you can add custom values in
                         <strong>Logo Margin</strong>
                         &amp;
                         <strong>Logo Padding</strong>
                         options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/logo/1.jpg">
-                          <img alt="Setup Site Logo (Image Logo) (step 1) screenshot" class="img-fluid"
-                            src="img/options/logo/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 05:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/logo/1.jpg">
+<img alt="Setup Site Logo (Image Logo) (step 1) screenshot" class="img-fluid" src="img/options/logo/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 05:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/logo/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Customize Text Logo -->
-                <div class="section-block" id="setup_site_text_logo">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Setup Site Logo (Text Logo)</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/logo/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Customize Text Logo -->
+<div class="section-block" id="setup_site_text_logo">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Setup Site Logo (Text Logo)</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Logo</em>
                         tab.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<p>
+<strong class="steps">Step 02:</strong>
                         Next, from the
                         <strong>Logo Type Option</strong>, click on the
                         <strong>Text</strong>
                         button.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         The
                         <strong>Logo Text</strong>
                         option allows add a custom text logo. Additionally, you can set
@@ -719,572 +690,546 @@
                         <strong>Logo Font</strong>
                         option.
                       </p>
-                      <p>
-                        <strong class="steps">Step 04:</strong>
+<p>
+<strong class="steps">Step 04:</strong>
                         To align the logo perfectly in the header area, you can add custom values in
                         <strong>Logo Margin</strong>
                         &amp;
                         <strong>Logo Padding</strong>
                         options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/logo/text_logo/1.jpg">
-                          <img alt="Setup Site Logo (Text Logo) (step 1) screenshot" class="img-fluid"
-                            src="img/options/logo/text_logo/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 05:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/logo/text_logo/1.jpg">
+<img alt="Setup Site Logo (Text Logo) (step 1) screenshot" class="img-fluid" src="img/options/logo/text_logo/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 05:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/logo/text_logo/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Customize Headers -->
-                <div class="section-block" id="header_content">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Header Content</h3>
-                      <p>Restore WordPress theme comes with a custom toolbar layout style.</p>
-                    </div>
-                  </div>
-                </div>
-                <!-- Toolbar -->
-                <div class="section-block" id="tool_bar_customization">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h4 class="block-title">Toolbar</h4>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/logo/text_logo/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Customize Headers -->
+<div class="section-block" id="header_content">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Header Content</h3>
+<p>Restore WordPress theme comes with a custom toolbar layout style.</p>
+</div>
+</div>
+</div>
+<!-- Toolbar -->
+<div class="section-block" id="tool_bar_customization">
+<div class="row">
+<div class="col-md-12 col-12">
+<h4 class="block-title">Toolbar</h4>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Header Content &gt;&gt; Toolbar</em>
                         tab.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/header_content/toolbar/1.jpg">
-                          <img alt="Toolbar (step 1) screenshot" class="img-fluid"
-                            src="img/options/header_content/toolbar/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/header_content/toolbar/1.jpg">
+<img alt="Toolbar (step 1) screenshot" class="img-fluid" src="img/options/header_content/toolbar/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can enable/disable toolbar. You can also customize toolbar color, font size, texts and set
                         padding according to your requirement.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <!--  Toolbar Layout 01 -->
-                      <h3 class="block-title">Toolbar Sample HTML Code</h3>
-                      <p>
-                        <strong>Toolbar Left Content:</strong>
-                      </p>
-                      <pre class="language-markup line-numbers">
+<!--  Toolbar Layout 01 -->
+<h3 class="block-title">Toolbar Sample HTML Code</h3>
+<p>
+<strong>Toolbar Left Content:</strong>
+</p>
+<pre class="language-markup line-numbers">
 <code>&lt;span class="margin-right20"&gt;<br/>
 &lt;i class="fa fa-phone-square"&gt;&lt;/i&gt; (+01) 284-5321-5831<br/>
 &lt;/span&gt;<br/>
 &lt;a href="mailto:info@restore.org"&gt;<br/>
 &lt;i class="fa fa-paper-plane"&gt;&lt;/i&gt; info@restore.org<br/>
 &lt;/a&gt;</code></pre>
-                      <p>
-                        <strong>Toolbar Right Content:</strong>
-                      </p>
-                      <pre class="language-markup line-numbers">
+<p>
+<strong>Toolbar Right Content:</strong>
+</p>
+<pre class="language-markup line-numbers">
 <code>&lt;i class="fa fa-map-marker"&gt;&lt;/i&gt; 504 Syl Avenue, Sylhet 1214, Finland</code></pre>
-                      <pre class="language-markup line-numbers"><code>&lt;span class="margin-right20"&gt;
+<pre class="language-markup line-numbers"><code>&lt;span class="margin-right20"&gt;
 &lt;i class="fa fa-phone-square"&gt;&lt;/i&gt; (+01) 284-5321-5831
 &lt;/span&gt;
 &lt;a href="mailto:info@restore.org"&gt;
 &lt;i class="fa fa-paper-plane"&gt;&lt;/i&gt; info@restore.org
 &lt;/a&gt;</code></pre>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/header_content/toolbar/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Menu Color  -->
-                <div class="section-block" id="customize_menu_color">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Customize Menu/Navigation Color</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/header_content/toolbar/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Menu Color  -->
+<div class="section-block" id="customize_menu_color">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Customize Menu/Navigation Color</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Header Content &gt;&gt; Navbar</em>
                         tab.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/header_content/navbar/1.jpg">
-                          <img alt="Customize Menu/Navigation Color (step 1) screenshot" class="img-fluid"
-                            src="img/options/header_content/navbar/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/header_content/navbar/1.jpg">
+<img alt="Customize Menu/Navigation Color (step 1) screenshot" class="img-fluid" src="img/options/header_content/navbar/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can customize menu color, menu item background, menu fonts and set padding/margin according
                         to your requirement.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/header_content/navbar/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!--  Header Middle & Right Content -->
-                <div class="section-block" id="header_middle_right_content">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Header Middle &amp; Right Content</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/header_content/navbar/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!--  Header Middle & Right Content -->
+<div class="section-block" id="header_middle_right_content">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Header Middle &amp; Right Content</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Header Content &gt;&gt; Header Middle &amp; Right Content</em>
                         tab.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/header_content/header_middle_content/1.jpg">
-                          <img alt="Header Middle &amp; Right Content (step 1) screenshot" class="img-fluid"
-                            src="img/options/header_content/header_middle_content/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/header_content/header_middle_content/1.jpg">
+<img alt="Header Middle &amp; Right Content (step 1) screenshot" class="img-fluid" src="img/options/header_content/header_middle_content/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can customize menu color, menu item background, menu fonts and set padding/margin according
                         to your requirement.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/header_content/header_middle_content/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- Social Icons  -->
-                <div class="section-block" id="social_icons">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Social Icons</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/header_content/header_middle_content/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Social Icons  -->
+<div class="section-block" id="social_icons">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Social Icons</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Header Content &gt;&gt; Social Icons</em>
                         tab.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a class="venobox" href="img/options/header_content/social_icons/1.jpg">
-                          <img alt="Social Icons (step 1) screenshot" class="img-fluid"
-                            src="img/options/header_content/social_icons/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/options/header_content/social_icons/1.jpg">
+<img alt="Social Icons (step 1) screenshot" class="img-fluid" src="img/options/header_content/social_icons/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can customize menu color, menu item background, menu fonts and set padding/margin according
                         to your requirement.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/header_content/social_icons/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- Copyright Text  -->
-                <div class="section-block" id="add_copyright_text">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Add Copyright Text</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/header_content/social_icons/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Copyright Text  -->
+<div class="section-block" id="add_copyright_text">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Add Copyright Text</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Footer Content</em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/footer_content/copyright/1.jpg">
-                          <img alt="Add Copyright Text (step 1) screenshot" class="img-fluid"
-                            src="img/options/footer_content/copyright/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/footer_content/copyright/1.jpg">
+<img alt="Add Copyright Text (step 1) screenshot" class="img-fluid" src="img/options/footer_content/copyright/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom copyright text according to your requirement. You can also disable this
                         copyright text section.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/footer_content/copyright/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="typography_background_heading_widget_styles">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Setup theme Typography, background, Heading &amp; Sidebar(Widget) styles
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/footer_content/copyright/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="typography_background_heading_widget_styles">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Setup theme Typography, background, Heading &amp; Sidebar(Widget) styles
                       </h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Styling Options &gt;&gt; Body Styling
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/styling_options/body/1.jpg">
-                          <img
-                            alt="Setup theme Typography, background, Heading &amp; Sidebar(Widget) styles (step 1) screenshot"
-                            class="img-fluid" src="img/options/styling_options/body/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/styling_options/body/1.jpg">
+<img alt="Setup theme Typography, background, Heading &amp; Sidebar(Widget) styles (step 1) screenshot" class="img-fluid" src="img/options/styling_options/body/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set body background, fonts, text size, link colors according to your requirements. Also,
                         you can manage heading(h1,h2,h3,h4,h5,h6) color and font size. You can
                         set theme sidebar(widget) background and fonts from body styling section.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="default_header_styling">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Header Styling</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+<div class="section-block" id="default_header_styling">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Header Styling</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Styling Options &gt;&gt; Header Styling
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/styling_options/header/1.jpg">
-                          <img alt="Header Styling (step 1) screenshot" class="img-fluid"
-                            src="img/options/styling_options/header/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/styling_options/header/1.jpg">
+<img alt="Header Styling (step 1) screenshot" class="img-fluid" src="img/options/styling_options/header/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can enable/disable sticky header option from here. Also, set custom font and background
                         color of default header and after sticky position font and background color.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/styling_options/header/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="bottom_widget_area_styling">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Bottom Widget Area Styling</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/styling_options/header/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="bottom_widget_area_styling">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Bottom Widget Area Styling</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Styling Options &gt;&gt; Bottom Styling
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/styling_options/bottom/1.jpg">
-                          <img alt="Bottom Widget Area Styling (step 1) screenshot" class="img-fluid"
-                            src="img/options/styling_options/bottom/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/styling_options/bottom/1.jpg">
+<img alt="Bottom Widget Area Styling (step 1) screenshot" class="img-fluid" src="img/options/styling_options/bottom/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/styling_options/bottom/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="footer_area_styling">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Footer Styling ( Copyright Text Area )</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/styling_options/bottom/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="footer_area_styling">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Footer Styling ( Copyright Text Area )</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Styling Options &gt;&gt; Footer Styling
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/styling_options/footer/1.jpg">
-                          <img alt="Footer Styling ( Copyright Text Area ) (step 1) screenshot" class="img-fluid"
-                            src="img/options/styling_options/footer/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/styling_options/footer/1.jpg">
+<img alt="Footer Styling ( Copyright Text Area ) (step 1) screenshot" class="img-fluid" src="img/options/styling_options/footer/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box text-left">
-                        <img alt="Output (step 1) screenshot" class="img-fluid"
-                          src="img/options/styling_options/footer/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- Customize Headers  -->
-                <div class="section-block d-none" id="header_style_1">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Header Style 1</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box text-left">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/styling_options/footer/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Customize Headers  -->
+<div class="section-block d-none" id="header_style_1">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Header Style 1</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Customize Headers &gt;&gt; Header Style 1
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/customize_headers/header_style_1/1.jpg">
-                          <img alt="Header Style 1 screenshot" class="img-fluid"
-                            src="img/options/customize_headers/header_style_1/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/customize_headers/header_style_1/1.jpg">
+<img alt="Header Style 1 screenshot" class="img-fluid" src="img/options/customize_headers/header_style_1/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block d-none" id="header_style_2">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Header Style 2</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+<div class="section-block d-none" id="header_style_2">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Header Style 2</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Customize Headers &gt;&gt; Header Style 2
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/customize_headers/header_style_2/1.jpg">
-                          <img alt="Header Style 2 screenshot" class="img-fluid"
-                            src="img/options/customize_headers/header_style_2/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/customize_headers/header_style_2/1.jpg">
+<img alt="Header Style 2 screenshot" class="img-fluid" src="img/options/customize_headers/header_style_2/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                    </div>
-                  </div>
-                </div>
-                <!-- Blog Settings  -->
-                <div class="section-block" id="blog_settings">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Blog Settings</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+<!-- Blog Settings  -->
+<div class="section-block" id="blog_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Blog Settings</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; Blog Settings
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/blog_settings/1.jpg">
-                          <img alt="Blog Settings (step 1) screenshot" class="img-fluid"
-                            src="img/options/blog_settings/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/blog_settings/1.jpg">
+<img alt="Blog Settings (step 1) screenshot" class="img-fluid" src="img/options/blog_settings/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/blog_settings/1_output.jpg">
-                          <img alt="Output (step 1) screenshot" class="img-fluid"
-                            src="img/options/blog_settings/1_output.jpg" />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- WPBakery Elements  -->
-                <div class="section-block" id="global_color">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Global Color</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/blog_settings/1_output.jpg">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/options/blog_settings/1_output.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- WPBakery Elements  -->
+<div class="section-block" id="global_color">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Global Color</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; WPBakery Elements &gt;&gt; Global Color
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/wpbakery_elements/global_color/1.jpg">
-                          <img alt="Global Color (step 1) screenshot" class="img-fluid"
-                            src="img/options/wpbakery_elements/global_color/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/wpbakery_elements/global_color/1.jpg">
+<img alt="Global Color (step 1) screenshot" class="img-fluid" src="img/options/wpbakery_elements/global_color/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="section_headline">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Section Headline</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+<div class="section-block" id="section_headline">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Section Headline</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         From Admin menu, navigate to
                         <em>Restore Options &gt;&gt; WPBakery Elements &gt;&gt; Section Headline
                         </em>
                         tab.
                       </p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/options/wpbakery_elements/section_headline/1.jpg">
-                          <img alt="Section Headline (step 1) screenshot" class="img-fluid"
-                            src="img/options/wpbakery_elements/section_headline/1.jpg" />
-                        </a>
-                      </div>
-                      <p>
-                        <strong class="steps">Step 02:</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/options/wpbakery_elements/section_headline/1.jpg">
+<img alt="Section Headline (step 1) screenshot" class="img-fluid" src="img/options/wpbakery_elements/section_headline/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02:</strong>
                         You can set custom background image and background color bottom. Also, customize bottom widget
                         fonts and colors.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03:</strong>
+<p>
+<strong class="steps">Step 03:</strong>
                         Finally, click
                         <strong>Save Changes</strong>
                         button to save the settings.
                       </p>
-                    </div>
-                  </div>
-                </div>
-              </section>
-              <section class="doc-section" id="adding-content">
-                <h2 class="section-title">Setup Page Content</h2>
-                <p>Check the different part creation/editing process (Home, Pages- About Us, Contact Us Etc.)</p>
-                <p>The following part of the documentation consider that you already read (if not then it is strongly
+</div>
+</div>
+</div>
+</section>
+<section class="doc-section" id="adding-content">
+<h2 class="section-title">Setup Page Content</h2>
+<p>Check the different part creation/editing process (Home, Pages- About Us, Contact Us Etc.)</p>
+<p>The following part of the documentation consider that you already read (if not then it is strongly
                   recommend that you read them first) the
                   <em>documentation of Visual Composer</em>. It is available in the documentation
                   folder and can able to
                   <em>use drag n drop page builder</em>
                   etc.
                 </p>
-              </section>
-              <section class="doc-section" id="home-page">
-                <h2 class="section-title">Home Page</h2>
-                <p>1. Go to
+</section>
+<section class="doc-section" id="home-page">
+<h2 class="section-title">Home Page</h2>
+<p>1. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>2. Input the
+<p>2. Input the
                   <em>title "Home"</em>
                   of the page. From the right side
                   <em>Page Attribute</em>, select
@@ -1298,8 +1243,8 @@
                     Display" to "Hide", "Post Meta Display" to "Hide", "Visual Composer Page" to "Yes"</em>
                   .
                 </p>
-                <p>
-                  <strong>Note:
+<p>
+<strong>Note:
                   </strong>
                   To select the
                   <em>Custom Header for any One Pages, just go to any page</em>
@@ -1328,65 +1273,59 @@
                   <em>Visual Composer</em>
                   drag n drop process
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 29) screenshot"
-                      class="img-fluid" src="img/29.jpg" /></a>
-                </div>
-                <p>4. Click on
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 29) screenshot" class="img-fluid" src="img/29.jpg"/></a>
+</div>
+<p>4. Click on
                   <em>Add New Element</em>
                   to achieve a
                   <em>Row</em>
                   of Visual Composer
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 30) screenshot"
-                      class="img-fluid" src="img/30.jpg" /></a>
-                </div>
-                <p>5. Inside the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 30) screenshot" class="img-fluid" src="img/30.jpg"/></a>
+</div>
+<p>5. Inside the
                   <em>Row</em>
                   you can add different elements by drag n drop Visual Composer
                 </p>
-                <p>6. In the One Page's different Row's we added different VC Elements<em>Wiz Button, Wiz Heading, Wiz
+<p>6. In the One Page's different Row's we added different VC Elements<em>Wiz Button, Wiz Heading, Wiz
                     Highlights, Wiz Slider, Wiz Team, Wiz Testimonial etc</em>, you can also add different Visual
                   Composer elements as well
                   in other different
                   <em>Row's</em>
                   according to your needs
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page screenshot" class="img-fluid"
-                      src="img/31p.jpg" /></a>
-                </div>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page screenshot" class="img-fluid"
-                      src="img/32p.jpg" /></a>
-                </div>
-                <p>7. Here are the screenshot of
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page screenshot" class="img-fluid" src="img/31p.jpg"/></a>
+</div>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page screenshot" class="img-fluid" src="img/32p.jpg"/></a>
+</div>
+<p>7. Here are the screenshot of
                   <em>Different Elements</em>
                   we used in the
                   <em>Home Page 1</em>
-                </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 33) screenshot"
-                      class="img-fluid" src="img/33-1.jpg" /></a>
-                </div>
-                <p>8. Here are the screenshot of
+</p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 33) screenshot" class="img-fluid" src="img/33-1.jpg"/></a>
+</div>
+<p>8. Here are the screenshot of
                   <em>Different Elements</em>
                   we used in the
                   <em>Home Page 2</em>
-                </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 34) screenshot"
-                      class="img-fluid" src="img/34-1.jpg" /></a>
-                </div>
-              </section>
-              <section class="doc-section" id="aboutus">
-                <h2 class="section-title">About Us</h2>
-                <p>1. Go to
+</p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Home Page (step 34) screenshot" class="img-fluid" src="img/34-1.jpg"/></a>
+</div>
+</section>
+<section class="doc-section" id="aboutus">
+<h2 class="section-title">About Us</h2>
+<p>1. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>2. Input the
+<p>2. Input the
                   <em>title "About Us"</em>
                   of the page. From the right side
                   <em>Page Attribute</em>, select
@@ -1397,63 +1336,60 @@
                   <em>Wish Metabox select "Post Sidebar Display" to "Without Sidebar", "Post Thumbnail Display" to
                     "Hide", "Post Title Display" to "Hide", "Post Meta Display" to "Hide", "Visual Composer Page" to
                     "Yes"</em>
-                </p>
-                <p>3. Click on
+</p>
+<p>3. Click on
                   <em>Backend Editor</em>
                   to achieve
                   <em>Visual Composer</em>
                   drag n drop process
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 29) screenshot"
-                      class="img-fluid" src="img/29.jpg" /></a>
-                </div>
-                <p>4. Click on
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 29) screenshot" class="img-fluid" src="img/29.jpg"/></a>
+</div>
+<p>4. Click on
                   <em>Add New Element</em>
                   to achieve a
                   <em>Row</em>
                   of Visual Composer
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 30) screenshot"
-                      class="img-fluid" src="img/30.jpg" /></a>
-                </div>
-                <p>5. Inside the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 30) screenshot" class="img-fluid" src="img/30.jpg"/></a>
+</div>
+<p>5. Inside the
                   <em>Row</em>
                   you can add different elements by drag n drop Visual Composer
                 </p>
-                <p>6. We add Visual Composer
+<p>6. We add Visual Composer
                   <em>Elements</em>
                   to achieve the about page layout, you should see
                   <em>Visual Composer</em>
                   in the
                   <em>Documentation Folder</em>
-                </p>
-                <p>7. Here are the screenshot of
+</p>
+<p>7. Here are the screenshot of
                   <em>Different Elements</em>
                   we used in the
                   <em>About Us</em>
                   page.
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 46) screenshot"
-                      class="img-fluid" src="img/46.jpg" /></a>
-                </div>
-                <p>8. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="About Us (step 46) screenshot" class="img-fluid" src="img/46.jpg"/></a>
+</div>
+<p>8. Go to
                   <em>Appearance &gt;&gt; Menus</em>
                   from the admin side left panel and
                   <em>add this page
                   </em>
                   to the menu
                 </p>
-              </section>
-              <section class="doc-section" id="services">
-                <h2 class="section-title">Services</h2>
-                <p>1. Go to
+</section>
+<section class="doc-section" id="services">
+<h2 class="section-title">Services</h2>
+<p>1. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>2. Input the
+<p>2. Input the
                   <em>title "Services"</em>
                   of the page. From the right side
                   <em>Page Attribute</em>, select
@@ -1464,63 +1400,60 @@
                   <em>Wish Metabox select "Post Sidebar Display" to "Without Sidebar", "Post Thumbnail Display" to
                     "Hide", "Post Title Display" to "Hide", "Post Meta Display" to "Hide", "Visual Composer Page" to
                     "Yes"</em>
-                </p>
-                <p>3. Click on
+</p>
+<p>3. Click on
                   <em>Backend Editor</em>
                   to achieve
                   <em>Visual Composer</em>
                   drag n drop process
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Services (step 29) screenshot"
-                      class="img-fluid" src="img/29.jpg" /></a>
-                </div>
-                <p>4. Click on
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Services (step 29) screenshot" class="img-fluid" src="img/29.jpg"/></a>
+</div>
+<p>4. Click on
                   <em>Add New Element</em>
                   to achieve a
                   <em>Row</em>
                   of Visual Composer
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Services (step 30) screenshot"
-                      class="img-fluid" src="img/30.jpg" /></a>
-                </div>
-                <p>5. Inside the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Services (step 30) screenshot" class="img-fluid" src="img/30.jpg"/></a>
+</div>
+<p>5. Inside the
                   <em>Row</em>
                   you can add different elements by drag n drop Visual Composer
                 </p>
-                <p>6. We add Visual Composer
+<p>6. We add Visual Composer
                   <em>Elements</em>
                   to achieve the about page layout, you should see
                   <em>Visual Composer</em>
                   in the
                   <em>Documentation Folder</em>
-                </p>
-                <p>7. Here are the screenshot of
+</p>
+<p>7. Here are the screenshot of
                   <em>Different Elements</em>
                   we used in the
                   <em>Services</em>
                   page.
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Services screenshot" class="img-fluid"
-                      src="img/46p.jpg" /></a>
-                </div>
-                <p>8. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Services screenshot" class="img-fluid" src="img/46p.jpg"/></a>
+</div>
+<p>8. Go to
                   <em>Appearance &gt;&gt; Menus</em>
                   from the admin side left panel and
                   <em>add this page
                   </em>
                   to the menu
                 </p>
-              </section>
-              <section class="doc-section" id="gallery">
-                <h2 class="section-title">Gallery</h2>
-                <p>1. Go to
+</section>
+<section class="doc-section" id="gallery">
+<h2 class="section-title">Gallery</h2>
+<p>1. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>2. Input the
+<p>2. Input the
                   <em>title "Gallery"</em>
                   of the page. From the right side
                   <em>Page Attribute</em>, select
@@ -1531,89 +1464,83 @@
                   <em>Wish Metabox select "Post Sidebar Display" to "Without Sidebar", "Post Thumbnail Display" to
                     "Hide", "Post Title Display" to "Hide", "Post Meta Display" to "Hide", "Visual Composer Page" to
                     "Yes"</em>
-                </p>
-                <p>3. Click on
+</p>
+<p>3. Click on
                   <em>Backend Editor</em>
                   to achieve
                   <em>Visual Composer</em>
                   drag n drop process
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Gallery (step 29) screenshot"
-                      class="img-fluid" src="img/29.jpg" /></a>
-                </div>
-                <p>4. Click on
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Gallery (step 29) screenshot" class="img-fluid" src="img/29.jpg"/></a>
+</div>
+<p>4. Click on
                   <em>Add New Element</em>
                   to achieve a
                   <em>Row</em>
                   of Visual Composer
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Gallery (step 30) screenshot"
-                      class="img-fluid" src="img/30.jpg" /></a>
-                </div>
-                <p>5. Inside the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Gallery (step 30) screenshot" class="img-fluid" src="img/30.jpg"/></a>
+</div>
+<p>5. Inside the
                   <em>Row</em>
                   you can add different elements by drag n drop Visual Composer
                 </p>
-                <p>6. We add Visual Composer
+<p>6. We add Visual Composer
                   <em>Elements - Wiz Gallery</em>
                   to achieve the about page layout, you should see
                   <em>Visual Composer</em>
                   in the
                   <em>Documentation Folder</em>
-                </p>
-                <p>7. Here are the screenshot of
+</p>
+<p>7. Here are the screenshot of
                   <em>Different Elements</em>
                   we used in the
                   <em>Gallery</em>
                   page.
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Gallery screenshot" class="img-fluid"
-                      src="img/46g.jpg" /></a>
-                </div>
-                <p>8. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Gallery screenshot" class="img-fluid" src="img/46g.jpg"/></a>
+</div>
+<p>8. Go to
                   <em>Appearance &gt;&gt; Menus</em>
                   from the admin side left panel and
                   <em>add this page
                   </em>
                   to the menu
                 </p>
-              </section>
-              <section class="doc-section" id="contact">
-                <h2 class="section-title">Contact</h2>
-                <p>1. Go to
+</section>
+<section class="doc-section" id="contact">
+<h2 class="section-title">Contact</h2>
+<p>1. Go to
                   <em>"Contact &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>2. Input the
+<p>2. Input the
                   <em>title "Contact form 1"</em>
                   of the Contact Form and Setup the
                   <em>From</em>
                   portion of the contact from(Ex: See the following screenshot)
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 53) screenshot"
-                      class="img-fluid" src="img/53.jpg" /></a>
-                </div>
-                <p>3. Setup the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 53) screenshot" class="img-fluid" src="img/53.jpg"/></a>
+</div>
+<p>3. Setup the
                   <em>Mail</em>
                   portion of the contact from (Ex: See the following screenshot)
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 54) screenshot"
-                      class="img-fluid" src="img/54.jpg" /></a>
-                </div>
-                <p>4. Setup the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 54) screenshot" class="img-fluid" src="img/54.jpg"/></a>
+</div>
+<p>4. Setup the
                   <em>Messages</em>
                   portion of the contact from (Ex: See the following screenshot)
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 55) screenshot"
-                      class="img-fluid" src="img/55.jpg" /></a>
-                </div>
-                <p>5. Click
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 55) screenshot" class="img-fluid" src="img/55.jpg"/></a>
+</div>
+<p>5. Click
                   <em>Save</em>
                   to save the Form and you'll get a form
                   <em>short code</em>
@@ -1621,11 +1548,11 @@
                   <em>paste</em>
                   in a page to achieve the form output
                 </p>
-                <p>6. Go to
+<p>6. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>7. Input the
+<p>7. Input the
                   <em>title "Contact 1"</em>
                   of the page. From the right side
                   <em>Page Attribute</em>, select
@@ -1636,91 +1563,86 @@
                   <em>Wish Metabox select "Post Sidebar Display" to "Without Sidebar", "Post Thumbnail Display" to
                     "Hide", "Post Title Display" to "Hide", "Post Meta Display" to "Hide", "Visual Composer Page" to
                     "Yes"</em>
-                </p>
-                <p>8. Click on
+</p>
+<p>8. Click on
                   <em>Backend Editor</em>
                   to achieve
                   <em>Visual Composer</em>
                   drag n drop process
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 29) screenshot"
-                      class="img-fluid" src="img/29.jpg" /></a>
-                </div>
-                <p>9. Click on
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 29) screenshot" class="img-fluid" src="img/29.jpg"/></a>
+</div>
+<p>9. Click on
                   <em>Add New Element</em>
                   to achieve a
                   <em>Row</em>
                   of Visual Composer
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 30) screenshot"
-                      class="img-fluid" src="img/30.jpg" /></a>
-                </div>
-                <p>10. Inside the
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 30) screenshot" class="img-fluid" src="img/30.jpg"/></a>
+</div>
+<p>10. Inside the
                   <em>Row</em>
                   you can add different elements by drag n drop Visual Composer
                 </p>
-                <p>11. We add Visual Composer
+<p>11. We add Visual Composer
                   <em>Google Map, Info Box and Text Block Elements</em>
                   for this page.
                 </p>
-                <p>12. You should see the Visual Composer<em>Documentation Folder</em>
-                </p>
-                <p>13. Setup the
+<p>12. You should see the Visual Composer<em>Documentation Folder</em>
+</p>
+<p>13. Setup the
                   <em>Google Map Elements</em>
                   Latitude and longitude to achieve the map.
                 </p>
-                <p>14. Paste the short code into the Text Block (Ex: like following you'll have a short code)</p>
-                <pre class="language-markup line-numbers">
+<p>14. Paste the short code into the Text Block (Ex: like following you'll have a short code)</p>
+<pre class="language-markup line-numbers">
 <code>[contact-form-7 id="75" title="Contact form 1"]</code></pre>
-                <p>15. Here are the screenshot of
+<p>15. Here are the screenshot of
                   <em>Different Block Elements</em>
                   we used in the
                   <em>Contact 1</em>
                   page
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 58) screenshot"
-                      class="img-fluid" src="img/58.jpg" /></a>
-                </div>
-                <p>16. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Contact (step 58) screenshot" class="img-fluid" src="img/58.jpg"/></a>
+</div>
+<p>16. Go to
                   <em>Appearance &gt;&gt; Menus</em>
                   from the admin side left panel and
                   <em>add this page
                   </em>
                   to the menu
                 </p>
-              </section>
-              <section class="doc-section" id="blog">
-                <h2 class="section-title">Blog</h2>
-                <p>1. Click on
+</section>
+<section class="doc-section" id="blog">
+<h2 class="section-title">Blog</h2>
+<p>1. Click on
                   <em>Posts &gt;&gt; Categories</em>
                   from the admin side left panel and
                   <em>create post Categories</em>
-                </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 42) screenshot"
-                      class="img-fluid" src="img/42.jpg" /></a>
-                </div>
-                <p>2. Click on
+</p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 42) screenshot" class="img-fluid" src="img/42.jpg"/></a>
+</div>
+<p>2. Click on
                   <em>Posts &gt;&gt; Add New</em>
                   from the admin side left panel and
                   <em>create post under the Categories</em>. Set the right side
                   <em>Wish Metabox</em>
                   according to your needs for
                   <em>single post view</em>
-                </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 43) screenshot"
-                      class="img-fluid" src="img/43.jpg" /></a>
-                </div>
-                <p>3. Click on
+</p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 43) screenshot" class="img-fluid" src="img/43.jpg"/></a>
+</div>
+<p>3. Click on
                   <em>Pages &gt;&gt; Add New</em>
                   from the admin side left panel and input
                   <em>Page Title</em>
-                </p>
-                <p>4. In the right side
+</p>
+<p>4. In the right side
                   <em>Page Attributes</em>
                   set the
                   <em>Template</em>
@@ -1729,725 +1651,701 @@
                     or Blog Sidebars in Right</em>, whatever layout
                   you want from the dropdown
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 44) screenshot"
-                      class="img-fluid" src="img/44.jpg" /></a>
-                </div>
-                <p>5. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 44) screenshot" class="img-fluid" src="img/44.jpg"/></a>
+</div>
+<p>5. Go to
                   <em>Appearance &gt;&gt; Menus</em>
                   from the admin side left panel and
                   <em>add this page</em>
                   to the menu
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 45) screenshot"
-                      class="img-fluid" src="img/45.jpg" /></a>
-                </div>
-                <p>6. Now you should see the Blog menu item with different blog layout in the front end</p>
-              </section>
-              <section class="doc-section" id="donation">
-                <h2 class="section-title">Donation</h2>
-                <p>1. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Blog (step 45) screenshot" class="img-fluid" src="img/45.jpg"/></a>
+</div>
+<p>6. Now you should see the Blog menu item with different blog layout in the front end</p>
+</section>
+<section class="doc-section" id="donation">
+<h2 class="section-title">Donation</h2>
+<p>1. Go to
                   <em>"Seamless Donation &gt; Settings"</em>
                   from the left panel and set the Notification and Paypal account email address to receive the fund.
                 </p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 48) screenshot"
-                      class="img-fluid" src="img/48.jpg" /></a>
-                </div>
-                <p>Set the advanced Form Option, Check the Funds, Doners, set the Thank you Page, Thank you email etc by
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 48) screenshot" class="img-fluid" src="img/48.jpg"/></a>
+</div>
+<p>Set the advanced Form Option, Check the Funds, Doners, set the Thank you Page, Thank you email etc by
                   clicking from the left panel (See the screenshots)</p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 49) screenshot"
-                      class="img-fluid" src="img/49.jpg" /></a>
-                </div>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 51) screenshot"
-                      class="img-fluid" src="img/51.jpg" /></a>
-                </div>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 52) screenshot"
-                      class="img-fluid" src="img/52.jpg" /></a>
-                </div>
-                <p>2. Go to
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 49) screenshot" class="img-fluid" src="img/49.jpg"/></a>
+</div>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 51) screenshot" class="img-fluid" src="img/51.jpg"/></a>
+</div>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 52) screenshot" class="img-fluid" src="img/52.jpg"/></a>
+</div>
+<p>2. Go to
                   <em>"Pages &gt; Add New"</em>
                   from the left panel.
                 </p>
-                <p>3. Input the
+<p>3. Input the
                   <em>title "Donate Us"</em>
                   of the page. From The right side
                   <em>Wish Metabox select "Post Sidebar Display" to "Without Sidebar", "Post Thumbnail Display" to
                     "Hide", "Post Title Display" to "Show", "Post Meta Display" to "Hide", "Visual Composer Page" to
                     "No"</em>
-                </p>
-                <p>4. Paste the Example code into the editor</p>
-                <pre class="prettyprint lang-html linenums">
+</p>
+<p>4. Paste the Example code into the editor</p>
+<pre class="prettyprint lang-html linenums">
      [seamless-donations]
                                     </pre>
-                <p>5. Here are the admin screenshot of <em>Donate Us</em> page</p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 71) screenshot"
-                      class="img-fluid" src="img/71.jpg" /></a>
-                </div>
-                <p>6. Go to <em>Appearance &gt;&gt; Menus</em> from the admin side left panel and <em>add this page
+<p>5. Here are the admin screenshot of <em>Donate Us</em> page</p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Donation (step 71) screenshot" class="img-fluid" src="img/71.jpg"/></a>
+</div>
+<p>6. Go to <em>Appearance &gt;&gt; Menus</em> from the admin side left panel and <em>add this page
                   </em> to the menu</p>
-              </section>
-              <section class="doc-section" id="store">
-                <h2 class="section-title">Store</h2>
-                <p>1. After installing the <em>WooCommerce</em> plugin during the theme installation you'll have <em>all
+</section>
+<section class="doc-section" id="store">
+<h2 class="section-title">Store</h2>
+<p>1. After installing the <em>WooCommerce</em> plugin during the theme installation you'll have <em>all
                     the pages (Cart, Store, My Account, Checkout)</em> related to WooCommerce in the left panel
                   <em>Appearnce &gt;&gt; Menu section.</em> Going to left panel <em>Appearnce &gt;&gt; Menu</em> add
                   these item to the <em>main menu</em></p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 72) screenshot"
-                      class="img-fluid" src="img/72.jpg" /></a>
-                </div>
-                <p>2. To add a WooCommerce category go to <em>Products &gt;&gt; Categories</em> from the left panel and
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 72) screenshot" class="img-fluid" src="img/72.jpg"/></a>
+</div>
+<p>2. To add a WooCommerce category go to <em>Products &gt;&gt; Categories</em> from the left panel and
                   then <em>add new product Category</em></p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 73) screenshot"
-                      class="img-fluid" src="img/73.jpg" /></a>
-                </div>
-                <p>3. To add a WooCommerce Products go to <em>Products &gt;&gt; Add Product</em> from the left panel and
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 73) screenshot" class="img-fluid" src="img/73.jpg"/></a>
+</div>
+<p>3. To add a WooCommerce Products go to <em>Products &gt;&gt; Add Product</em> from the left panel and
                   then <em>add new products</em> under any Categories</p>
-                <div class="doc-img-box text-left">
-                  <a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 74) screenshot"
-                      class="img-fluid" src="img/74.jpg" /></a>
-                </div>
-                <p>4. Now you should see all the added new products in the front end <em>Store/Shop Page</em></p>
-                <p>5. if you want to use WooCommerce as an advance user then refer this link <a
-                    href="https://docs.woothemes.com/documentation/plugins/woocommerce/" target="_blank">WooCommerce
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/installation/4.jpg"><img alt="Store (step 74) screenshot" class="img-fluid" src="img/74.jpg"/></a>
+</div>
+<p>4. Now you should see all the added new products in the front end <em>Store/Shop Page</em></p>
+<p>5. if you want to use WooCommerce as an advance user then refer this link <a href="https://docs.woothemes.com/documentation/plugins/woocommerce/" target="_blank">WooCommerce
                     Docs</a> , you'll have all the things as an advance use</p>
-              </section>
-              <!-- Menu Setup Section  -->
-              <section class="doc-section" id="menu_setup_section">
-                <h2 class="section-title">Menu Setup</h2>
-                <p>Restore Theme comes with two menu location feature. One for <em>Primary Menu</em> and another for
+</section>
+<!-- Menu Setup Section  -->
+<section class="doc-section" id="menu_setup_section">
+<h2 class="section-title">Menu Setup</h2>
+<p>Restore Theme comes with two menu location feature. One for <em>Primary Menu</em> and another for
                   <em>Footer Menu</em>. Let's take a look on step by step settings of two menus.</p>
-                <div class="section-block" id="primary_menu">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Primary Menu/Main Menu</h3>
-                      <p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
+<div class="section-block" id="primary_menu">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Primary Menu/Main Menu</h3>
+<p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
                         select you're required menu items from <em>left panel</em> and click <em>Add to Menu</em>
                         button.</p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/menus/1.jpg">
-                          <img alt="Primary Menu/Main Menu (step 1) screenshot" class="img-fluid"
-                            src="img/menus/1.jpg" />
-                        </a>
-                      </div>
-                      <p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
+<div class="doc-img-box">
+<a class="venobox" href="img/menus/1.jpg">
+<img alt="Primary Menu/Main Menu (step 1) screenshot" class="img-fluid" src="img/menus/1.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
                         primary menu. Select 'Menu Menu' from Assigned menu column and click <em>Save Changes</em>
                         button.</p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <img alt="Output (step 1) screenshot" class="img-fluid" src="img/menus/1_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="footer_menu">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Footer Menu</h3>
-                      <p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/menus/1_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="footer_menu">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Footer Menu</h3>
+<p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
                         select you're required menu items from <em>left panel</em> and click <em>Add to Menu</em>
                         button.</p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/menus/2.jpg">
-                          <img alt="Footer Menu (step 2) screenshot" class="img-fluid" src="img/menus/2.jpg" />
-                        </a>
-                      </div>
-                      <p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
+<div class="doc-img-box">
+<a class="venobox" href="img/menus/2.jpg">
+<img alt="Footer Menu (step 2) screenshot" class="img-fluid" src="img/menus/2.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
                         footer menu. Select <em>Footer Menu</em> from Assigned menu column and click <em>Save
                           Changes</em> button.</p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <img alt="Output (step 2) screenshot" class="img-fluid" src="img/menus/2_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block d-none" id="one_page_menu">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">One Page Menu</h3>
-                      <p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<img alt="Output (step 2) screenshot" class="img-fluid" src="img/menus/2_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block d-none" id="one_page_menu">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">One Page Menu</h3>
+<p><strong class="steps">Step 01</strong> Navigate to <em>Appearance &gt;&gt; Menus</em> . Now,
                         select you're required menu items from <em>left panel</em> and click <em>Add to Menu</em>
                         button.</p>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/menus/3.jpg">
-                          <img alt="One Page Menu (step 3) screenshot" class="img-fluid" src="img/menus/3.jpg" />
-                        </a>
-                      </div>
-                      <p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
+<div class="doc-img-box">
+<a class="venobox" href="img/menus/3.jpg">
+<img alt="One Page Menu (step 3) screenshot" class="img-fluid" src="img/menus/3.jpg"/>
+</a>
+</div>
+<p><strong class="steps">Step 02</strong> Next, click on <em>Manage Locations</em> tab to set
                         footer menu. Select <em>Footer Menu</em> from Assigned menu column and click <em>Save
                           Changes</em> button.</p>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <img alt="Output (step 3) screenshot" class="img-fluid" src="img/menus/3_output.jpg" />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
-              <!-- Widget Settings Section  -->
-              <section class="doc-section" id="widget_settings_section">
-                <h2 class="section-title">Widget Settings</h2>
-                <p>Restore Theme comes with six widget areas. Two widget areas for <em>Blog</em> and Four for
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<img alt="Output (step 3) screenshot" class="img-fluid" src="img/menus/3_output.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Widget Settings Section  -->
+<section class="doc-section" id="widget_settings_section">
+<h2 class="section-title">Widget Settings</h2>
+<p>Restore Theme comes with six widget areas. Two widget areas for <em>Blog</em> and Four for
                   <em>Footer</em>.</p>
-                <div class="section-block" id="blog_widget_area">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Blog (Sidebar Right) Widget</h3>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/1.jpg">
-                          <img alt="Blog (Sidebar Right) Widget (step 1) screenshot" class="img-fluid"
-                            src="img/widgets/1.jpg" />
-                        </a>
-                      </div>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/1_output.jpg">
-                          <img alt="Output (step 1) screenshot" class="img-fluid" src="img/widgets/1_output.jpg" />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="blog_left_widget_area">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Blog (Sidebar Left) Widget</h3>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/2.jpg">
-                          <img alt="Blog (Sidebar Left) Widget (step 2) screenshot" class="img-fluid"
-                            src="img/widgets/2.jpg" />
-                        </a>
-                      </div>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/2_output.jpg">
-                          <img alt="Output (step 2) screenshot" class="img-fluid" src="img/widgets/2_output.jpg" />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="footer_widget_area">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Footer Widget</h3>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/3.jpg">
-                          <img alt="Footer Widget (step 3) screenshot" class="img-fluid" src="img/widgets/3.jpg" />
-                        </a>
-                      </div>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/3_output.jpg">
-                          <img alt="Output (step 3) screenshot" class="img-fluid" src="img/widgets/3_output.jpg" />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="woocommerce_widget_area">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">WooCommerce Widget</h3>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/4.jpg">
-                          <img alt="WooCommerce Widget (step 4) screenshot" class="img-fluid" src="img/widgets/4.jpg" />
-                        </a>
-                      </div>
-                      <h4 class="block-title">Output:</h4>
-                      <div class="doc-img-box">
-                        <a class="venobox" href="img/widgets/4_output.jpg">
-                          <img alt="Output (step 4) screenshot" class="img-fluid" src="img/widgets/4_output.jpg" />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
-              <section class="doc-section" id="support_miscellaneous_section">
-                <h2 class="section-title">Support &amp; Miscellaneous</h2>
-                <p>Wish Theme comes with six month premium support directly from the developer.</p>
-                <div class="section-block" id="translate_theme">
-                  <h3 class="block-title">Theme Translation</h3>
-                  <p>"Wish" WordPress theme offers cool translation feature. So, beside the English you can easily
+<div class="section-block" id="blog_widget_area">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Blog (Sidebar Right) Widget</h3>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/1.jpg">
+<img alt="Blog (Sidebar Right) Widget (step 1) screenshot" class="img-fluid" src="img/widgets/1.jpg"/>
+</a>
+</div>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/1_output.jpg">
+<img alt="Output (step 1) screenshot" class="img-fluid" src="img/widgets/1_output.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="blog_left_widget_area">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Blog (Sidebar Left) Widget</h3>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/2.jpg">
+<img alt="Blog (Sidebar Left) Widget (step 2) screenshot" class="img-fluid" src="img/widgets/2.jpg"/>
+</a>
+</div>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/2_output.jpg">
+<img alt="Output (step 2) screenshot" class="img-fluid" src="img/widgets/2_output.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="footer_widget_area">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Footer Widget</h3>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/3.jpg">
+<img alt="Footer Widget (step 3) screenshot" class="img-fluid" src="img/widgets/3.jpg"/>
+</a>
+</div>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/3_output.jpg">
+<img alt="Output (step 3) screenshot" class="img-fluid" src="img/widgets/3_output.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="section-block" id="woocommerce_widget_area">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">WooCommerce Widget</h3>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/4.jpg">
+<img alt="WooCommerce Widget (step 4) screenshot" class="img-fluid" src="img/widgets/4.jpg"/>
+</a>
+</div>
+<h4 class="block-title">Output:</h4>
+<div class="doc-img-box">
+<a class="venobox" href="img/widgets/4_output.jpg">
+<img alt="Output (step 4) screenshot" class="img-fluid" src="img/widgets/4_output.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="doc-section" id="support_miscellaneous_section">
+<h2 class="section-title">Support &amp; Miscellaneous</h2>
+<p>Wish Theme comes with six month premium support directly from the developer.</p>
+<div class="section-block" id="translate_theme">
+<h3 class="block-title">Theme Translation</h3>
+<p>"Wish" WordPress theme offers cool translation feature. So, beside the English you can easily
                     translate the theme text for other languages as well. Check following steps to translate "Wish"
                     WordPress theme.</p>
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <p>
-                        <strong class="steps">Step 01: </strong> To translate the theme texts, please download and
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<strong class="steps">Step 01: </strong> To translate the theme texts, please download and
                         install Poedit software in your computer. Here goes the download link-
                         <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
-                      </p>
-                      <p><strong class="steps">Step 02: </strong> Next, navigate to
+</p>
+<p><strong class="steps">Step 02: </strong> Next, navigate to
                         <strong>/wp-content/themes/wish/languages/</strong>. You will get a file named 'wish.pot'.</p>
-                      <p><strong class="steps">Step 03: </strong> For example, we want to translate our theme text in to
+<p><strong class="steps">Step 03: </strong> For example, we want to translate our theme text in to
                         <strong>Dutch</strong> language. So, copy 'wish.pot' file and rename it to 'de_De.pot'</p>
-                      <p><strong class="steps">Step 04: </strong> Now, open that newly created 'de_De.pot' file using
+<p><strong class="steps">Step 04: </strong> Now, open that newly created 'de_De.pot' file using
                         <strong>Poedit</strong> software. You will get all the theme texts in there and you just need to
                         add appropriate translated text in <strong>Translation</strong> box.</p>
-                      <p><strong class="steps">Step 05: </strong> Finally, save the file and you'll get 'de_De.mo' file
+<p><strong class="steps">Step 05: </strong> Finally, save the file and you'll get 'de_De.mo' file
                         inside <strong>languages</strong> folder.</p>
-                      <div class="callout-block callout-info">
-                        <div class="icon-holder">
-                          <i class="fas fa-info-circle"></i>
-                        </div>
-                        <div class="content">
-                          <h4 class="callout-title">Note:</h4>
-                          <p>Not sure about country and language code? Get your <a
-                              href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes"
-                              target="_blank">Country Code </a> and <a
-                              href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes"
-                              target="_blank">Language code</a>.</p>
-                        </div>
-                      </div>
-                      <p class="d-none">
-                        <a class="btn btn-cta btn-primary venobox" data-autoplay="true" data-vbtype="video"
-                          href="https://www.youtube.com/watch?v=EkDV0OhykYY"> <i class="fas fa-play"></i> Check Video
+<div class="callout-block callout-info">
+<div class="icon-holder">
+<i class="fas fa-info-circle"></i>
+</div>
+<div class="content">
+<h4 class="callout-title">Note:</h4>
+<p>Not sure about country and language code? Get your <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Country-Codes.html#Country-Codes" target="_blank">Country Code </a> and <a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Usual-Language-Codes.html#Usual-Language-Codes" target="_blank">Language code</a>.</p>
+</div>
+</div>
+<p class="d-none">
+<a class="btn btn-cta btn-primary venobox" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=EkDV0OhykYY"> <i class="fas fa-play"></i> Check Video
                           Tutorial </a>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="trouble_shoot">
-                  <h3 class="block-title">FAQ/Troubleshoot</h3>
-                  <p><strong>Question.</strong> "The package could not be installed. The theme is missing the style.css
+</p>
+</div>
+</div>
+</div>
+<div class="section-block" id="trouble_shoot">
+<h3 class="block-title">FAQ/Troubleshoot</h3>
+<p><strong>Question.</strong> "The package could not be installed. The theme is missing the style.css
                     stylesheet.". How to fix?</p>
-                  <p><strong>Solution:</strong> You may try to upload complete zip file downloaded from themeforest.
+<p><strong>Solution:</strong> You may try to upload complete zip file downloaded from themeforest.
                     Unzip you're downloaded file and you'll get <em>'wish.zip'</em> file. Only upload
                     <em>'wish.zip'</em> file. Issue will be solved.</p>
-                  <br />
-                  <p><strong>Question.</strong> When I attempt to install it, I received the "Are you sure you want to
+<br/>
+<p><strong>Question.</strong> When I attempt to install it, I received the "Are you sure you want to
                     do this?" error message. How to fix?</p>
-                  <p><strong>Solution:</strong> It's a server execution time related issue. You can contact with your
-                    host provider to increase script execution time. There are two ways you can fix that issue. <br />
-                  </p>
-                  <ul>
-                    <li><strong>Way 01:</strong> Unzip theme folder &amp; files. Then using FTP upload it in
+<p><strong>Solution:</strong> It's a server execution time related issue. You can contact with your
+                    host provider to increase script execution time. There are two ways you can fix that issue. <br/>
+</p>
+<ul>
+<li><strong>Way 01:</strong> Unzip theme folder &amp; files. Then using FTP upload it in
                       wp-content/themes folder.</li>
-                    <li><strong>Way 02: </strong>You'll find 'plugins' folder inside 'wish' theme. Which contain all the
+<li><strong>Way 02: </strong>You'll find 'plugins' folder inside 'wish' theme. Which contain all the
                       required plugins. Just bring it out from <em>'wish'</em> theme folder then zip the theme folder
                       and upload it like regular WP theme.</li>
-                  </ul>
-                  <br />
-                  <p><strong>Question.</strong> How to get visual composer updated version?</p>
-                  <p>
-                    <strong>Solution:</strong> Just send us a message via support page link. You'll send you updated
-                    version download link. <br />
-                    <a href="https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact"
-                      target="_blank">https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact</a>
-                    <br />
-                  </p>
-                  <br />
-                  <p><strong>Question.</strong> Can not able to install demo data? What should I do now?</p>
-                  <p>
-                    <strong>Solution:</strong>
+</ul>
+<br/>
+<p><strong>Question.</strong> How to get visual composer updated version?</p>
+<p>
+<strong>Solution:</strong> Just send us a message via support page link. You'll send you updated
+                    version download link. <br/>
+<a href="https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact" target="_blank">https://themeforest.net/item/wish-charity-wordpress-theme/19696926/support/contact</a>
+<br/>
+</p>
+<br/>
+<p><strong>Question.</strong> Can not able to install demo data? What should I do now?</p>
+<p>
+<strong>Solution:</strong>
                     It may be server related issue. You can contact with your hosting provider or contact with us via
                     support page. We'll be happy to assist you.
-                    <br />
-                  </p>
-                  <br />
-                  <p><strong>Question.</strong> Getting 404 after import data? What should I do?</p>
-                  <p>
-                    <strong>Solution:</strong> You need to flush your permalink settings. To do this Go to <em>WP Admin
+                    <br/>
+</p>
+<br/>
+<p><strong>Question.</strong> Getting 404 after import data? What should I do?</p>
+<p>
+<strong>Solution:</strong> You need to flush your permalink settings. To do this Go to <em>WP Admin
                       Panel &gt;&gt; Settings &gt;&gt; Permalinks</em> . Then click "Save" button. Now, check you're
                     pages. Hope issue will be solved.
-                    <br />
-                  </p>
-                  <br />
-                  <p><strong>Question.</strong> How Can I upgrade theme?</p>
-                  <p>
-                    <strong>Solution:</strong> Check <a href="#upgrade_notes">upgrade notes</a>.
-                    <br />
-                  </p>
-                </div>
-                <div class="section-block" id="upgrade_notes">
-                  <h3 class="block-title">Upgrade Notes</h3>
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <div class="jumbotron">
-                        <p>To update theme you can follow the steps-</p>
-                        <ul>
-                          <li>
-                            Download <strong><a href="https://wordpress.org/plugins/easy-theme-and-plugin-upgrades/"
-                                target="_blank">Easy Theme and Plugin Upgrades</a></strong> plugin and install it in
+                    <br/>
+</p>
+<br/>
+<p><strong>Question.</strong> How Can I upgrade theme?</p>
+<p>
+<strong>Solution:</strong> Check <a href="#upgrade_notes">upgrade notes</a>.
+                    <br/>
+</p>
+</div>
+<div class="section-block" id="upgrade_notes">
+<h3 class="block-title">Upgrade Notes</h3>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="jumbotron">
+<p>To update theme you can follow the steps-</p>
+<ul>
+<li>
+                            Download <strong><a href="https://wordpress.org/plugins/easy-theme-and-plugin-upgrades/" target="_blank">Easy Theme and Plugin Upgrades</a></strong> plugin and install it in
                             your site.
                           </li>
-                          <li>Choose the theme file (e.g., wish.zip) and click Install Now button.</li>
-                          <li>It will automatically install the new theme and backup the old theme and give you a link
+<li>Choose the theme file (e.g., wish.zip) and click Install Now button.</li>
+<li>It will automatically install the new theme and backup the old theme and give you a link
                             to download the backup.</li>
-                          <li>Make sure that your theme is active.</li>
-                        </ul>
-                        <p>Before updating the theme, we recommend you to make backup of your modified files. Also
+<li>Make sure that your theme is active.</li>
+</ul>
+<p>Before updating the theme, we recommend you to make backup of your modified files. Also
                           deactivate the current version before uploading the new theme file.</p>
-                        <div class="callout-block callout-info">
-                          <div class="icon-holder text-light">
-                            <i class="fas fa-info-circle"></i>
-                          </div>
-                          <div class="content">
-                            <p>
+<div class="callout-block callout-info">
+<div class="icon-holder text-light">
+<i class="fas fa-info-circle"></i>
+</div>
+<div class="content">
+<p>
                               We have used <strong><a href="https://1.envato.market/srcare-wp" target="_blank">Senior
                                   Care WordPress theme</a></strong> to demonstrate the upgrade process. You can follow
                               the same steps to upgrade this theme.
                             </p>
-                            <p>
-                              <a class="btn btn-cta btn-warning venobox" data-autoplay="true" data-vbtype="video"
-                                href="https://youtu.be/O2Wfg3tq4R8"> <i class="fas fa-play"></i> Check Video Tutorial
+<p>
+<a class="btn btn-cta btn-warning venobox" data-autoplay="true" data-vbtype="video" href="https://youtu.be/O2Wfg3tq4R8"> <i class="fas fa-play"></i> Check Video Tutorial
                               </a>
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                      <!-- jumbotron-->
-                    </div>
-                  </div>
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <p>
-                        <b>Upgrading to version <span class="ver">1.3.0</span></b>
-                      </p>
-                      <ul>
-                        <li>Replace all files and directories in your <strong>themes/wish</strong> folder.</li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-                <div class="section-block" id="changelog">
-                  <h3 class="block-title">Change Log</h3>
-                  <div class="changelog-release changelog-recent">
-                    <b>2026, February 27 - v 1.3.0</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 8.7.2</li>
-                      <li><b>🚀 Added:</b> Give WP donation plugin.</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</p>
+</div>
+</div>
+</div>
+<!-- jumbotron-->
+</div>
+</div>
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<b>Upgrading to version <span class="ver">1.3.0</span></b>
+</p>
+<ul>
+<li>Replace all files and directories in your <strong>themes/wish</strong> folder.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="section-block" id="changelog">
+<h3 class="block-title">Change Log</h3>
+<div class="changelog-release changelog-recent">
+<b>2026, February 27 - v 1.3.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 8.7.2</li>
+<li><b>🚀 Added:</b> Give WP donation plugin.</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-recent">
-                    <b>2025, August 10 - v 1.2.9</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 8.6.1</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>2025, August 10 - v 1.2.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 8.6.1</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-recent">
-                    <b>2025, June 30 - v 1.2.8</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 8.5</li>
-                      <li><b>🔥 Updated:</b> Wish Theme WPBakery Page Builder Addon to 1.1.9</li>
-                      <li><b>🔥 Updated:</b> WooCommerce template files.</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>2025, June 30 - v 1.2.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 8.5</li>
+<li><b>🔥 Updated:</b> Wish Theme WPBakery Page Builder Addon to 1.1.9</li>
+<li><b>🔥 Updated:</b> WooCommerce template files.</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2025, January 05 - v 1.2.7</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 8.1</li>
-                      <li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.8</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2025, January 05 - v 1.2.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 8.1</li>
+<li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.8</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2024, October 05 - v 1.2.6</b>
-                    <ul class="square-list">
-                      <li><b>✅ Fixed:</b> causes manager shortcode issue.</li>
-                      <li><b>✅ Fixed:</b> translation issue.</li>
-                      <li><b>✅ Fixed:</b> autoupdate notice message.</li>
-                      <li><b>🔥 Updated:</b> Wish vc addon.</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2024, October 05 - v 1.2.6</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> causes manager shortcode issue.</li>
+<li><b>✅ Fixed:</b> translation issue.</li>
+<li><b>✅ Fixed:</b> autoupdate notice message.</li>
+<li><b>🔥 Updated:</b> Wish vc addon.</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2024, August 28 - v 1.2.5</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 7.9</li>
-                      <li><b>🔥 Updated:</b> WooCommerce template files.</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2024, August 28 - v 1.2.5</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 7.9</li>
+<li><b>🔥 Updated:</b> WooCommerce template files.</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2024, March 15 - v 1.2.4</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 7.5</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2024, March 15 - v 1.2.4</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 7.5</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2023, December 21 - v 1.2.3</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 7.3</li>
-                      <li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.6</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, December 21 - v 1.2.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 7.3</li>
+<li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.6</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2023, November 02 - v 1.2.2</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 7.1</li>
-                      <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, November 02 - v 1.2.2</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 7.1</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress, translation file &amp;
                         documentation.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <div class="changelog-release changelog-old">
-                      <b>2023, August 21 - v 1.2.1</b>
-                      <ul class="square-list">
-                        <li><b>🔥 Updated:</b> WPBakery Page Builder to 7.0</li>
-                        <li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.6</li>
-                        <li><b>✅ Fixed:</b> Fixed the translation issue of 404 page.</li>
-                        <li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress version.</li>
-                        <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                        <li><b>🔥 Updated:</b> Theme documentation.</li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2023, January, 05 - v 1.2.0</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> Woocommerce product-searchform.php template</li>
-                      <li><b>🔥 Updated:</b> Theme for WP version 6.1.1</li>
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.10.0</li>
-                      <li><b>🔥 Updated:</b> Theme options panel.</li>
-                      <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2022, May, 24 - v 1.1.9</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> Theme update notification.</li>
-                      <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2022, May, 04 - v 1.1.8</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.9.0</li>
-                      <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2021, December, 31 - v 1.1.7</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.8.0</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2021, July, 25 - v 1.1.6</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.7.0</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme language/translation file.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2021, March, 16 - v 1.1.5</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.6.0</li>
-                      <li><b>🔥 Updated:</b> Wizard WPBakery Page Builder Addons to 1.1.5</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2021, January, 21 - v 1.1.4</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.5.0</li>
-                      <li><b>🔥 Updated:</b> Wish VC Addons to 1.1.4</li>
-                      <li><b>🔥 Updated:</b> BWL Causes Manager to 1.1.3</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2020, December, 12 - v 1.1.3</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.4.2</li>
-                      <li><b>🔥 Updated:</b> Wish VC Addons to 1.1.3</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2020, October, 02 - v 1.1.2</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.4.1</li>
-                      <li><b>🔥 Updated:</b> Wish VC Addons to 1.1.2</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2020, May, 02 - v 1.1.1</b>
-                    <ul class="square-list">
-                      <li><b>🚀 Added:</b> Font-Awesome 5 Support.</li>
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.2</li>
-                      <li><b>🔥 Updated:</b> Wizard WPBakery Page Builder Addons to 1.1.1</li>
-                      <li><b>🔥 Updated:</b> WooCommerce single product page featured image zoom issue.</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2020, January, 25 - v 1.1.0</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.1</li>
-                      <li><b>🔥 Updated:</b> Wish VC Addons to 1.1.0</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2019, August, 20 - v 1.0.9</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 6.0.5</li>
-                      <li><b>🔥 Updated:</b> Wish VC Addons to 1.0.9</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>✅ Fixed:</b> Back To Top button issue for mobile device.</li>
-                      <li><b>🔥 Improved:</b> responsive layout for mobile device.</li>
-                      <li><b>✅ Fixed:</b> RTL Layout Issues.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2019, April, 30 - v 1.0.8</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WooCommerce Template.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2019, February, 16 - v 1.0.7</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 5.7</li>
-                      <li><b>🔥 Updated:</b> Theme Options Panel.</li>
-                      <li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2019, January, 31 - v 1.0.6</b>
-                    <ul class="square-list">
-                      <li><b>🚀 Added:</b> Pre-loader customization feature in option Panel.</li>
-                      <li><b>🚀 Added:</b> back to top customization feature in option Panel.</li>
-                      <li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
-                      <li><b>🔥 Updated:</b> Child theme.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2018, December, 25 - v 1.0.5</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 5.6</li>
-                      <li><b>🔥 Updated:</b> WooCommerce Template.</li>
-                      <li><b>🔥 Updated:</b> Child theme.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2018, September, 22 - v 1.0.4</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> Theme Mobile Menu.</li>
-                      <li><b>🔥 Updated:</b> Visaul Composer to 5.5.4.</li>
-                      <li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
-                      <li><b>🔥 Improved:</b> Theme performance.</li>
-                      <li><b>🔥 Updated:</b> child theme.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2018, September, 08 - v 1.0.3</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 5.5.2</li>
-                      <li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
-                      <li><b>🔥 Updated:</b> WooCommerce templates.</li>
-                      <li><b>🔥 Improved:</b> Theme performance.</li>
-                      <li><b>🔥 Updated:</b> child theme.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2018, January, 10 - v 1.0.1</b>
-                    <ul class="square-list">
-                      <li><b>🔥 Updated:</b> WPBakery Page Builder to 5.4.5.</li>
-                      <li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
-                      <li><b>🔥 Updated:</b> child theme.</li>
-                      <li><b>🔥 Updated:</b> Theme documentation.</li>
-                    </ul>
-                  </div>
-                  <div class="changelog-release changelog-old">
-                    <b>2017, August, 21 - v 1.0.0</b>
-                    <ul class="square-list">
-                      <li><b>🚀 Added:</b></li>
-                    </ul>
-                  </div>
-                  <button aria-expanded="false" class="changelog-toggle" type="button">Show More</button>
-                </div>
-                <div class="section-block" id="credits">
-                  <h3 class="block-title">Sources and Credits</h3>
-                  <div class="col-md-12 col-12">
-                    <ol>
-                      <li><a href="https://getbootstrap.com/">Bootstrap</a><br /></li>
-                      <li><a href="https://www.jquery.com/">jQuery Plugin</a><br /></li>
-                      <li><a href="https://fortawesome.github.io/Font-Awesome/">Owl Carousel</a><br /></li>
-                      <li><a href="https://www.google.com/fonts">Google Fonts</a><br /></li>
-                      <li><a href="https://fontawesome.com/">Font Awesome</a><br /></li>
-                      <li><a href="https://maps.googleapis.com/maps/api/js?sensor=false&amp;ver=1.0">Google Maps
-                          API</a><br /></li>
-                      <li><a href="https://freepik.com/ ">Freepik.com</a><br /></li>
-                      <li><a href="https://pexels.com/">Pexels.com</a></li>
-                    </ol>
-                  </div>
-                </div>
-              </section>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <footer class="footer text-center" id="footer">
-    <div class="container">
-      <div class="row">
-        <div class="col-6 text-left">
-          <span>Copyright © 2026 - <a class="text-info"
-              href="https://bluewindlab.net/?utm_source=docs-wp-themes&utm_medium=referral&utm_campaign=wish-documentation&utm_content=footer"
-              target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
-        </div>
-        <div class="col-6 text-right">
-          <!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-          <span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying
+</ul>
+</div>
+<div>
+<div class="changelog-release changelog-old">
+<b>2023, August 21 - v 1.2.1</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 7.0</li>
+<li><b>🔥 Updated:</b> Wish WPBakery Page Builder Addons to 1.1.6</li>
+<li><b>✅ Fixed:</b> Fixed the translation issue of 404 page.</li>
+<li><b>🔥 Updated:</b> Theme compatibility with the latest WordPress version.</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, January, 05 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Woocommerce product-searchform.php template</li>
+<li><b>🔥 Updated:</b> Theme for WP version 6.1.1</li>
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.10.0</li>
+<li><b>🔥 Updated:</b> Theme options panel.</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2022, May, 24 - v 1.1.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Theme update notification.</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2022, May, 04 - v 1.1.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.9.0</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, December, 31 - v 1.1.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.8.0</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, July, 25 - v 1.1.6</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.7.0</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme language/translation file.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, March, 16 - v 1.1.5</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.6.0</li>
+<li><b>🔥 Updated:</b> Wizard WPBakery Page Builder Addons to 1.1.5</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, January, 21 - v 1.1.4</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.5.0</li>
+<li><b>🔥 Updated:</b> Wish VC Addons to 1.1.4</li>
+<li><b>🔥 Updated:</b> BWL Causes Manager to 1.1.3</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, December, 12 - v 1.1.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.4.2</li>
+<li><b>🔥 Updated:</b> Wish VC Addons to 1.1.3</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, October, 02 - v 1.1.2</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.4.1</li>
+<li><b>🔥 Updated:</b> Wish VC Addons to 1.1.2</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, May, 02 - v 1.1.1</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Font-Awesome 5 Support.</li>
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.2</li>
+<li><b>🔥 Updated:</b> Wizard WPBakery Page Builder Addons to 1.1.1</li>
+<li><b>🔥 Updated:</b> WooCommerce single product page featured image zoom issue.</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, January, 25 - v 1.1.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.1</li>
+<li><b>🔥 Updated:</b> Wish VC Addons to 1.1.0</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, August, 20 - v 1.0.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 6.0.5</li>
+<li><b>🔥 Updated:</b> Wish VC Addons to 1.0.9</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>✅ Fixed:</b> Back To Top button issue for mobile device.</li>
+<li><b>🔥 Improved:</b> responsive layout for mobile device.</li>
+<li><b>✅ Fixed:</b> RTL Layout Issues.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, April, 30 - v 1.0.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WooCommerce Template.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, February, 16 - v 1.0.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 5.7</li>
+<li><b>🔥 Updated:</b> Theme Options Panel.</li>
+<li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2019, January, 31 - v 1.0.6</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Pre-loader customization feature in option Panel.</li>
+<li><b>🚀 Added:</b> back to top customization feature in option Panel.</li>
+<li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
+<li><b>🔥 Updated:</b> Child theme.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, December, 25 - v 1.0.5</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 5.6</li>
+<li><b>🔥 Updated:</b> WooCommerce Template.</li>
+<li><b>🔥 Updated:</b> Child theme.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, September, 22 - v 1.0.4</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Theme Mobile Menu.</li>
+<li><b>🔥 Updated:</b> Visaul Composer to 5.5.4.</li>
+<li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
+<li><b>🔥 Improved:</b> Theme performance.</li>
+<li><b>🔥 Updated:</b> child theme.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, September, 08 - v 1.0.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 5.5.2</li>
+<li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
+<li><b>🔥 Updated:</b> WooCommerce templates.</li>
+<li><b>🔥 Improved:</b> Theme performance.</li>
+<li><b>🔥 Updated:</b> child theme.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2018, January, 10 - v 1.0.1</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> WPBakery Page Builder to 5.4.5.</li>
+<li><b>🔥 Updated:</b> theme Wish VC Addon.</li>
+<li><b>🔥 Updated:</b> child theme.</li>
+<li><b>🔥 Updated:</b> Theme documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2017, August, 21 - v 1.0.0</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b></li>
+</ul>
+</div>
+<button aria-expanded="false" class="changelog-toggle" type="button">Show More</button>
+</div>
+<div class="section-block" id="credits">
+<h3 class="block-title">Sources and Credits</h3>
+<div class="col-md-12 col-12">
+<ol>
+<li><a href="https://getbootstrap.com/">Bootstrap</a><br/></li>
+<li><a href="https://www.jquery.com/">jQuery Plugin</a><br/></li>
+<li><a href="https://fortawesome.github.io/Font-Awesome/">Owl Carousel</a><br/></li>
+<li><a href="https://www.google.com/fonts">Google Fonts</a><br/></li>
+<li><a href="https://fontawesome.com/">Font Awesome</a><br/></li>
+<li><a href="https://maps.googleapis.com/maps/api/js?sensor=false&amp;ver=1.0">Google Maps
+                          API</a><br/></li>
+<li><a href="https://freepik.com/ ">Freepik.com</a><br/></li>
+<li><a href="https://pexels.com/">Pexels.com</a></li>
+</ol>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<footer class="footer text-center" id="footer">
+<div class="container">
+<div class="row">
+<div class="col-6 text-left">
+<span>Copyright © 2026 - <a class="text-info" href="https://bluewindlab.net/?utm_source=docs-wp-themes&amp;utm_medium=referral&amp;utm_campaign=wish-documentation&amp;utm_content=footer" target="_blank">BlueWindLab</a>. All Rights Reserved.</span>
+</div>
+<div class="col-6 text-right">
+<!--/* This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+<span>Designed by <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying
               Riley</a>.</span>
-        </div>
-      </div>
-    </div>
-  </footer>
-  <a id="backTop">Back To Top</a>
-  <!-- Main Javascript -->
-  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
-  <script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
-  <script>
+</div>
+</div>
+</div>
+</footer>
+<a id="backTop">Back To Top</a>
+<!-- Main Javascript -->
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
+<script>
     // Documentation changelog toggle
     (function () {
       var section = document.getElementById('change_log') || document.getElementById('changelog');
@@ -2461,5 +2359,4 @@
     }());
   </script>
 </body>
-
 </html>
