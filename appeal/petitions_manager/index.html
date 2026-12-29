@@ -1,276 +1,241 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-  <title>Petitions Manager WordPress Plugin Documentation</title>
-  <!-- Meta -->
-  <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-<meta name="description"
-    content="Learn how to install and use Petitions Manager for WordPress, create petitions, collect signatures, and export petition reports.">
-  <meta name="author" content="Mahbub Alam Khan">
-  <link
-    href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800'
-    rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" />
-  <link rel="stylesheet" href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" />
+<title>Petitions Manager WordPress Plugin Documentation</title>
+<!-- Meta -->
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<meta content="Learn how to install and use Petitions Manager for WordPress, create petitions, collect signatures, and export petition reports." name="description"/>
+<meta content="Mahbub Alam Khan" name="author"/>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/all.min.css" rel="stylesheet"/>
+<link href="https://xenioushk.github.io/bwl-static-assets/doc-assets/css/styles.css" rel="stylesheet"/>
+<style>
+/* Documentation changelog toggle */
+#change_log .changelog-old,
+#changelog .changelog-old { display: none !important; }
+#change_log.change-log-expanded .changelog-old,
+#changelog.change-log-expanded .changelog-old { display: block !important; }
+#change_log .changelog-toggle,
+#changelog .changelog-toggle {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: 1px solid #6c757d;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+</style>
 </head>
-
 <body class="body-green">
-
-  <div class="page-wrapper">
-
-    <!-- ******Header****** -->
-    <header id="header" class="header">
-      <div class="container">
-        <div class="branding">
-          <h1 class="logo text-center">
-            <a href="index.html">
-              <span class="text-bold">Petitions Manager
-                <br>WordPress Plugin Documentation</span>
-            </a>
-          </h1>
-        </div>
-        <!-- branding-->
-      </div>
-      <!-- container-->
-    </header>
-    <!-- header-->
-
-    <div class="doc-wrapper">
-      <div class="container">
-
-        <div class="doc-body row">
-
-          <div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
-            <div id="doc-nav" class="doc-nav">
-
-              <nav id="doc-menu" class="nav doc-menu flex-column sticky">
-                <a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &
+<div class="page-wrapper">
+<!-- ******Header****** -->
+<header class="header" id="header">
+<div class="container">
+<div class="branding">
+<h1 class="logo text-center">
+<a href="index.html">
+<span class="text-bold">Petitions Manager
+                <br/>WordPress Plugin Documentation</span>
+</a>
+</h1>
+</div>
+<!-- branding-->
+</div>
+</header>
+<div class="doc-wrapper">
+<div class="container">
+<div class="doc-body row">
+<div class="doc-sidebar col-md-3 col-12 order-0 d-none d-md-flex">
+<div class="doc-nav" id="doc-nav">
+<nav class="nav doc-menu flex-column sticky" id="doc-menu">
+<a class="nav-link scrollto sub-menu-sign" href="#plugin-overview-section">Plugin Overview &amp;
                   Installation</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#requirements">Requirements</a>
-                  <a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
-                </nav>
-                <a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The Plugin</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#add_new_petition" title="Add New Petition">Add New Petition</a>
-                  <a class="nav-link scrollto" href="#add_petition_category" title="Add Petition Category">Add Petition
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#requirements">Requirements</a>
+<a class="nav-link scrollto" href="#installation_steps">Installation Steps</a>
+</nav>
+<a class="nav-link scrollto sub-menu-sign" href="#operate_the_plugin">Operate The Plugin</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#add_new_petition" title="Add New Petition">Add New Petition</a>
+<a class="nav-link scrollto" href="#add_petition_category" title="Add Petition Category">Add Petition
                     Category</a>
-                  <a class="nav-link scrollto" href="#external_petition_form">External Petition Form</a>
-                  <a class="nav-link scrollto" href="#gutenberg_blocks" title="Gutenberg Blocks">Gutenberg Blocks</a>
-                </nav>
-
-                <a class="nav-link scrollto" href="#download_report" title="Petition report">Petition report</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#remove_petition_data" title="Remove petition data">Remove petition
+<a class="nav-link scrollto" href="#external_petition_form">External Petition Form</a>
+<a class="nav-link scrollto" href="#gutenberg_blocks" title="Gutenberg Blocks">Gutenberg Blocks</a>
+</nav>
+<a class="nav-link scrollto" href="#download_report" title="Petition report">Petition report</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#remove_petition_data" title="Remove petition data">Remove petition
                     data</a>
-                </nav>
-
-                <a class="nav-link scrollto" href="#plugin_shortcodes_section">Plugin Shortcodes</a>
-
-                <a class="nav-link scrollto" href="#plugin_template_section">Petition Form Template</a>
-
-                <a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin Option Panel</a>
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#general_options">General Options</a>
-                  <a class="nav-link scrollto" href="#introduction_block_settings">Introduction Block Settings</a>
-                  <a class="nav-link scrollto" href="#about_block_settings">About Block Settings</a>
-                  <a class="nav-link scrollto" href="#send_to_block_settings">Send To Block Settings</a>
-                  <a class="nav-link scrollto" href="#letter_block_settings">Letter Block Settings</a>
-                  <a class="nav-link scrollto" href="#sign_result_block_settings">Sign & Result Block Settings</a>
-                  <a class="nav-link scrollto" href="#share_block_settings">Share Block Settings</a>
-                  <a class="nav-link scrollto" href="#advanced_settings">Advanced Settings</a>
-                </nav>
-
-                <a class="nav-link scrollto" href="#plugin_filters">Plugin Filters</a>
-                <a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &
+</nav>
+<a class="nav-link scrollto" href="#plugin_shortcodes_section">Plugin Shortcodes</a>
+<a class="nav-link scrollto" href="#plugin_template_section">Petition Form Template</a>
+<a class="nav-link scrollto sub-menu-sign" href="#setup_page_content_section">Plugin Option Panel</a>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#general_options">General Options</a>
+<a class="nav-link scrollto" href="#introduction_block_settings">Introduction Block Settings</a>
+<a class="nav-link scrollto" href="#about_block_settings">About Block Settings</a>
+<a class="nav-link scrollto" href="#send_to_block_settings">Send To Block Settings</a>
+<a class="nav-link scrollto" href="#letter_block_settings">Letter Block Settings</a>
+<a class="nav-link scrollto" href="#sign_result_block_settings">Sign &amp; Result Block Settings</a>
+<a class="nav-link scrollto" href="#share_block_settings">Share Block Settings</a>
+<a class="nav-link scrollto" href="#advanced_settings">Advanced Settings</a>
+</nav>
+<a class="nav-link scrollto" href="#plugin_filters">Plugin Filters</a>
+<a class="nav-link scrollto sub-menu-sign" href="#support_miscellaneous_section">Support &amp;
                   Miscellaneous</a>
-
-                <nav class="doc-sub-menu nav flex-column">
-                  <a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
-                  <a class="nav-link scrollto" href="#video_tutorials">Video Tutorials</a>
-                  <a class="nav-link scrollto" href="#faq_trouble_shoot">FAQ & Troubleshooting</a>
-                </nav>
-
-                <a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
-                <a class="nav-link scrollto" href="#change_log">Change Log</a>
-                <a class="nav-link scrollto" href="#source_credit">Source & Credit</a>
-
-                <small>
-                  <i>Doc Last Update:</i>
-                  <span class="update">20/12/2026</span>
-                </small>
-
-              </nav>
-              <!-- doc-menu-->
-
-            </div>
-          </div>
-          <!-- doc-sidebar-->
-
-          <div class="doc-content col-md-9 col-12 order-1">
-
-            <div class="content-inner">
-
-              <!--  Plugin Overview & Installation -->
-
-              <section id="plugin-overview-section" class="doc-section">
-
-
-                <h2 class="section-title">About Petitions Manager WordPress Plugin</h2>
-
-                <div class="section-block">
-                  <ul>
-                    <li>
-                      <strong>Plugin Version:</strong>
-                      <span class="ver">1.2.0</span>
-                    </li>
-                    <li>
-                      <strong>Recent Update:</strong>
-                      <span class="update">20/12/2026</span>
-                    </li>
-                    <li>
-                      <strong>Plugin Create Date:</strong>
+<nav class="doc-sub-menu nav flex-column">
+<a class="nav-link scrollto" href="#plugin_translation">Plugin Translation</a>
+<a class="nav-link scrollto" href="#video_tutorials">Video Tutorials</a>
+<a class="nav-link scrollto" href="#faq_trouble_shoot">FAQ &amp; Troubleshooting</a>
+</nav>
+<a class="nav-link scrollto" href="#upgrade_notes">Upgrade Notes</a>
+<a class="nav-link scrollto" href="#change_log">Change Log</a>
+<a class="nav-link scrollto" href="#source_credit">Source &amp; Credit</a>
+<small>
+<i>Doc Last Update:</i>
+12/29/2026<span J/29/2026</span>
+</small>
+</nav>
+<!-- doc-menu-->
+</div>
+</div>
+<!-- doc-sidebar-->
+<div class="doc-content col-md-9 col-12 order-1">
+<div class="content-inner">
+<!--  Plugin Overview & Installation -->
+<section class="doc-section" id="plugin-overview-section">
+<h2 class="section-title">About Petitions Manager WordPress Plugin</h2>
+<div class="section-block">
+<ul>
+<li>
+<strong>Plugin Version:</strong>
+<span class="ver">1.2.0</span>
+</li>
+<li>
+<strong>Recent Update:</strong>
+<span J/29/2026</span>
+</li>
+<li>
+<strong>Plugin Create Date:</strong>
                       22/09/2016
                     </li>
-                    <li>
-                      <strong>Premium Support:</strong>
-                      <a
-                        href="https://themeforest.net/item/appeal-fully-functional-petition-theme/16149266/support/contact">Send
+<li>
+<strong>Premium Support:</strong>
+<a href="https://themeforest.net/item/appeal-fully-functional-petition-theme/16149266/support/contact">Send
                         Message</a>
-                    </li>
-                    <li>
-                      <strong>Web Site:
+</li>
+<li>
+<strong>Web Site:
                       </strong>
-                      <a href="https://bluewindlab.net/">https://bluewindlab.net</a>
-                    </li>
-                    <li>
-                      <strong>Developed By:</strong>
+<a href="https://bluewindlab.net/">https://bluewindlab.net</a>
+</li>
+<li>
+<strong>Developed By:</strong>
                       bluewindlab
                     </li>
-                    <li>
-                      <strong>Skype:
+<li>
+<strong>Skype:
                       </strong>
                       bluewindlab
                     </li>
-                  </ul>
-                  <p>
+</ul>
+<p>
                     If you like this plugin, please spare a minute to
-                    <a href="https://themeforest.net/item/appeal-fully-functional-petition-theme/16149266"
-                      target="_blank">
+                    <a href="https://themeforest.net/item/appeal-fully-functional-petition-theme/16149266" target="_blank">
                       rate it</a>.
                   </p>
-
-
-                  <h3 class="block-title">Plugin Overview</h3>
-                  <p>Petition manager is a premium and fully functional petition management WordPress plugin that allows
+<h3 class="block-title">Plugin Overview</h3>
+<p>Petition manager is a premium and fully functional petition management WordPress plugin that allows
                     you to create unlimited number of petitions from admin panel. You can easily
                     enter every information for a petition from just a single place. Check petition plugin feature-</p>
-
-                  <ul class="square-list">
-                    <li>Create unlimited number of petitions.</li>
-                    <li>External petition form to allow user to submit petition.</li>
-                    <li>Review and approve petition by admin before publish online.</li>
-                    <li>Easy to manage.</li>
-                    <li>Report Panel & Download petition signatures in CSV format.</li>
-                    <li>Custom section for a petition.</li>
-                    <li>About section.</li>
-                    <li>Introduction section.</li>
-                    <li>Letter section.</li>
-                    <li>Where to send section.</li>
-                    <li>Petition featured image.</li>
-                    <li>Petition success/victory declaration option.</li>
-                    <li>Petition featured marked option.</li>
-                    <li>Create unlimited petition categories.</li>
-                    <li>Ajax powered petition sign form with Captcha security.</li>
-                    <li>Allow sign petition only for logged in users.</li>
-                    <li>Live signatures scroll option and animated signature counter panel.</li>
-                    <li>Custom petition share option.</li>
-                    <li>Extensive option panel to customize petition looks.</li>
-                    <li>Beautiful page for single petition with comment support.</li>
-                    <li>Multi-petitions support.</li>
-                    <li>Fully customized visual composer petition blocks.</li>
-                    <li>Tested up to latest WP version & Localization supported.
+<ul class="square-list">
+<li>Create unlimited number of petitions.</li>
+<li>External petition form to allow user to submit petition.</li>
+<li>Review and approve petition by admin before publish online.</li>
+<li>Easy to manage.</li>
+<li>Report Panel &amp; Download petition signatures in CSV format.</li>
+<li>Custom section for a petition.</li>
+<li>About section.</li>
+<li>Introduction section.</li>
+<li>Letter section.</li>
+<li>Where to send section.</li>
+<li>Petition featured image.</li>
+<li>Petition success/victory declaration option.</li>
+<li>Petition featured marked option.</li>
+<li>Create unlimited petition categories.</li>
+<li>Ajax powered petition sign form with Captcha security.</li>
+<li>Allow sign petition only for logged in users.</li>
+<li>Live signatures scroll option and animated signature counter panel.</li>
+<li>Custom petition share option.</li>
+<li>Extensive option panel to customize petition looks.</li>
+<li>Beautiful page for single petition with comment support.</li>
+<li>Multi-petitions support.</li>
+<li>Fully customized visual composer petition blocks.</li>
+<li>Tested up to latest WP version &amp; Localization supported.
                     </li>
-                    <li>Support .po & .mo file.
+<li>Support .po &amp; .mo file.
                     </li>
-                  </ul>
-
-
-                  <div class="doc-img-box text-left">
-                    <a href="img/01_petition_demo.png" class="venobox">
-                      <img class="img-fluid" src="img/01_petition_demo.png"
-                        alt="Petition page showing the campaign introduction, signature form, and petition details." />
-                    </a>
-                  </div>
-
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Installation Section -->
-
-              <section id="installation-section" class="doc-section">
-
-                <div id="requirements" class="section-block">
-                  <h3 class="block-title">Installation Requirements</h3>
-                  <p>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/01_petition_demo.png">
+<img alt="Petition page showing the campaign introduction, signature form, and petition details." class="img-fluid" src="img/01_petition_demo.png"/>
+</a>
+</div>
+</div>
+</section>
+<!--  Installation Section -->
+<section class="doc-section" id="installation-section">
+<div class="section-block" id="requirements">
+<h3 class="block-title">Installation Requirements</h3>
+<p>
                     You need at least WordPress version 4.8+ installed for this plugin to work properly. It is strongly
                     recommended that you always use the latest stable version of WordPress to ensure
                     all known bugs and security issues are fixed. Other requirements:
                   </p>
-                  <ul>
-                    <li>PHP version 5.3 or greater.</li>
-                    <li>MySQL version 5.0.15 or greater.</li>
-                  </ul>
-
-                </div>
-                <!-- section-block-->
-
-                <div id="installation_steps" class="section-block">
-
-                  <div class="row">
-
-                    <div class="col-md-12 col-12">
-
-                      <h3 class="block-title">Installation Steps</h3>
-                      <p>To install a plugin, you must first upload the plugin files and then activate the plugin. The
+<ul>
+<li>PHP version 5.3 or greater.</li>
+<li>MySQL version 5.0.15 or greater.</li>
+</ul>
+</div>
+<div class="section-block" id="installation_steps">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Installation Steps</h3>
+<p>To install a plugin, you must first upload the plugin files and then activate the plugin. The
                         plugin files can be uploaded in two ways:</p>
-                      <ul>
-                        <li>
-                          <strong>FTP Upload:</strong>
+<ul>
+<li>
+<strong>FTP Upload:</strong>
                           Using your FTP client, upload the non-zipped plugin folder into the
                           <strong>/wp-content/plugins/</strong>
                           folder on your server.
                         </li>
-                        <li>
-                          <strong>WordPress Upload:</strong>
+<li>
+<strong>WordPress Upload:</strong>
                           Navigate to
-                          <strong>Plugins >> Add New >> Upload</strong>. Go to browse, and select the zipped plugin
+                          <strong>Plugins &gt;&gt; Add New &gt;&gt; Upload</strong>. Go to browse, and select the zipped plugin
                           folder.
                           Hit "Install Now" and the plugin will be uploaded and installed.
                         </li>
-                      </ul>
-
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</ul>
+<p>
+<strong class="steps">Step 01</strong>
                         Go to WP admin dashboard and click on
-                        <em>Plugins >> Add New</em>.
+                        <em>Plugins &gt;&gt; Add New</em>.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a href="img/1.jpg" class="venobox">
-                          <img class="img-fluid" src="img/1.jpg"
-                            alt="WordPress Plugins screen with the Add New Plugin button highlighted." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/1.jpg">
+<img alt="WordPress Plugins screen with the Add New Plugin button highlighted." class="img-fluid" src="img/1.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02</strong>
                         Click on
                         <em>
                           Upload Plugin</em>
@@ -280,16 +245,13 @@
                         <strong>Install Now</strong>
                         button.
                       </p>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/2.jpg" class="venobox">
-                          <img class="img-fluid" src="img/2.jpg"
-                            alt="Upload Plugin screen with the petitions-manager ZIP selected for installation." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 03</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/2.jpg">
+<img alt="Upload Plugin screen with the petitions-manager ZIP selected for installation." class="img-fluid" src="img/2.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03</strong>
                         Once plugin successfully uploaded in the server, you will get a message to activate it. Click on
                         <b>Activate Plugin</b>
                         Link and plugin will be ready to use .
@@ -298,188 +260,141 @@
                         <strong>Petitions Manager WordPress Plugin</strong>
                         in there.
                       </p>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/3.jpg" class="venobox">
-                          <img class="img-fluid" src="img/3.jpg"
-                            alt="WordPress confirmation screen for activating Petitions Manager." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 04</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/3.jpg">
+<img alt="WordPress confirmation screen for activating Petitions Manager." class="img-fluid" src="img/3.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 04</strong>
                         Now you are ready to use Petitions Manager WordPress Plugin! In left sidebar menu, you will see
                         a new section like the following screenshot.
                       </p>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/4.jpg" class="venobox">
-                          <img class="img-fluid" src="img/4.jpg"
-                            alt="WordPress dashboard with the Petitions Manager menu visible." />
-                        </a>
-                      </div>
-
-                    </div>
-
-                  </div>
-
-                </div>
-                <!-- section-block-->
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Operate The Plugin Section -->
-
-              <section id="operate_the_plugin" class="doc-section">
-
-                <h2 class="section-title">Operate The Plugin</h2>
-
-                <!-- Add New Petition  -->
-
-                <div id="add_new_petition" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Add New Petition</h3>
-
-                      <p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/4.jpg">
+<img alt="WordPress dashboard with the Petitions Manager menu visible." class="img-fluid" src="img/4.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Operate The Plugin Section -->
+<section class="doc-section" id="operate_the_plugin">
+<h2 class="section-title">Operate The Plugin</h2>
+<!-- Add New Petition  -->
+<div class="section-block" id="add_new_petition">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Add New Petition</h3>
+<p>
                         In the Petitions list, newly created petitions appear first by default. Click a sortable column
                         heading to choose another order.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<p>
+<strong class="steps">Step 01</strong>
                         Login to WP Admin Panel.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<p>
+<strong class="steps">Step 02</strong>
                         Navigate to
-                        <strong>Petitions >> Add New Petition</strong>
+                        <strong>Petitions &gt;&gt; Add New Petition</strong>
                         page.
                       </p>
-                      <p>
-                        <strong class="steps">Step 03</strong>
+<p>
+<strong class="steps">Step 03</strong>
                         Next, add the following informations to generate petition page.
                       </p>
-
-                      <ul class="square-list">
-                        <li>Petition title.</li>
-                        <li>Petition Introduction.</li>
-                        <li>Petition About.</li>
-                        <li>Petition Letter.</li>
-                        <li>Petition Submitted To.</li>
-                        <li>Petition Sign Form & Result Settings.</li>
-                        <li>Petition Target Settings.</li>
-                        <li>Petition Share.</li>
-                        <li>Petition Category.</li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/02_add_new_petition.png" class="venobox">
-                          <img class="img-fluid" src="img/02_add_new_petition.png"
-                            alt="Petitions Manager menu with the Add New Petition option." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 04</strong>
+<ul class="square-list">
+<li>Petition title.</li>
+<li>Petition Introduction.</li>
+<li>Petition About.</li>
+<li>Petition Letter.</li>
+<li>Petition Submitted To.</li>
+<li>Petition Sign Form &amp; Result Settings.</li>
+<li>Petition Target Settings.</li>
+<li>Petition Share.</li>
+<li>Petition Category.</li>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/02_add_new_petition.png">
+<img alt="Petitions Manager menu with the Add New Petition option." class="img-fluid" src="img/02_add_new_petition.png"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 04</strong>
                         Finally, Click
                         <strong>Publish/Update</strong>
                         button, and you will see output like below-
                       </p>
-
-                      <div class="doc-img-box">
-                        <a href="img/01_petition_demo.png" class="venobox">
-                          <img class="img-fluid" src="img/01_petition_demo.png"
-                            alt="Petition page showing the campaign introduction, signature form, and petition details." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Add Petition Category -->
-
-                <div id="add_petition_category" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Add Petition Category</h3>
-
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/01_petition_demo.png">
+<img alt="Petition page showing the campaign introduction, signature form, and petition details." class="img-fluid" src="img/01_petition_demo.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Add Petition Category -->
+<div class="section-block" id="add_petition_category">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Add Petition Category</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         Login to WP Admin Panel.
                       </p>
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<p>
+<strong class="steps">Step 02</strong>
                         Navigate to
-                        <strong>Petitions >> Petitions Category</strong>
+                        <strong>Petitions &gt;&gt; Petitions Category</strong>
                         page.
                       </p>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/03_add_new_petition_category.png" class="venobox">
-                          <img class="img-fluid" src="img/03_add_new_petition_category.png"
-                            alt="Petition category creation screen in the WordPress admin." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!--  External Petition Form -->
-
-                <div id="external_petition_form" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">External Petition Form</h3>
-
-                      <p>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/03_add_new_petition_category.png">
+<img alt="Petition category creation screen in the WordPress admin." class="img-fluid" src="img/03_add_new_petition_category.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!--  External Petition Form -->
+<div class="section-block" id="external_petition_form">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">External Petition Form</h3>
+<p>
                         Add the External Form block or the <code>[bptm_external_form]</code> shortcode to a public page
                         to let visitors submit petitions without using the WordPress admin area.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 01</strong>
+<p>
+<strong class="steps">Step 01</strong>
                         In the block editor, add the <strong>Petition External Form</strong> block, or add the
                         <code>[bptm_external_form]</code> shortcode to the page. Publish the page when it is ready.
                       </p>
-
-                      <div class="doc-img-box">
-                        <a href="img/04_01_bptm_ext_shortcode.png" class="venobox">
-                          <img class="img-fluid" src="img/04_01_bptm_ext_shortcode.png"
-                            alt="External petition form shortcode added to a WordPress page." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/04_01_bptm_ext_shortcode.png">
+<img alt="External petition form shortcode added to a WordPress page." class="img-fluid" src="img/04_01_bptm_ext_shortcode.png"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02</strong>
                         In the first form step, visitors enter a petition title and details, then optionally choose a
                         petition category. Click <strong>Continue</strong> to move to the submitter details.
                       </p>
-
-                      <div class="doc-img-box">
-                        <a href="img/04_02_bptm_form_output.png" class="venobox">
-                          <img class="img-fluid" src="img/04_02_bptm_form_output.png"
-                            alt="Frontend petition submission form displayed on a page." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 03</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/04_02_bptm_form_output.png">
+<img alt="Frontend petition submission form displayed on a page." class="img-fluid" src="img/04_02_bptm_form_output.png"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03</strong>
                         In the second step, visitors provide their name and email, solve the math check, and agree to
                         the submission policy before clicking <strong>Submit Petition</strong>. Logged-in visitors can
                         review or change their prefilled name and email. The Back button returns to the petition details.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 04</strong>
+<p>
+<strong class="steps">Step 04</strong>
                         The petition is saved as pending review. The submitter sees an on-page confirmation and receives
                         an email receipt. The site reviewer receives an email with a link to review the submission in
                         WordPress admin. The server validates required values and checks the math answer against a
@@ -487,45 +402,38 @@
                         and limits each IP address to five submission attempts per hour. After a successful submission,
                         the form clears, returns to step one, and displays a thank-you message.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 05</strong>
+<p>
+<strong class="steps">Step 05</strong>
                         After the site reviewer publishes the petition, the submitter receives an email with a public
                         link to the petition. Submitting the form does not create a WordPress account or send the
                         submitter to the admin area. When the site has a Privacy Policy page, the form links to it beside
                         the required consent checkbox. The form uses its own responsive field and button styles without
                         depending on Bootstrap form or button classes.
                       </p>
-
-                    </div>
-                  </div>
-
-                </div>
-                <!-- section-block-->
-
-                <div id="gutenberg_blocks" class="section-block">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Gutenberg Blocks</h3>
-
-                      <p>
+</div>
+</div>
+</div>
+<div class="section-block" id="gutenberg_blocks">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Gutenberg Blocks</h3>
+<p>
                         Build petition pages with native WordPress blocks in the WordPress block editor (Gutenberg).
                         First create and publish a petition from the Petitions Manager menu. Then open the page where
                         you want to display petition content and click the block inserter (<strong>+</strong>). Search
                         for <strong>Petitions Manager</strong> or the individual block name, then select a block to add
                         it to the page.
                       </p>
-
-                      <ul>
-                        <li>
-                          <strong>Petition Section:</strong> Select the block, then use the Block settings panel on the
+<ul>
+<li>
+<strong>Petition Section:</strong> Select the block, then use the Block settings panel on the
                           right to choose a petition and a section: Introduction, About, Detail, Letter, Sign Form,
                           Result, or Share. The selected petition section is previewed in the editor. If no petition is
                           selected, choose one in the block settings before expecting the content preview. Colors and
                           typography for petition sections are managed from the plugin options panel.
                         </li>
-                        <li>
-                          <strong>Petitions List:</strong> Add this block to display a petition listing. In the Block
+<li>
+<strong>Petitions List:</strong> Add this block to display a petition listing. In the Block
                           settings panel, choose the Card grid or Image and content layout, then set the number of
                           petitions, sort order, sort field, one or more petition categories, and the number of items
                           per row when using the card grid. Image and content displays one petition per row, so the
@@ -533,59 +441,50 @@
                           categories. The editor preview is kept compact; the published page uses the selected list
                           settings.
                         </li>
-                        <li>
-                          <strong>Petition External Form:</strong> Display the frontend form for creating petitions,
+<li>
+<strong>Petition External Form:</strong> Display the frontend form for creating petitions,
                           using a compact editor placeholder. Set the form title and subtitle in the Block settings;
                           the complete two-step form appears on the published page.
                         </li>
-                      </ul>
-
-                      <p>
+</ul>
+<p>
                         Click a block in the page canvas to select it and open its settings. You can also select it from
                         List View if its preview is difficult to click. The blocks support wide and full alignment, and
                         their settings include margin and padding controls. Use the editor preview to arrange your
                         layout, then preview or publish the page to see the frontend result. Existing petition
                         shortcodes continue to work alongside these blocks.
                       </p>
-
-                      <p>
+<p>
                         Petition listings and shortcode-based petition sections use responsive grid styles included with
                         the plugin, so their layouts do not rely on Bootstrap classes supplied by a theme.
                       </p>
-
-                      <p>
+<p>
                         Petitions Manager frontend styles and scripts load on petition pages and on pages that contain
                         a Petitions Manager shortcode or block. The form validation script loads only when the
                         external petition form is present. In the WordPress admin, plugin assets load on the
                         dashboard, petition editor, and Petitions Manager settings and report screens.
                       </p>
-
-                      <p>
-                        <strong>Troubleshooting:</strong> If the blocks do not appear in the inserter, make sure the
+<p>
+<strong>Troubleshooting:</strong> If the blocks do not appear in the inserter, make sure the
                         Petitions Manager plugin is active and use the WordPress block editor for the page. If a block
                         is hard to select on the canvas, open List View from the editor toolbar and select the block
                         there. For Petition Section, verify that a petition is selected in the Block settings panel.
                       </p>
-                    </div>
-                  </div>
-                </div>
-                <!-- Gutenberg blocks section -->
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Petition Report Section -->
-
-              <section id="download_report" class="doc-section">
-
-                <div class="section-block">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Petition Report</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+<!-- Gutenberg blocks section -->
+</section>
+<!--  Petition Report Section -->
+<section class="doc-section" id="download_report">
+<div class="section-block">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Petition Report</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         Navigate to
-                        <strong>Petitions >> Petition Report</strong>
+                        <strong>Petitions &gt;&gt; Petition Report</strong>
                         Section. Next, select the Petition from
                         <em>Petitions</em>
                         drop down list.
@@ -593,204 +492,165 @@
                         controls to browse the results. Click the Name/Email, Address/Country/IP, or Date &amp; Time
                         heading to sort the report.
                       </p>
-                      <div class="doc-img-box">
-                        <a href="img/download_report_01.jpg" class="venobox">
-                          <img class="img-fluid" src="img/download_report_01.jpg"
-                            alt="Petition signatures report with the CSV download control." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/download_report_01.jpg">
+<img alt="Petition signatures report with the CSV download control." class="img-fluid" src="img/download_report_01.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02</strong>
                         You can also filter
                         <strong>petition sign data</strong>
                         based on custom date range. Check
                         <em>Filter by dates</em>
                         checkbox and set
                         <em>Start</em>
-                        &
+                        &amp;
                         <em>End</em>
                         date. Finally, click
                         <em>Generate Report</em>
                         button.
                       </p>
-                      <p>
+<p>
                         Select visible signatures with the checkboxes and click <em>Delete selected</em> to remove
                         them. Use <em>Reset Data</em> to remove all signatures for the selected petition. The date
                         fields use your browser's native date controls.
                       </p>
-                      <div class="doc-img-box">
-                        <a href="img/download_report_02.jpg" class="venobox">
-                          <img class="img-fluid" src="img/download_report_02.jpg"
-                            alt="Exported petition signature data displayed in a spreadsheet." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 03</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/download_report_02.jpg">
+<img alt="Exported petition signature data displayed in a spreadsheet." class="img-fluid" src="img/download_report_02.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03</strong>
                         Click the
                         <em>Download Report</em>
                         button to get the full report in
                         <strong>CSV</strong>
                         format.
                       </p>
-                      <p>
+<p>
                         The WordPress Dashboard also includes a <strong>Petitions Overview</strong> widget. It shows
                         the number of petitions created, successful published petitions marked as completed, published
                         petitions still ongoing, and verified signatures received today.
                       </p>
-                    </div>
-                  </div>
-
-                </div>
-
-              </section>
-
-
-              <section id="remove_petition_data" class="doc-section">
-
-                <div class="section-block">
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Remove petition data</h3>
-                      <p>
-                        <strong class="steps">Step 01</strong>
+</div>
+</div>
+</div>
+</section>
+<section class="doc-section" id="remove_petition_data">
+<div class="section-block">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Remove petition data</h3>
+<p>
+<strong class="steps">Step 01</strong>
                         Navigate to
-                        <strong>Petitions >> Petition Report</strong>
+                        <strong>Petitions &gt;&gt; Petition Report</strong>
                         Section. Next, select the petition from
                         <em>Petitions</em>
                         drop down list.
                       </p>
-                      <div class="doc-img-box">
-                        <a href="img/download_report_01.jpg" class="venobox">
-                          <img class="img-fluid" src="img/download_report_01.jpg"
-                            alt="Petition signatures report with the CSV download control." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 02</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/download_report_01.jpg">
+<img alt="Petition signatures report with the CSV download control." class="img-fluid" src="img/download_report_01.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 02</strong>
                         Now, click on the
                         <strong>Reset Data</strong>
                         button.
                       </p>
-                      <div class="doc-img-box">
-                        <a href="img/remove_petition_data.jpg" class="venobox">
-                          <img class="img-fluid" src="img/remove_petition_data.jpg"
-                            alt="Petitions Manager settings for removing petition data." />
-                        </a>
-                      </div>
-
-                      <p>
-                        <strong class="steps">Step 03</strong>
+<div class="doc-img-box">
+<a class="venobox" href="img/remove_petition_data.jpg">
+<img alt="Petitions Manager settings for removing petition data." class="img-fluid" src="img/remove_petition_data.jpg"/>
+</a>
+</div>
+<p>
+<strong class="steps">Step 03</strong>
                         You will see a confirmation window. Click the <em>Ok</em> button to reset the data.
                       </p>
-                      <div class="doc-img-box">
-                        <a href="img/confirm_reset_petition.jpg" class="venobox">
-                          <img class="img-fluid" src="img/confirm_reset_petition.jpg"
-                            alt="Confirmation dialog before resetting petition data." />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Plugin Shortcode Section -->
-
-              <section id="plugin_shortcodes_section" class="doc-section">
-
-                <!--  Plugin Shortcode Intro -->
-
-                <div class="section-block">
-                  <h2 class="section-title">Plugin Shortcodes</h2>
-
-                  <p>
-                    <strong>Available shortcodes listed in below -</strong>
-                  </p>
-
-                  <ul class="square-list">
-                    <li>
-                      <h4>External Form:</h4>
-                      <pre class="language-markup"><code> [bptm_external_form /]</code></pre>
-                    </li>
-
-                    <li>
-                      <h4>Petition About Us:</h4>
-                      <pre class="language-markup"><code> [petition_about id="123" hide_image="0" layout="layout_1" bptm_extra_class=""/]</code>
+<div class="doc-img-box">
+<a class="venobox" href="img/confirm_reset_petition.jpg">
+<img alt="Confirmation dialog before resetting petition data." class="img-fluid" src="img/confirm_reset_petition.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Plugin Shortcode Section -->
+<section class="doc-section" id="plugin_shortcodes_section">
+<!--  Plugin Shortcode Intro -->
+<div class="section-block">
+<h2 class="section-title">Plugin Shortcodes</h2>
+<p>
+<strong>Available shortcodes listed in below -</strong>
+</p>
+<ul class="square-list">
+<li>
+<h4>External Form:</h4>
+<pre class="language-markup"><code> [bptm_external_form /]</code></pre>
+</li>
+<li>
+<h4>Petition About Us:</h4>
+<pre class="language-markup"><code> [petition_about id="123" hide_image="0" layout="layout_1" bptm_extra_class=""/]</code>
                       </pre>
-                      <div class="doc-img-box">
-                        <a href="img/shortcodes/result/about.jpg" class="venobox">
-                          <img class="img-fluid" src="img/shortcodes/about/about.jpg" alt="Petition about" />
-                        </a>
-                      </div>
-                    </li>
-
-                    <li>
-                      <h4>Petition Result:</h4>
-                      <pre class="language-markup"><code> [petition_about id="123" hide_image="0" layout="layout_1" bptm_extra_class=""/]</code>
+<div class="doc-img-box">
+<a class="venobox" href="img/shortcodes/result/about.jpg">
+<img alt="Petition about" class="img-fluid" src="img/shortcodes/about/about.jpg"/>
+</a>
+</div>
+</li>
+<li>
+<h4>Petition Result:</h4>
+<pre class="language-markup"><code> [petition_about id="123" hide_image="0" layout="layout_1" bptm_extra_class=""/]</code>
                       </pre>
-
-                      <div class="doc-img-box">
-                        <a href="img/shortcodes/result/result.jpg" class="venobox">
-                          <img class="img-fluid" src="img/shortcodes/result/result.jpg" alt="Petition Result" />
-                        </a>
-                      </div>
-                      <p>
+<div class="doc-img-box">
+<a class="venobox" href="img/shortcodes/result/result.jpg">
+<img alt="Petition Result" class="img-fluid" src="img/shortcodes/result/result.jpg"/>
+</a>
+</div>
+<p>
                         The Petition Result section displays multiple recent signatures in a vertically scrolling
                         ticker. The list advances automatically while keeping several signatures visible. The ticker
                         uses the browser's native animation support and stays static when reduced motion is enabled.
                         Signature totals use a lightweight native count-up animation when they enter the viewport;
                         the final value appears immediately for visitors who prefer reduced motion.
                       </p>
-                    </li>
-                  </ul>
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Petition Form Template Section -->
-
-              <section id="plugin_template_section" class="doc-section">
-
-                <!--  Plugin Shortcode Intro -->
-
-                <div class="section-block">
-                  <h2 class="section-title">Petition Form Template</h2>
-
-                  <p>
-                    <strong>Customize Petition Form Template:</strong>
-                  </p>
-
-                  <div class="callout-info" style="padding: 12px 24px 6px; margin-bottom: 24px;">
-                    <div class="content">
-                      <h4 class="callout-title">Note:</h4>
-                      <p>
+</li>
+</ul>
+</div>
+</section>
+<!--  Petition Form Template Section -->
+<section class="doc-section" id="plugin_template_section">
+<!--  Plugin Shortcode Intro -->
+<div class="section-block">
+<h2 class="section-title">Petition Form Template</h2>
+<p>
+<strong>Customize Petition Form Template:</strong>
+</p>
+<div class="callout-info" style="padding: 12px 24px 6px; margin-bottom: 24px;">
+<div class="content">
+<h4 class="callout-title">Note:</h4>
+<p>
 
                         You need basic PHP coding knowledge to customize the form. However, if you face any issues,
                         contact me via the support page. I'll be happy to assist you.
-                        <a href="https://themeforest.net/user/xenioushk"
-                          target="_blank">https://themeforest.net/user/xenioushk</a>
-                      </p>
-                    </div>
-                    <!-- content-->
-                  </div>
-                  <!-- callout-block-->
-
-                  <p>
-                    <strong class="steps">Step 01:
+                        <a href="https://themeforest.net/user/xenioushk" target="_blank">https://themeforest.net/user/xenioushk</a>
+</p>
+</div>
+</div>
+<p>
+<strong class="steps">Step 01:
                     </strong>
                     Go to
                     <em>wp-content/plugins/petitions-manager/petition_templates</em>
                     folder.
                   </p>
-
-                  <p>
-                    <strong class="steps">Step 02:
+<p>
+<strong class="steps">Step 02:
                     </strong>
                     Copy the
                     <em>petition_templates</em>
@@ -798,9 +658,8 @@
                     <strong>currently activated theme</strong>
                     folder.
                   </p>
-
-                  <p>
-                    <strong class="steps">Step 03:
+<p>
+<strong class="steps">Step 03:
                     </strong>
                     We assume "<strong>appeal</strong>" is our currently activated theme. Next, go to the
                     <em>wp-content/themes/appeal/petition_templates</em>
@@ -811,19 +670,15 @@
                     <strong>114</strong>
                     and you will get the code like following screenshot.
                   </p>
-
-                  <div class="doc-img-box text-left">
-                    <a href="img/form_field_shortcode.jpg" class="venobox">
-                      <img class="img-fluid" src="img/form_field_shortcode.jpg"
-                        alt="Petition form field shortcode configuration screen." />
-                    </a>
-                  </div>
-
-                  <p>
-                    <strong>Example Shortcode:</strong>
-                  </p>
-
-                  <pre class="language-php"><code>$shorcode_string = '[bpsff cc="2" ft="input" fn="bpt_user_name" fp="' . __('Your Name', 'bwl_ptmn') . '" fr=1 fer="' . __('Name Required', 'bwl_ptmn') . '" /]';
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/form_field_shortcode.jpg">
+<img alt="Petition form field shortcode configuration screen." class="img-fluid" src="img/form_field_shortcode.jpg"/>
+</a>
+</div>
+<p>
+<strong>Example Shortcode:</strong>
+</p>
+<pre class="language-php"><code>$shorcode_string = '[bpsff cc="2" ft="input" fn="bpt_user_name" fp="' . __('Your Name', 'bwl_ptmn') . '" fr=1 fer="' . __('Name Required', 'bwl_ptmn') . '" /]';
 $shorcode_string .= '[bpsff cc="2" ft="input" fn="bpt_user_email" fp="' . __('Your Email', 'bwl_ptmn') . '" fr=1 fer="' . __('Invalid Email.', 'bwl_ptmn') . '" /]';
 $shorcode_string .= '[bpsff cc="2" ft="input" fn="zipcode"  fc="bpcf zipcode" fp="' . __('Zipcode', 'bwl_ptmn') . '" fr=1 /]';
 $shorcode_string .= '[bpsff rs=0 cc="1" ft="input" fn="bpt_user_address" fp="' . __('ADDRESS', 'bwl_ptmn') . '" fr=1 fer="' . __('Address Required', 'bwl_ptmn') . '" sts="' . $opt_address_status . '"/]';
@@ -833,752 +688,661 @@ $shorcode_string .= '[bpsff cc="2" ft="country" sts="' . $opt_country_status . '
 $shorcode_string .= '[bpsff cc="2" ft="captcha" fn="captcha" fr=1 fer="' . __('Invalid Captcha.', 'bwl_ptmn') . '" sts="' . $captcha_status . '" /]';
 $shorcode_string .= '[bpsff rs=0 cc="1" ft="textarea" fn="bpt_user_msg" fp="' . __('Optional Message', 'bwl_ptmn') . '" sts="' . $opt_msg_status . '"/]';
                                     </code></pre>
-
-                  <div class="callout-info" style="padding: 12px 24px 6px; margin-bottom: 24px;">
-                    <div class="content">
-                      <h4 class="callout-title">Important Note:</h4>
-
-                      <ul>
-                        <li>If you want add custom fields, you must add the
+<div class="callout-info" style="padding: 12px 24px 6px; margin-bottom: 24px;">
+<div class="content">
+<h4 class="callout-title">Important Note:</h4>
+<ul>
+<li>If you want add custom fields, you must add the
                           <strong>fc="bpcf"</strong>
                           value in to the shortcode. Please check the
                           <strong>CITY</strong>
                           field in the example code.
                         </li>
-                        <li>For Zip Code field, you must add the
+<li>For Zip Code field, you must add the
                           <strong>fc="bpcf zipcode"</strong>
                           value in to the shortcode. Please check the
                           <strong>ZipCode</strong>
                           field in the example code.
                         </li>
-                      </ul>
-                    </div>
-                    <!-- content-->
-                  </div>
-                  <!-- callout-block-->
-
-                  <ul class="square-list">
-                    <li>
-                      <em>cc:</em>
+</ul>
+</div>
+</div>
+<ul class="square-list">
+<li>
+<em>cc:</em>
                       column class (Example Value: 1,2,3,4,6 )
                     </li>
-                    <li>
-                      <em>ft:</em>
+<li>
+<em>ft:</em>
                       field type (Example: input,textarea,submit )
                     </li>
-                    <li>
-                      <em>fn:</em>
+<li>
+<em>fn:</em>
                       field name (Example: bpt_user_name)
                     </li>
-                    <li>
-                      <em>fp:</em>
+<li>
+<em>fp:</em>
                       field placeholder text (Example: Your Name)
                     </li>
-                    <li>
-                      <em>fr:</em>
+<li>
+<em>fr:</em>
                       field required (Set the value as 0 if you want to mark the field as optional)
                     </li>
-                    <li>
-                      <em>fer:</em>
+<li>
+<em>fer:</em>
                       field error message (Add an error message of a particular filed)
                     </li>
-                  </ul>
-
-
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Plugin Option Panel Section -->
-
-              <section id="setup_page_content_section" class="doc-section">
-
-                <h2 class="section-title">Plugin Option Panel</h2>
-
-                <!--  General Options -->
-
-                <div id="general_options" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">General Options</h3>
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Load Font Awesome:</strong>
+</ul>
+</div>
+</section>
+<!--  Plugin Option Panel Section -->
+<section class="doc-section" id="setup_page_content_section">
+<h2 class="section-title">Plugin Option Panel</h2>
+<!--  General Options -->
+<div class="section-block" id="general_options">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">General Options</h3>
+<ul class="square-list d-none">
+<li>
+<strong>Load Font Awesome:</strong>
                           Plugin uses Font Awesome icons to display navigation icon. So, If the theme already
                           loaded the icons, turn this option
                           <em>OFF</em>.
                         </li>
-                        <li>
-                          <strong>Login Required:</strong>
+<li>
+<strong>Login Required:</strong>
                           Restrict and allow attachment downloads only for the logged in users.
                         </li>
-                        <li>
-                          <strong>Enable Pagination:</strong>
+<li>
+<strong>Enable Pagination:</strong>
                           Turn this option
                           <em>ON</em>, if you would like to display
                           <strong>a bulk amount of attachment files</strong>. That will save space and keep the site
                           layout clean.
                           Additionally, you can set the number of attachment plugin show per page.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/01_general_option_panel.jpg" class="venobox">
-                          <img class="img-fluid" src="img/01_general_option_panel.jpg"
-                            alt="Petitions Manager general settings panel." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Introduction Block Settings  -->
-
-                <div id="introduction_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Introduction Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/01_general_option_panel.jpg">
+<img alt="Petitions Manager general settings panel." class="img-fluid" src="img/01_general_option_panel.jpg"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Introduction Block Settings  -->
+<div class="section-block" id="introduction_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Introduction Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a href="img/output_introduction_block.jpg" class="venobox">
-                          <img class="img-fluid" src="img/output_introduction_block.jpg"
-                            alt="Frontend example of the petition introduction section." />
-                        </a>
-                      </div>
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Hide Introduction Block:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/output_introduction_block.jpg">
+<img alt="Frontend example of the petition introduction section." class="img-fluid" src="img/output_introduction_block.jpg"/>
+</a>
+</div>
+<ul class="square-list d-none">
+<li>
+<strong>Hide Introduction Block:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Background Color:</strong>
+</li>
+<li>
+<strong>Background Color:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Background Opacity:</strong>
+<li>
+<strong>Background Opacity:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Mix Color With Background Image:</strong>
+<li>
+<strong>Mix Color With Background Image:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Set A Background Image:</strong>
+<li>
+<strong>Set A Background Image:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Set A Background Image:</strong>
+<li>
+<strong>Set A Background Image:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/02_into_panel.png" class="venobox">
-                          <img class="img-fluid" src="img/02_into_panel.png"
-                            alt="Settings panel for the petition introduction section." />
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- About Block Settings  -->
-
-                <div id="about_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">About Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/02_into_panel.png">
+<img alt="Settings panel for the petition introduction section." class="img-fluid" src="img/02_into_panel.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- About Block Settings  -->
+<div class="section-block" id="about_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">About Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a href="img/output_about_block.jpg" class="venobox">
-                          <img class="img-fluid" src="img/output_about_block.jpg"
-                            alt="Frontend example of the petition about section." />
-                        </a>
-                      </div>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/output_about_block.jpg">
+<img alt="Frontend example of the petition about section." class="img-fluid" src="img/output_about_block.jpg"/>
+</a>
+</div>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/03_about_panel.png" class="venobox">
-                          <img class="img-fluid" src="img/03_about_panel.png"
-                            alt="Settings panel for the petition about section." />
-                        </a>
-                      </div>
-
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Send To Block Settings  -->
-
-                <div id="send_to_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Send To Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/03_about_panel.png">
+<img alt="Settings panel for the petition about section." class="img-fluid" src="img/03_about_panel.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Send To Block Settings  -->
+<div class="section-block" id="send_to_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Send To Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a href="img/output_send_to_block.jpg" class="venobox">
-                          <img class="img-fluid" src="img/output_send_to_block.jpg"
-                            alt="Frontend example of the petition recipients section." />
-                        </a>
-                      </div>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/output_send_to_block.jpg">
+<img alt="Frontend example of the petition recipients section." class="img-fluid" src="img/output_send_to_block.jpg"/>
+</a>
+</div>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/04_send_to_block.png" class="venobox">
-                          <img class="img-fluid" src="img/04_send_to_block.png"
-                            alt="Settings panel for the petition recipients section." />
-                        </a>
-                      </div>
-
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Letter Block Settings  -->
-
-                <div id="letter_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Letter Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/04_send_to_block.png">
+<img alt="Settings panel for the petition recipients section." class="img-fluid" src="img/04_send_to_block.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Letter Block Settings  -->
+<div class="section-block" id="letter_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Letter Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-                      <div class="doc-img-box text-left">
-                        <a href="img/output_letter_block.jpg" class="venobox">
-                          <img class="img-fluid" src="img/output_letter_block.jpg"
-                            alt="Frontend example of the petition letter section." />
-                        </a>
-                      </div>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/output_letter_block.jpg">
+<img alt="Frontend example of the petition letter section." class="img-fluid" src="img/output_letter_block.jpg"/>
+</a>
+</div>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/05_letter_block.png" class="venobox">
-                          <img class="img-fluid" src="img/05_letter_block.png"
-                            alt="Settings panel for the petition letter section." />
-                        </a>
-                      </div>
-
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Sign & Result Block Settings  -->
-
-                <div id="sign_result_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Sign & Result Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/05_letter_block.png">
+<img alt="Settings panel for the petition letter section." class="img-fluid" src="img/05_letter_block.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Sign & Result Block Settings  -->
+<div class="section-block" id="sign_result_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Sign &amp; Result Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/06_sign_Block.png" class="venobox">
-                          <img class="img-fluid" src="img/06_sign_Block.png"
-                            alt="Settings panel for the petition signing form." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Share Block Settings  -->
-
-                <div id="share_block_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Share Block Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/06_sign_Block.png">
+<img alt="Settings panel for the petition signing form." class="img-fluid" src="img/06_sign_Block.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Share Block Settings  -->
+<div class="section-block" id="share_block_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Share Block Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/07_share_block.png" class="venobox">
-                          <img class="img-fluid" src="img/07_share_block.png"
-                            alt="Settings panel for petition sharing links and buttons." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-                <!-- Advanced Settings  -->
-
-                <div id="advanced_settings" class="section-block">
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Advanced Settings</h3>
-                      <p class="d-none">Plugin provides all the required options to customize the
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/07_share_block.png">
+<img alt="Settings panel for petition sharing links and buttons." class="img-fluid" src="img/07_share_block.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Advanced Settings  -->
+<div class="section-block" id="advanced_settings">
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Advanced Settings</h3>
+<p class="d-none">Plugin provides all the required options to customize the
                         <strong>Attachment tab</strong>
                         according to your requirements. Here goes the detail of all options.
                       </p>
-
-                      <ul class="square-list d-none">
-                        <li>
-                          <strong>Attachment Tab Title:</strong>
+<ul class="square-list d-none">
+<li>
+<strong>Attachment Tab Title:</strong>
                           You can add
                           <strong>custom title</strong>
                           of Attachment Tab. Default:
                           <em>Attachment</em>
-                        </li>
-                        <li>
-                          <strong>Attachment Tab Position:</strong>
+</li>
+<li>
+<strong>Attachment Tab Position:</strong>
                           Plugin allows you to set the attachment tab in a convenient position.
                           For example, use a small number (1,2 or 3) to set tab at the First position and set big
                           number(100, 200, 300)
                           to display attachment tab at the last position.
                         </li>
-                        <li>
-                          <strong>Hide Tab Automatically:</strong>
+<li>
+<strong>Hide Tab Automatically:</strong>
                           Turn this option
                           <em>ON</em>
                           and plugin will hide the
                           <strong>Attachment Tab</strong>
                           automatically, if there is no file available to download for any product.
                         </li>
-                        <li>
-                          <strong>Display Attachment Counter:</strong>
+<li>
+<strong>Display Attachment Counter:</strong>
                           Total number of attachment will display beside the Tab title.
                         </li>
-                        <li>
-                          <strong>Hide File Size:</strong>
+<li>
+<strong>Hide File Size:</strong>
                           Turn it ON to hide
                           <strong>the size</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide File Type:</strong>
+<li>
+<strong>Hide File Type:</strong>
                           Turn it ON to hide
                           <strong>the type</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Hide Download Counter:</strong>
+<li>
+<strong>Hide Download Counter:</strong>
                           Turn it ON to hide
                           <strong>total downloaded amount</strong>
                           of attachment.
                         </li>
-                        <li>
-                          <strong>Deactivate Force Download:</strong>
+<li>
+<strong>Deactivate Force Download:</strong>
                           Turn it ON to display attachment in
                           <strong>new window</strong>.
                         </li>
-                        <li>
-                          <strong>Hide File Type Icon:</strong>
+<li>
+<strong>Hide File Type Icon:</strong>
                           Turn it ON to
                           <strong>hide attachment type</strong>
                           icon.
                         </li>
-                      </ul>
-
-                      <div class="doc-img-box text-left">
-                        <a href="img/08_advance.png" class="venobox">
-                          <img class="img-fluid" src="img/08_advance.png"
-                            alt="Advanced Petitions Manager settings panel." />
-                        </a>
-                      </div>
-
-                    </div>
-                  </div>
-                </div>
-                <!-- section-block-->
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Developer Notes Section -->
-
-              <section id="plugin_filters" class="doc-section">
-
-                <!--  Plugin Filters -->
-
-                <div class="section-block">
-                  <h2 class="section-title">Plugin Filters:</h2>
-                  <p>
+</ul>
+<div class="doc-img-box text-left">
+<a class="venobox" href="img/08_advance.png">
+<img alt="Advanced Petitions Manager settings panel." class="img-fluid" src="img/08_advance.png"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--  Developer Notes Section -->
+<section class="doc-section" id="plugin_filters">
+<!--  Plugin Filters -->
+<div class="section-block">
+<h2 class="section-title">Plugin Filters:</h2>
+<p>
                     From the
                     <strong>version 1.0.8</strong>, plugin introduced filter feature. It allows you to add/change plugin
                     deafult texts and apply your own content.
                     Moreover, you will not loose your modified text upon update the plugin files.
                   </p>
-
-                  <h3 class="block-title">How to Use Filter:</h3>
-                  <p>To apply filter on the plugin texts, please follow the steps described in below properly.</p>
-
-                  <p>
-                    <strong class="steps">Step 01</strong>
+<h3 class="block-title">How to Use Filter:</h3>
+<p>To apply filter on the plugin texts, please follow the steps described in below properly.</p>
+<p>
+<strong class="steps">Step 01</strong>
                     Go to
                     <strong>wp-content/themes/your-theme/functions.php</strong>
                     file, and open it.
                   </p>
-                  </p>
-                  <p>
-                    <strong class="steps">Step 02</strong>
+<p>
+<strong class="steps">Step 02</strong>
                     Now, we want to modify the default no-reply email address. So, we will use
                     <strong>bptm_sender_no_reply_email</strong>
                     filter that will set the no-reply email address.
                   </p>
-
-                  <p>
-                    <strong class="steps">Step 03</strong>
+<p>
+<strong class="steps">Step 03</strong>
                     Next, add the following lines of code in
                     the
                     <strong>functions.php</strong>
                     file and save the file.
                   </p>
-
-                  <pre class="language-markup">
+<pre class="language-markup">
 <code>
 add_filter('bptm_sender_no_reply_email', 'cb_bptm_sender_no_reply_email');
 
@@ -1589,92 +1353,73 @@ function cb_bptm_sender_no_reply_email( $content ) {
 }
 </code>
                                     </pre>
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <h3 class="block-title">Plugin All Filters:</h3>
-                      <ul class="square-list">
-                        <li>
-                          <strong>bptm_sender_no_reply_email</strong>
-                          <p>applied to the no reply sender email address of sign form.
+<div class="row">
+<div class="col-md-12 col-12">
+<h3 class="block-title">Plugin All Filters:</h3>
+<ul class="square-list">
+<li>
+<strong>bptm_sender_no_reply_email</strong>
+<p>applied to the no reply sender email address of sign form.
 
                             <em>Default:</em>
                             no-reply@site.com
                           </p>
-                        </li>
-                        </p>
-                        </li>
-                        <li>
-                          <strong>bptm_sign_err_msg</strong>
-                          <p>applied to the sign form required field error message.
+</li>
+<li>
+<strong>bptm_sign_err_msg</strong>
+<p>applied to the sign form required field error message.
                             <em>Default:</em>
                             One or more fields have an error.
                           </p>
-                        </li>
-                        <li>
-                          <strong>bptm_sign_thanks_msg</strong>
-                          <p>applied to the sign form required field thank you message.
+</li>
+<li>
+<strong>bptm_sign_thanks_msg</strong>
+<p>applied to the sign form required field thank you message.
                             <em>Default:</em>
                             Thanks for your sign!
                           </p>
-                        </li>
-                      </ul>
-
-                    </div>
-                  </div>
-
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-              <!--  Support & Miscellaneous Section -->
-
-              <section id="support_miscellaneous_section" class="doc-section">
-
-                <h2 class="section-title">Support & Miscellaneous</h2>
-
-                <p>
-                  <strong>Petitions Manager WordPress Plugin</strong>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!--  Support & Miscellaneous Section -->
+<section class="doc-section" id="support_miscellaneous_section">
+<h2 class="section-title">Support &amp; Miscellaneous</h2>
+<p>
+<strong>Petitions Manager WordPress Plugin</strong>
                   comes with Six (06) months of premium support directly from the developer.
                   We are committed to assisting our buyers, and most of the time, it takes less than 24 hours to reply
                   to the support message.
                   If you face any particular issue regarding the plugin, the developer will assist you in fixing the
                   problem.
                 </p>
-
-                <!-- Plugin Translation Block  -->
-
-                <div id="plugin_translation" class="section-block">
-                  <h3 class="block-title">Plugin Translation</h3>
-
-                  <p>
+<!-- Plugin Translation Block  -->
+<div class="section-block" id="plugin_translation">
+<h3 class="block-title">Plugin Translation</h3>
+<p>
                     Petitions Manager supports translations, so you can localize the plugin interface for your site.
                     Follow these steps to create a translation in another language.
                   </p>
-
-                  <div class="row">
-
-                    <div class="col-md-12 col-12">
-
-                      <p>
-                        <strong class="steps">Step 01:
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<strong class="steps">Step 01:
                         </strong>
                         To translate the plugin texts, please download and install Poedit software in your computer.
                         Here goes the download link-
                         <a href="https://poedit.net/download" target="_blank">https://poedit.net/download</a>
-                      </p>
-
-                      <p>
-                        <strong class="steps">Step 02:
+</p>
+<p>
+<strong class="steps">Step 02:
                         </strong>
                         Next, navigate to
                         <strong>/wp-content/plugins/petitions-manager/lang/</strong>. You will get a file named
                         <strong>default.po</strong>.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 03:
+<p>
+<strong class="steps">Step 03:
                         </strong>
                         Our Plugin text-domain is 'bwl_ptmn'. Now, we want to translate our theme text in to
                         <strong>Dutch</strong>
@@ -1683,10 +1428,9 @@ function cb_bptm_sender_no_reply_email( $content ) {
                         <strong>default.po</strong>
                         file and rename it as
                         <strong>bwl_ptmn-de_DE.po</strong>
-                      </p>
-
-                      <p>
-                        <strong class="steps">Step 04:
+</p>
+<p>
+<strong class="steps">Step 04:
                         </strong>
                         Now, open that newly created 'bwl_ptmn-de_DE.po' file using
                         <strong>Poedit</strong>
@@ -1696,497 +1440,412 @@ function cb_bptm_sender_no_reply_email( $content ) {
                         <strong>Translation</strong>
                         box.
                       </p>
-
-                      <p>
-                        <strong class="steps">Step 05:
+<p>
+<strong class="steps">Step 05:
                         </strong>
                         Finally, save the file and you will get 'bwl_ptmn-de_DE.mo' file inside
                         <strong>languages</strong>
                         folder.
                       </p>
-
-                      <div class="callout-block callout-info">
-                        <div class="icon-holder">
-                          <i class="fas fa-info-circle"></i>
-                        </div>
-                        <!-- icon-holder-->
-                        <div class="content">
-                          <h4 class="callout-title">Note:</h4>
-                          <p>
+<div class="callout-block callout-info">
+<div class="icon-holder">
+<i class="fas fa-info-circle"></i>
+</div>
+<div class="content">
+<h4 class="callout-title">Note:</h4>
+<p>
                             Not sure about country and language code? Get your
-                            <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=281"
-                              target="_blank">Country Code
+                            <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=281" target="_blank">Country Code
                             </a>
                             and
-                            <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=273"
-                              target="_blank">Language code</a>.
+                            <a href="https://www.gnu.org/software/gettext/manual/gettext.pdf#page=273" target="_blank">Language code</a>.
                           </p>
-                        </div>
-                        <!-- content-->
-                      </div>
-                      <!-- callout-block-->
-
-
-                    </div>
-                  </div>
-
-                </div>
-
-                <!-- Video Tutorial Block  -->
-
-                <div id="video_tutorials" class="section-block">
-                  <h3 class="block-title">Video Tutorials</h3>
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <ul class="square-list">
-                        <li>
-                          <a href="https://www.youtube.com/watch?v=ZZdjJlTZmUU" class="venobox" data-vbtype="video"
-                            data-autoplay="true">Petitions Manager WordPress Plugin Full Video Review</a>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-
-                </div>
-
-                <!--  FAQ/Troubleshoot Block  -->
-
-                <div id="faq_trouble_shoot" class="section-block">
-
-                  <h3 class="block-title">FAQ & Troubleshooting</h3>
-
-                  <!--  Start FAQ Section -->
-
-                  <div class="accordion" id="faq_accordion">
-
-                    <!--  FAQ#1 -->
-
-                    <div class="card">
-
-                      <div class="card-header">
-                        <a class="btn-link collapsed" href="#" data-toggle="collapse" data-target="#f1">
-                          <i class="fas fa-question-circle"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Video Tutorial Block  -->
+<div class="section-block" id="video_tutorials">
+<h3 class="block-title">Video Tutorials</h3>
+<div class="row">
+<div class="col-md-12 col-12">
+<ul class="square-list">
+<li>
+<a class="venobox" data-autoplay="true" data-vbtype="video" href="https://www.youtube.com/watch?v=ZZdjJlTZmUU">Petitions Manager WordPress Plugin Full Video Review</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!--  FAQ/Troubleshoot Block  -->
+<div class="section-block" id="faq_trouble_shoot">
+<h3 class="block-title">FAQ &amp; Troubleshooting</h3>
+<!--  Start FAQ Section -->
+<div class="accordion" id="faq_accordion">
+<!--  FAQ#1 -->
+<div class="card">
+<div class="card-header">
+<a class="btn-link collapsed" data-target="#f1" data-toggle="collapse" href="#">
+<i class="fas fa-question-circle"></i>
                           Can I insert manual sign count for a petition?
                         </a>
-                      </div>
-
-                      <div id="f1" class="collapse">
-                        <div class="card-body">
-                          <p>
+</div>
+<div class="collapse" id="f1">
+<div class="card-body">
+<p>
                             Yes, it you can.
                           </p>
-                        </div>
-                      </div>
-
-                    </div>
-
-
-                  </div>
-
-                  <!--  End FAQ section  -->
-
-                </div>
-                <!-- doc-section-->
-
-                <!-- Upgrade Notes Block  -->
-
-                <div id="upgrade_notes" class="section-block">
-                  <h3 class="block-title">Upgrade Notes</h3>
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-
-                      <div class="callout-block callout-warning">
-                        <div class="icon-holder">
-                          <i class="fas fa-info-circle"></i>
-                        </div>
-                        <!-- icon-holder-->
-                        <div class="content">
-                          <h4 class="callout-title">Important Note:</h4>
-                          <p>
-                            <strong>If you modified any files of plugin, please take a backup before update all files
+</div>
+</div>
+</div>
+</div>
+<!--  End FAQ section  -->
+</div>
+<!-- Upgrade Notes Block  -->
+<div class="section-block" id="upgrade_notes">
+<h3 class="block-title">Upgrade Notes</h3>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="callout-block callout-warning">
+<div class="icon-holder">
+<i class="fas fa-info-circle"></i>
+</div>
+<div class="content">
+<h4 class="callout-title">Important Note:</h4>
+<p>
+<strong>If you modified any files of plugin, please take a backup before update all files
                               and folder. We highly recommend to take backup of language files.</strong>
-                          </p>
-                        </div>
-                        <!-- content-->
-                      </div>
-                      <!-- callout-block-->
-
-
-                    </div>
-                  </div>
-
-                  <div class="row">
-
-                    <div class="col-md-12 col-12">
-
-                      <p>
-                        <b>Upgrading to version
+</p>
+</div>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-12 col-12">
+<p>
+<b>Upgrading to version
                           <span class="ver">1.2.0</span>
-                        </b>
-                      </p>
-                      <ul>
-                        <li>Replace all files and directories in your
+</b>
+</p>
+<ul>
+<li>Replace all files and directories in your
                           <strong>plugins/petitions-manager</strong>
                           folder.
                         </li>
-                      </ul>
+</ul>
+</div>
+</div>
+</div>
+<!-- Change Log Block  -->
+<div class="section-block" id="change_log">
+<h3 class="block-title">Change Log</h3>
+<div class="row">
+<div class="col-md-12 col-12">
+<div class="changelog-release changelog-recent">
+<b>2026, December 20 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Gutenberg petition blocks are now selectable in the editor.</li>
+<li><b>🔥 Updated:</b> Gutenberg block previews use the standard block wrapper for reliable selection.</li>
+<li><b>🚀 Added:</b> Responsive, theme-neutral frontend layout defaults for Gutenberg petition listing and external form blocks.</li>
+<li><b>🚀 Added:</b> Petition List block controls for card grid or image-and-content layout, item limit, order, sort field, multiple categories, and items per row.</li>
+<li><b>🔥 Updated:</b> Image and content layout shows one petition per row and disables the items-per-row control.</li>
+<li><b>🔥 Updated:</b> Petition List editor preview with a compact bounded layout.</li>
+<li><b>✅ Fixed:</b> Petition sign form field layout after replacing Bootstrap grid classes with plugin-owned responsive classes.</li>
+<li><b>✅ Fixed:</b> Counter heading and additional text now render allowed inline HTML instead of showing encoded tags.</li>
+<li><b>🔥 Updated:</b> Petition listing, petition section, and signature form layouts to use plugin-owned responsive grid classes instead of Bootstrap row and column markup.</li>
+<li><b>🔥 Updated:</b> Compatibility mode template lookup priorities for Auto, Standalone, and Appeal Legacy.</li>
+<li><b>🔥 Updated:</b> Appeal Legacy mode now checks legacy template paths before regular theme overrides.</li>
+<li><b>🔥 Updated:</b> README with compatibility mode details and completion marks for implemented blocks and modes.</li>
+<li><b>✅ Fixed:</b> SQL injection risks in petition signature queries and report sorting.</li>
+<li><b>✅ Fixed:</b> Stored XSS in signature reports and public signature output.</li>
+<li><b>🔥 Updated:</b> Access checks for petition reports and CSV formula protection.</li>
+<li><b>✅ Fixed:</b> CSV download no longer emits deprecated fputcsv escape warnings.</li>
+<li><b>✅ Fixed:</b> Petition messages now appear in CSV exports.</li>
+<li><b>🚀 Added:</b> Live Gutenberg block previews in the editor.</li>
+<li><b>🚀 Added:</b> Wide and full alignment with margin and padding controls for Gutenberg blocks.</li>
+<li><b>✅ Fixed:</b> Petition block selector now loads all petitions and offers retry after API errors.</li>
+<li><b>🚀 Added:</b> A dedicated Petitions Manager category in the Gutenberg inserter.</li>
+<li><b>🔥 Updated:</b> Refactored: Gutenberg block sources into separate per-block folders.</li>
+<li><b>🚀 Added:</b> Native text color and font size controls to the Petition Section, Petitions List, and Petition External Form blocks.</li>
+<li><b>🚀 Added:</b> Independent heading and subheading color and font size controls for the Introduction section.</li>
+<li><b>❌ Removed:</b> Gutenberg block-level color and font size controls; petition section styling remains in the plugin options panel.</li>
+<li><b>🔥 Updated:</b> Petition signature reporting with lightweight server-side pagination, sorting, date filters, bulk deletion, and native date inputs.</li>
+<li><b>❌ Removed:</b> DataTables, Tipsy, and report-only jQuery UI assets from the plugin.</li>
+<li><b>✅ Fixed:</b> Signature report deletion now checks affected rows and surfaces AJAX deletion errors.</li>
+<li><b>🔥 Updated:</b> Compact responsive Petition Report filters with the Filter by dates label.</li>
+<li><b>🚀 Added:</b> Petition Overview dashboard widget with created, completed, ongoing, and verified signatures today metrics.</li>
+<li><b>❌ Removed:</b> jQuery vTicker and easing dependencies with a native signature list animation.</li>
+<li><b>❌ Removed:</b> Owl Carousel in the Petition Submitted To section with a lightweight native horizontal ticker and responsive card layout.</li>
+<li><b>🔥 Updated:</b> Petition result ticker viewport to show multiple recent signatures while cycling through the list.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>2026, March 01 - v 1.1.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin minor issues.</li>
+<li><b>🔥 Updated:</b> Plugin translation file.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-recent">
+<b>2025, March 20 - v 1.1.8</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin constants.</li>
+<li><b>🔥 Updated:</b> Plugin translation file.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2025, March 18 - v 1.1.7</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> bwl-plugin-api(1.0.2) composer package.</li>
+<li><b>🔥 Updated:</b> Custom post type APIs and taxonomies.</li>
+<li><b>🔥 Updated:</b> Custom post type taxonomy filter.</li>
+<li><b>🔥 Updated:</b> Plugin Constants &amp; shortcode methods.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2025, March 16 - v 1.1.6</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> plugin meta info options panel URL.</li>
+<li><b>🔥 Updated:</b> composer.json file.</li>
+<li><b>🔥 Updated:</b> plugin activation and deactivation function.</li>
+<li><b>🔥 Updated:</b> plugin shortcode api.</li>
+<li><b>❌ Removed:</b> empty description tag from the wpbakery elements.</li>
+<li><b>🔥 Updated:</b> Plugin missing translation texts.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2025, March 10 - v 1.1.5</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> WPBakery petition title display issue.</li>
+<li><b>🚀 Added:</b> Display all latest signs and add scrollbars on hover.</li>
+<li><b>🔥 Updated:</b> Plugin meta info class.</li>
+<li><b>🔥 Updated:</b> Petition shortcode blocks code.</li>
+<li><b>✅ Fixed:</b> Language file loading issue.</li>
+<li><b>✅ Fixed:</b> Plugin custom post type column display issue.</li>
+<li><b>🔥 Updated:</b> Plugin report page.</li>
+<li><b>✅ Fixed:</b> Petition sign verification link.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2024, August 17 - v 1.1.4</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Users sign verification option.</li>
+<li><b>🚀 Added:</b> Manual sign insert option.</li>
+<li><b>🚀 Added:</b> Customizable email template option.</li>
+<li><b>🚀 Added:</b> Email default text filter option.</li>
+<li><b>🔥 Updated:</b> Plugin optins panel.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, June 27 - v 1.1.3</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2023, January 11 - v 1.1.2</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin optins panel.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2022, July 11 - v 1.1.1</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> Plugin minor bugs.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2022, January 07 - v 1.1.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin code.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2021, March 19 - v 1.0.9</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Plugin optins panel.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, June 21 - v 1.0.8</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Users sign verification option.</li>
+<li><b>🚀 Added:</b> Manual sign insert option.</li>
+<li><b>🚀 Added:</b> Customizable email template option.</li>
+<li><b>🚀 Added:</b> Email default text filter option.</li>
+<li><b>🔥 Updated:</b> Plugin optins panel.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2020, January 20 - v 1.0.7</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Petition form fields customization option.</li>
+<li><b>🔥 Updated:</b> Plugin optins panel.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 20 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Replaced: CounterUp and Waypoints with a native JavaScript counter animation.</li>
+<li><b>🔥 Updated:</b> Petition signature counters animate when they enter view and respect reduced-motion preferences.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Frontend styles and scripts load only on petition pages and content containing Petitions Manager shortcodes or blocks.</li>
+<li><b>🔥 Updated:</b> jQuery Validate loads only when the external petition form is present.</li>
+<li><b>🔥 Updated:</b> Admin assets load only on the dashboard, petition editor, and Petitions Manager settings and report screens.</li>
+<li><b>✅ Fixed:</b> Bootstrap Social stylesheet URL.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>✅ Fixed:</b> External petition submissions now use the public AJAX endpoint and return an on-page result instead of redirecting to wp-admin.</li>
+<li><b>🔥 Updated:</b> Logged-in visitors can submit through the same public form as guests.</li>
+<li><b>❌ Removed:</b> Automatic WordPress account creation and emailed passwords from public petition submissions.</li>
+<li><b>🚀 Added:</b> Submission receipt for the submitter and review notification for the site admin.</li>
+<li><b>🚀 Added:</b> Email notification with a public petition link after the admin publishes an externally submitted petition.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Server-side required field, email, length, math challenge, and consent validation for external petition submissions.</li>
+<li><b>🚀 Added:</b> Hidden honeypot and per-IP submission rate limit for the external petition form.</li>
+<li><b>🔥 Updated:</b> External form consent links to the site's Privacy Policy when configured.</li>
+<li><b>❌ Removed:</b> Unused public email-existence check that disclosed whether an email address had a WordPress account.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> External petition math challenges now use one-time answers stored server-side and expire after 15 minutes.</li>
+<li><b>🔥 Updated:</b> Public external form submissions also work without JavaScript.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🚀 Added:</b> Optional petition category selection below the details field in the external submission form.</li>
+<li><b>🔥 Updated:</b> External petition submissions now assign the selected valid category to the pending petition.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> External petition submission form now has two steps for petition details and submitter details.</li>
+<li><b>🚀 Added:</b> Step progress, Continue and Back controls, and step-specific validation while preserving the no-JavaScript fallback.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Continue, Back, and Submit buttons now share consistent sizing.</li>
+<li><b>🔥 Updated:</b> After a successful submission, the form clears, returns to step one, and displays a thank-you message with a fresh one-time challenge.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> External petition form fields, groups, and buttons now use plugin-owned responsive classes instead of Bootstrap classes.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> Petition External Form block now uses a compact editor placeholder instead of rendering the complete form in the editor.</li>
+<li><b>🚀 Added:</b> Title and subtitle controls for the Petition External Form block, retaining the current form text as defaults.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+<div class="changelog-release changelog-old">
+<b>2026, December 21 - v 1.2.0</b>
+<ul class="square-list">
+<li><b>🔥 Updated:</b> The Petitions Manager admin list now shows newly created petitions first by descending post ID.</li>
+<li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file &amp; documentation.</li>
+</ul>
+</div>
+</div>
+</div>
+<button aria-expanded="false" class="changelog-toggle" type="button">Show More</button></div>
+<!-- Source & Credit Block  -->
+<div class="section-block" id="source_credit">
+<h3 class="block-title">Source &amp; Credit Notes</h3>
+<div class="row">
+<div class="col-md-12 col-12">
+<ol>
+<li>
+<a href="http://www.jquery.com/">jQuery Plugin</a><br/>
+</li>
+<li>
+<a href="fontawesome.io/">Font Awesome</a><br/>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
 
-
-                    </div>
-                  </div>
-
-                </div>
-                <!-- doc-section-->
-
-                <!-- Change Log Block  -->
-
-                <div id="change_log" class="section-block">
-                  <h3 class="block-title">Change Log</h3>
-
-                  <div class="row">
-
-
-                    <div class="col-md-12 col-12">
-                      <div>
-                        <b>2026, December 20 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>✅ Fixed:</b> Gutenberg petition blocks are now selectable in the editor.</li>
-                          <li><b>🔥 Updated:</b> Gutenberg block previews use the standard block wrapper for reliable selection.</li>
-                          <li><b>🚀 Added:</b> Responsive, theme-neutral frontend layout defaults for Gutenberg petition listing and external form blocks.</li>
-                          <li><b>🚀 Added:</b> Petition List block controls for card grid or image-and-content layout, item limit, order, sort field, multiple categories, and items per row.</li>
-                          <li><b>🔥 Updated:</b> Image and content layout shows one petition per row and disables the items-per-row control.</li>
-                          <li><b>🔥 Updated:</b> Petition List editor preview with a compact bounded layout.</li>
-                          <li><b>✅ Fixed:</b> Petition sign form field layout after replacing Bootstrap grid classes with plugin-owned responsive classes.</li>
-                          <li><b>✅ Fixed:</b> Counter heading and additional text now render allowed inline HTML instead of showing encoded tags.</li>
-                          <li><b>🔥 Updated:</b> Petition listing, petition section, and signature form layouts to use plugin-owned responsive grid classes instead of Bootstrap row and column markup.</li>
-                          <li><b>🔥 Updated:</b> Compatibility mode template lookup priorities for Auto, Standalone, and Appeal Legacy.</li>
-                          <li><b>🔥 Updated:</b> Appeal Legacy mode now checks legacy template paths before regular theme overrides.</li>
-                          <li><b>🔥 Updated:</b> README with compatibility mode details and completion marks for implemented blocks and modes.</li>
-                          <li><b>✅ Fixed:</b> SQL injection risks in petition signature queries and report sorting.</li>
-                          <li><b>✅ Fixed:</b> Stored XSS in signature reports and public signature output.</li>
-                          <li><b>🔥 Updated:</b> Access checks for petition reports and CSV formula protection.</li>
-                          <li><b>✅ Fixed:</b> CSV download no longer emits deprecated fputcsv escape warnings.</li>
-                          <li><b>✅ Fixed:</b> Petition messages now appear in CSV exports.</li>
-                          <li><b>🚀 Added:</b> Live Gutenberg block previews in the editor.</li>
-                          <li><b>🚀 Added:</b> Wide and full alignment with margin and padding controls for Gutenberg blocks.</li>
-                          <li><b>✅ Fixed:</b> Petition block selector now loads all petitions and offers retry after API errors.</li>
-                          <li><b>🚀 Added:</b> A dedicated Petitions Manager category in the Gutenberg inserter.</li>
-                          <li>Refactored: Gutenberg block sources into separate per-block folders.</li>
-                          <li><b>🚀 Added:</b> Native text color and font size controls to the Petition Section, Petitions List, and Petition External Form blocks.</li>
-                          <li><b>🚀 Added:</b> Independent heading and subheading color and font size controls for the Introduction section.</li>
-                          <li><b>❌ Removed:</b> Gutenberg block-level color and font size controls; petition section styling remains in the plugin options panel.</li>
-                          <li><b>🔥 Updated:</b> Petition signature reporting with lightweight server-side pagination, sorting, date filters, bulk deletion, and native date inputs.</li>
-                          <li><b>❌ Removed:</b> DataTables, Tipsy, and report-only jQuery UI assets from the plugin.</li>
-                          <li><b>✅ Fixed:</b> Signature report deletion now checks affected rows and surfaces AJAX deletion errors.</li>
-                          <li><b>🔥 Updated:</b> Compact responsive Petition Report filters with the Filter by dates label.</li>
-                          <li><b>🚀 Added:</b> Petition Overview dashboard widget with created, completed, ongoing, and verified signatures today metrics.</li>
-                          <li><b>❌ Removed:</b> jQuery vTicker and easing dependencies with a native signature list animation.</li>
-                          <li><b>❌ Removed:</b> Owl Carousel in the Petition Submitted To section with a lightweight native horizontal ticker and responsive card layout.</li>
-                          <li><b>🔥 Updated:</b> Petition result ticker viewport to show multiple recent signatures while cycling through the list.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, March 01 - v 1.1.9</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin minor issues.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation file.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2025, March 20 - v 1.1.8</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin constants.</li>
-                          <li><b>🔥 Updated:</b> Plugin translation file.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2025, March 18 - v 1.1.7</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> bwl-plugin-api(1.0.2) composer package.</li>
-                          <li><b>🔥 Updated:</b> Custom post type APIs and taxonomies.</li>
-                          <li><b>🔥 Updated:</b> Custom post type taxonomy filter.</li>
-                          <li><b>🔥 Updated:</b> Plugin Constants & shortcode methods.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2025, March 16 - v 1.1.6</b>
-                        <ul class="square-list">
-                          <li><b>✅ Fixed:</b> plugin meta info options panel URL.</li>
-                          <li><b>🔥 Updated:</b> composer.json file.</li>
-                          <li><b>🔥 Updated:</b> plugin activation and deactivation function.</li>
-                          <li><b>🔥 Updated:</b> plugin shortcode api.</li>
-                          <li><b>❌ Removed:</b> empty description tag from the wpbakery elements.</li>
-                          <li><b>🔥 Updated:</b> Plugin missing translation texts.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2025, March 10 - v 1.1.5</b>
-                        <ul class="square-list">
-                          <li><b>✅ Fixed:</b> WPBakery petition title display issue.</li>
-                          <li><b>🚀 Added:</b> Display all latest signs and add scrollbars on hover.</li>
-                          <li><b>🔥 Updated:</b> Plugin meta info class.</li>
-                          <li><b>🔥 Updated:</b> Petition shortcode blocks code.</li>
-                          <li><b>✅ Fixed:</b> Language file loading issue.</li>
-                          <li><b>✅ Fixed:</b> Plugin custom post type column display issue.</li>
-                          <li><b>🔥 Updated:</b> Plugin report page.</li>
-                          <li><b>✅ Fixed:</b> Petition sign verification link.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2024, August 17 - v 1.1.4</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Users sign verification option.</li>
-                          <li><b>🚀 Added:</b> Manual sign insert option.</li>
-                          <li><b>🚀 Added:</b> Customizable email template option.</li>
-                          <li><b>🚀 Added:</b> Email default text filter option.</li>
-                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2023, June 27 - v 1.1.3</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin code.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2023, January 11 - v 1.1.2</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2022, July 11 - v 1.1.1</b>
-                        <ul class="square-list">
-                          <li><b>✅ Fixed:</b> Plugin minor bugs.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2022, January 07 - v 1.1.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin code.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2021, March 19 - v 1.0.9</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2020, June 21 - v 1.0.8</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Users sign verification option.</li>
-                          <li><b>🚀 Added:</b> Manual sign insert option.</li>
-                          <li><b>🚀 Added:</b> Customizable email template option.</li>
-                          <li><b>🚀 Added:</b> Email default text filter option.</li>
-                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2020, January 20 - v 1.0.7</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Petition form fields customization option.</li>
-                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 20 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li>Replaced: CounterUp and Waypoints with a native JavaScript counter animation.</li>
-                          <li><b>🔥 Updated:</b> Petition signature counters animate when they enter view and respect reduced-motion preferences.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Frontend styles and scripts load only on petition pages and content containing Petitions Manager shortcodes or blocks.</li>
-                          <li><b>🔥 Updated:</b> jQuery Validate loads only when the external petition form is present.</li>
-                          <li><b>🔥 Updated:</b> Admin assets load only on the dashboard, petition editor, and Petitions Manager settings and report screens.</li>
-                          <li><b>✅ Fixed:</b> Bootstrap Social stylesheet URL.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>✅ Fixed:</b> External petition submissions now use the public AJAX endpoint and return an on-page result instead of redirecting to wp-admin.</li>
-                          <li><b>🔥 Updated:</b> Logged-in visitors can submit through the same public form as guests.</li>
-                          <li><b>❌ Removed:</b> Automatic WordPress account creation and emailed passwords from public petition submissions.</li>
-                          <li><b>🚀 Added:</b> Submission receipt for the submitter and review notification for the site admin.</li>
-                          <li><b>🚀 Added:</b> Email notification with a public petition link after the admin publishes an externally submitted petition.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Server-side required field, email, length, math challenge, and consent validation for external petition submissions.</li>
-                          <li><b>🚀 Added:</b> Hidden honeypot and per-IP submission rate limit for the external petition form.</li>
-                          <li><b>🔥 Updated:</b> External form consent links to the site's Privacy Policy when configured.</li>
-                          <li><b>❌ Removed:</b> Unused public email-existence check that disclosed whether an email address had a WordPress account.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> External petition math challenges now use one-time answers stored server-side and expire after 15 minutes.</li>
-                          <li><b>🔥 Updated:</b> Public external form submissions also work without JavaScript.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🚀 Added:</b> Optional petition category selection below the details field in the external submission form.</li>
-                          <li><b>🔥 Updated:</b> External petition submissions now assign the selected valid category to the pending petition.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> External petition submission form now has two steps for petition details and submitter details.</li>
-                          <li><b>🚀 Added:</b> Step progress, Continue and Back controls, and step-specific validation while preserving the no-JavaScript fallback.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Continue, Back, and Submit buttons now share consistent sizing.</li>
-                          <li><b>🔥 Updated:</b> After a successful submission, the form clears, returns to step one, and displays a thank-you message with a fresh one-time challenge.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> External petition form fields, groups, and buttons now use plugin-owned responsive classes instead of Bootstrap classes.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> Petition External Form block now uses a compact editor placeholder instead of rendering the complete form in the editor.</li>
-                          <li><b>🚀 Added:</b> Title and subtitle controls for the Petition External Form block, retaining the current form text as defaults.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-
-                      <div>
-                        <b>2026, December 21 - v 1.2.0</b>
-                        <ul class="square-list">
-                          <li><b>🔥 Updated:</b> The Petitions Manager admin list now shows newly created petitions first by descending post ID.</li>
-                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
-                        </ul>
-                      </div>
-                    </div>
-
-                  </div>
-
-                </div>
-                <!-- doc-section-->
-
-                <!-- Source & Credit Block  -->
-
-                <div id="source_credit" class="section-block">
-                  <h3 class="block-title">Source & Credit Notes</h3>
-
-                  <div class="row">
-                    <div class="col-md-12 col-12">
-                      <ol>
-                        <li>
-                          <a href="http://www.jquery.com/">jQuery Plugin</a><br>
-                        </li>
-                        <li>
-                          <a href="fontawesome.io/">Font Awesome</a><br>
-                        </li>
-                      </ol>
-
-                    </div>
-                  </div>
-                </div>
-
-              </section>
-              <!-- doc-section-->
-
-
-            </div>
-
-
-          </div>
-          <!-- content-inner-->
-
-          <!-- doc-content-->
-
-        </div>
+</div>
+</div></div></div><script>
+// Documentation changelog toggle
+(function () {
+  var section = document.getElementById('change_log') || document.getElementById('changelog');
+  var button = section && section.querySelector('.changelog-toggle');
+  if (!section || !button) return;
+  button.addEventListener('click', function () {
+    var expanded = section.classList.toggle('change-log-expanded');
+    button.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    button.textContent = expanded ? 'Show Less' : 'Show More';
+  });
+}());
+</script>
 </body>
-
 </html>
-</div>
-</div>
-</div>
-<footer id="footer" class="footer text-center">
-  <div class="container">
-    <div class="row">
-      <div class="col-6 text-left">
-        <span>Copyright &copy; 2023 -
-          <a href="https://bluewindlab.net" target="_blank" class="text-info">BlueWindLab</a>. All Rights
+<footer class="footer text-center" id="footer">
+<div class="container">
+<div class="row">
+<div class="col-6 text-left">
+<span>Copyright © 2026 -
+          <a class="text-info" href="https://bluewindlab.net/?utm_source=docs-wp-themes&utm_medium=referral&utm_campaign=petitions-manager-documentation&utm_content=footer" target="_blank">BlueWindLab</a>. All Rights
           Reserved.</span>
-      </div>
-      <div class="col-6 text-right">
-        <!--  This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
-        <span>Designed by
-          <a href="https://themes.3rdwavemedia.com/" target="_blank" class="text-info">Xiaoying Riley</a>.</span>
-      </div>
-    </div>
-  </div><!-- container-->
-</footer><!-- footer--><a id="backTop">Back To Top</a><!-- Main Javascript -->
-<script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js"></script>
-<script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js"></script>
-<script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/products.js"></script>
-</body>
-
-</html>
+</div>
+<div class="col-6 text-right">
+<!--  This template is released under the Creative Commons Attribution 3.0 License. Please keep the attribution link below when using for your own project. Thank you for your support. :) If you'd like to use the template without the attribution, you can buy the commercial license via our website: themes.3rdwavemedia.com */-->
+<span>Designed by
+          <a class="text-info" href="https://themes.3rdwavemedia.com/" target="_blank">Xiaoying Riley</a>.</span>
+</div>
+</div>
+</div>
+</footer>
+<a id="backTop">Back To Top</a><!-- Main Javascript -->
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js" type="text/javascript"></script>
+<script src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js" type="text/javascript"></script>
