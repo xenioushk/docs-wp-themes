@@ -100,7 +100,7 @@
 
                 <small>
                   <i>Doc Last Update:</i>
-                  <span class="update">-</span>
+                  <span class="update">20/12/2026</span>
                 </small>
 
               </nav>
@@ -125,11 +125,11 @@
                   <ul>
                     <li>
                       <strong>Plugin Version:</strong>
-                      <span class="ver">-</span>
+                      <span class="ver">1.2.0</span>
                     </li>
                     <li>
                       <strong>Recent Update:</strong>
-                      <span class="update">-</span>
+                      <span class="update">20/12/2026</span>
                     </li>
                     <li>
                       <strong>Plugin Create Date:</strong>
@@ -1821,7 +1821,7 @@ function cb_bptm_sender_no_reply_email( $content ) {
 
                       <p>
                         <b>Upgrading to version
-                          <span class="ver">1.3.3</span>
+                          <span class="ver">1.2.0</span>
                         </b>
                       </p>
                       <ul>
@@ -1847,7 +1847,279 @@ function cb_bptm_sender_no_reply_email( $content ) {
 
 
                     <div class="col-md-12 col-12">
-                      <div id="dynamic_log"></div>
+                      <div>
+                        <b>2026, December 20 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Gutenberg petition blocks are now selectable in the editor.</li>
+                          <li><b>🔥 Updated:</b> Gutenberg block previews use the standard block wrapper for reliable selection.</li>
+                          <li><b>🚀 Added:</b> Responsive, theme-neutral frontend layout defaults for Gutenberg petition listing and external form blocks.</li>
+                          <li><b>🚀 Added:</b> Petition List block controls for card grid or image-and-content layout, item limit, order, sort field, multiple categories, and items per row.</li>
+                          <li><b>🔥 Updated:</b> Image and content layout shows one petition per row and disables the items-per-row control.</li>
+                          <li><b>🔥 Updated:</b> Petition List editor preview with a compact bounded layout.</li>
+                          <li><b>✅ Fixed:</b> Petition sign form field layout after replacing Bootstrap grid classes with plugin-owned responsive classes.</li>
+                          <li><b>✅ Fixed:</b> Counter heading and additional text now render allowed inline HTML instead of showing encoded tags.</li>
+                          <li><b>🔥 Updated:</b> Petition listing, petition section, and signature form layouts to use plugin-owned responsive grid classes instead of Bootstrap row and column markup.</li>
+                          <li><b>🔥 Updated:</b> Compatibility mode template lookup priorities for Auto, Standalone, and Appeal Legacy.</li>
+                          <li><b>🔥 Updated:</b> Appeal Legacy mode now checks legacy template paths before regular theme overrides.</li>
+                          <li><b>🔥 Updated:</b> README with compatibility mode details and completion marks for implemented blocks and modes.</li>
+                          <li><b>✅ Fixed:</b> SQL injection risks in petition signature queries and report sorting.</li>
+                          <li><b>✅ Fixed:</b> Stored XSS in signature reports and public signature output.</li>
+                          <li><b>🔥 Updated:</b> Access checks for petition reports and CSV formula protection.</li>
+                          <li><b>✅ Fixed:</b> CSV download no longer emits deprecated fputcsv escape warnings.</li>
+                          <li><b>✅ Fixed:</b> Petition messages now appear in CSV exports.</li>
+                          <li><b>🚀 Added:</b> Live Gutenberg block previews in the editor.</li>
+                          <li><b>🚀 Added:</b> Wide and full alignment with margin and padding controls for Gutenberg blocks.</li>
+                          <li><b>✅ Fixed:</b> Petition block selector now loads all petitions and offers retry after API errors.</li>
+                          <li><b>🚀 Added:</b> A dedicated Petitions Manager category in the Gutenberg inserter.</li>
+                          <li>Refactored: Gutenberg block sources into separate per-block folders.</li>
+                          <li><b>🚀 Added:</b> Native text color and font size controls to the Petition Section, Petitions List, and Petition External Form blocks.</li>
+                          <li><b>🚀 Added:</b> Independent heading and subheading color and font size controls for the Introduction section.</li>
+                          <li><b>❌ Removed:</b> Gutenberg block-level color and font size controls; petition section styling remains in the plugin options panel.</li>
+                          <li><b>🔥 Updated:</b> Petition signature reporting with lightweight server-side pagination, sorting, date filters, bulk deletion, and native date inputs.</li>
+                          <li><b>❌ Removed:</b> DataTables, Tipsy, and report-only jQuery UI assets from the plugin.</li>
+                          <li><b>✅ Fixed:</b> Signature report deletion now checks affected rows and surfaces AJAX deletion errors.</li>
+                          <li><b>🔥 Updated:</b> Compact responsive Petition Report filters with the Filter by dates label.</li>
+                          <li><b>🚀 Added:</b> Petition Overview dashboard widget with created, completed, ongoing, and verified signatures today metrics.</li>
+                          <li><b>❌ Removed:</b> jQuery vTicker and easing dependencies with a native signature list animation.</li>
+                          <li><b>❌ Removed:</b> Owl Carousel in the Petition Submitted To section with a lightweight native horizontal ticker and responsive card layout.</li>
+                          <li><b>🔥 Updated:</b> Petition result ticker viewport to show multiple recent signatures while cycling through the list.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, March 01 - v 1.1.9</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin minor issues.</li>
+                          <li><b>🔥 Updated:</b> Plugin translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2025, March 20 - v 1.1.8</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin constants.</li>
+                          <li><b>🔥 Updated:</b> Plugin translation file.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2025, March 18 - v 1.1.7</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> bwl-plugin-api(1.0.2) composer package.</li>
+                          <li><b>🔥 Updated:</b> Custom post type APIs and taxonomies.</li>
+                          <li><b>🔥 Updated:</b> Custom post type taxonomy filter.</li>
+                          <li><b>🔥 Updated:</b> Plugin Constants & shortcode methods.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2025, March 16 - v 1.1.6</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> plugin meta info options panel URL.</li>
+                          <li><b>🔥 Updated:</b> composer.json file.</li>
+                          <li><b>🔥 Updated:</b> plugin activation and deactivation function.</li>
+                          <li><b>🔥 Updated:</b> plugin shortcode api.</li>
+                          <li><b>❌ Removed:</b> empty description tag from the wpbakery elements.</li>
+                          <li><b>🔥 Updated:</b> Plugin missing translation texts.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2025, March 10 - v 1.1.5</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> WPBakery petition title display issue.</li>
+                          <li><b>🚀 Added:</b> Display all latest signs and add scrollbars on hover.</li>
+                          <li><b>🔥 Updated:</b> Plugin meta info class.</li>
+                          <li><b>🔥 Updated:</b> Petition shortcode blocks code.</li>
+                          <li><b>✅ Fixed:</b> Language file loading issue.</li>
+                          <li><b>✅ Fixed:</b> Plugin custom post type column display issue.</li>
+                          <li><b>🔥 Updated:</b> Plugin report page.</li>
+                          <li><b>✅ Fixed:</b> Petition sign verification link.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2024, August 17 - v 1.1.4</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Users sign verification option.</li>
+                          <li><b>🚀 Added:</b> Manual sign insert option.</li>
+                          <li><b>🚀 Added:</b> Customizable email template option.</li>
+                          <li><b>🚀 Added:</b> Email default text filter option.</li>
+                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2023, June 27 - v 1.1.3</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2023, January 11 - v 1.1.2</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2022, July 11 - v 1.1.1</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> Plugin minor bugs.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2022, January 07 - v 1.1.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin code.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2021, March 19 - v 1.0.9</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2020, June 21 - v 1.0.8</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Users sign verification option.</li>
+                          <li><b>🚀 Added:</b> Manual sign insert option.</li>
+                          <li><b>🚀 Added:</b> Customizable email template option.</li>
+                          <li><b>🚀 Added:</b> Email default text filter option.</li>
+                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2020, January 20 - v 1.0.7</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Petition form fields customization option.</li>
+                          <li><b>🔥 Updated:</b> Plugin optins panel.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 20 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li>Replaced: CounterUp and Waypoints with a native JavaScript counter animation.</li>
+                          <li><b>🔥 Updated:</b> Petition signature counters animate when they enter view and respect reduced-motion preferences.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Frontend styles and scripts load only on petition pages and content containing Petitions Manager shortcodes or blocks.</li>
+                          <li><b>🔥 Updated:</b> jQuery Validate loads only when the external petition form is present.</li>
+                          <li><b>🔥 Updated:</b> Admin assets load only on the dashboard, petition editor, and Petitions Manager settings and report screens.</li>
+                          <li><b>✅ Fixed:</b> Bootstrap Social stylesheet URL.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>✅ Fixed:</b> External petition submissions now use the public AJAX endpoint and return an on-page result instead of redirecting to wp-admin.</li>
+                          <li><b>🔥 Updated:</b> Logged-in visitors can submit through the same public form as guests.</li>
+                          <li><b>❌ Removed:</b> Automatic WordPress account creation and emailed passwords from public petition submissions.</li>
+                          <li><b>🚀 Added:</b> Submission receipt for the submitter and review notification for the site admin.</li>
+                          <li><b>🚀 Added:</b> Email notification with a public petition link after the admin publishes an externally submitted petition.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Server-side required field, email, length, math challenge, and consent validation for external petition submissions.</li>
+                          <li><b>🚀 Added:</b> Hidden honeypot and per-IP submission rate limit for the external petition form.</li>
+                          <li><b>🔥 Updated:</b> External form consent links to the site's Privacy Policy when configured.</li>
+                          <li><b>❌ Removed:</b> Unused public email-existence check that disclosed whether an email address had a WordPress account.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> External petition math challenges now use one-time answers stored server-side and expire after 15 minutes.</li>
+                          <li><b>🔥 Updated:</b> Public external form submissions also work without JavaScript.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🚀 Added:</b> Optional petition category selection below the details field in the external submission form.</li>
+                          <li><b>🔥 Updated:</b> External petition submissions now assign the selected valid category to the pending petition.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> External petition submission form now has two steps for petition details and submitter details.</li>
+                          <li><b>🚀 Added:</b> Step progress, Continue and Back controls, and step-specific validation while preserving the no-JavaScript fallback.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Continue, Back, and Submit buttons now share consistent sizing.</li>
+                          <li><b>🔥 Updated:</b> After a successful submission, the form clears, returns to step one, and displays a thank-you message with a fresh one-time challenge.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> External petition form fields, groups, and buttons now use plugin-owned responsive classes instead of Bootstrap classes.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> Petition External Form block now uses a compact editor placeholder instead of rendering the complete form in the editor.</li>
+                          <li><b>🚀 Added:</b> Title and subtitle controls for the Petition External Form block, retaining the current form text as defaults.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
+
+                      <div>
+                        <b>2026, December 21 - v 1.2.0</b>
+                        <ul class="square-list">
+                          <li><b>🔥 Updated:</b> The Petitions Manager admin list now shows newly created petitions first by descending post ID.</li>
+                          <li><b>🔥 Updated:</b> Plugin compatibility with the latest WordPress, translation file & documentation.</li>
+                        </ul>
+                      </div>
                     </div>
 
                   </div>
@@ -1913,7 +2185,6 @@ function cb_bptm_sender_no_reply_email( $content ) {
 <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/all.min.js"></script>
 <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/main.js"></script>
 <script type="text/javascript" src="https://xenioushk.github.io/bwl-static-assets/doc-assets/js/products.js"></script>
-<script type="text/javascript" src="assets/js/changelog.js"></script>
 </body>
 
 </html>
